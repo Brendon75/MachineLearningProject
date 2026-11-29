@@ -1,0 +1,3 @@
+async function craftWoodenPickaxe(bot) {
+    // The function crafts a wooden pickaxe by first checking if one already exists in the inventory. It then counts the available planks and crafts more from logs if there are fewer than three planks. Next, it ensures there are at least two sticks, crafting them from planks if necessary. The function places a crafting table near the bot if one is not already nearby. Finally, it uses the crafting table to craft a wooden pickaxe.
+}

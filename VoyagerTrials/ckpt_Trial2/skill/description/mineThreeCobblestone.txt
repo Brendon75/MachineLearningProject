@@ -1,0 +1,3 @@
+async function mineThreeCobblestone(bot) {
+    // The function attempts to mine 3 cobblestone blocks if the inventory does not already contain at least 3. It first checks if the player has any pickaxe available in the inventory to mine stone. Then it searches for at least 3 stone blocks within a 32-block radius; if not enough are found, it explores the environment in a random direction until enough stone blocks are located. Once 3 stone blocks are found, it proceeds to mine them to obtain cobblestone. Finally, it verifies if the inventory now contains at least 3 cobblestone blocks to confirm successful mining.
+}

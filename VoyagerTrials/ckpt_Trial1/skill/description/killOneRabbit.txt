@@ -1,0 +1,3 @@
+async function killOneRabbit(bot) {
+    // The function attempts to find a rabbit nearby or explores the surroundings until one is found within a certain distance. Once a rabbit is located, it equips the best available weapon, preferring a stone sword or an iron pickaxe, or defaults to bare hands if no weapon is found. Then, it proceeds to attack and kill the rabbit within a specified time limit. After successfully killing the rabbit, it announces the completion of the task. If no rabbit is found after exploring, the function terminates early.
+}

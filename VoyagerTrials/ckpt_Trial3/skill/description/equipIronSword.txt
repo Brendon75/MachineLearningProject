@@ -1,0 +1,3 @@
+async function equipIronSword(bot) {
+    // The function checks if an iron sword is present in the inventory and if not, it stops execution. If the iron sword is found, it equips the iron sword in the main hand. After attempting to equip, it verifies whether the iron sword is successfully equipped by checking the currently held item. Depending on the verification, it confirms success or failure of equipping the iron sword.
+}

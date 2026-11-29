@@ -1,0 +1,3 @@
+async function obtainThreeMoreWoodLogs(bot) {
+    // The function ensures the player has at least 4 wood logs in their inventory by first counting existing logs of various types. If fewer than 4 logs are present, it calculates how many more are needed and attempts to find and mine logs one by one. It searches for nearby log blocks within a certain distance and, if none are found, explores in random directions until logs are located. Once a log block is found, it mines one log at a time until the required amount is obtained. If logs cannot be found even after exploring, the function stops. Finally, it confirms that 3 additional wood logs have been obtained.
+}

@@ -1,0 +1,60 @@
+2026-11-27 19:50:46,828 - mineflayer - INFO - Stopping subprocess.
+2026-11-27 19:50:47,831 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-27 19:50:49,001 - mineflayer - INFO - Server started on port 3000
+2026-11-27 19:50:49,001 - mineflayer - INFO - Subprocess is ready.
+2026-11-27 19:50:49,026 - mineflayer - INFO - {
+2026-11-27 19:50:49,026 - mineflayer - INFO - port: [33m61109[39m,
+2026-11-27 19:50:49,026 - mineflayer - INFO - reset: [32m'hard'[39m,
+2026-11-27 19:50:49,026 - mineflayer - INFO - inventory: {},
+2026-11-27 19:50:49,027 - mineflayer - INFO - equipment: [],
+2026-11-27 19:50:49,027 - mineflayer - INFO - spread: [33mfalse[39m,
+2026-11-27 19:50:49,027 - mineflayer - INFO - waitTicks: [33m20[39m,
+2026-11-27 19:50:49,027 - mineflayer - INFO - position: [1mnull[22m
+2026-11-27 19:50:49,027 - mineflayer - INFO - }
+2026-11-27 19:50:51,359 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-27 19:50:56,905 - mineflayer - INFO - Stopping subprocess.
+2026-11-27 19:50:57,955 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-27 19:50:59,144 - mineflayer - INFO - Server started on port 3000
+2026-11-27 19:50:59,144 - mineflayer - INFO - Subprocess is ready.
+2026-11-27 19:50:59,170 - mineflayer - INFO - {
+2026-11-27 19:50:59,171 - mineflayer - INFO - port: [33m61109[39m,
+2026-11-27 19:50:59,171 - mineflayer - INFO - reset: [32m'hard'[39m,
+2026-11-27 19:50:59,171 - mineflayer - INFO - inventory: {},
+2026-11-27 19:50:59,171 - mineflayer - INFO - equipment: [],
+2026-11-27 19:50:59,171 - mineflayer - INFO - spread: [33mfalse[39m,
+2026-11-27 19:50:59,171 - mineflayer - INFO - waitTicks: [33m20[39m,
+2026-11-27 19:50:59,171 - mineflayer - INFO - position: [1mnull[22m
+2026-11-27 19:50:59,171 - mineflayer - INFO - }
+2026-11-27 19:51:00,989 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-27 19:51:05,755 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-27 19:51:13,667 - mineflayer - INFO - Stopping subprocess.
+2026-11-27 19:51:14,715 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-27 19:51:15,823 - mineflayer - INFO - Server started on port 3000
+2026-11-27 19:51:15,823 - mineflayer - INFO - Subprocess is ready.
+2026-11-27 19:51:15,847 - mineflayer - INFO - {
+2026-11-27 19:51:15,847 - mineflayer - INFO - port: [33m61109[39m,
+2026-11-27 19:51:15,847 - mineflayer - INFO - reset: [32m'soft'[39m,
+2026-11-27 19:51:15,847 - mineflayer - INFO - inventory: {},
+2026-11-27 19:51:15,847 - mineflayer - INFO - equipment: [],
+2026-11-27 19:51:15,847 - mineflayer - INFO - spread: [33mfalse[39m,
+2026-11-27 19:51:15,847 - mineflayer - INFO - waitTicks: [33m20[39m,
+2026-11-27 19:51:15,847 - mineflayer - INFO - position: [1mnull[22m
+2026-11-27 19:51:15,847 - mineflayer - INFO - }
+2026-11-27 19:51:17,581 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-27 19:51:20,154 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-27 19:51:30,290 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-27 19:52:08,629 - mineflayer - INFO - Error: write ECONNABORTED
+2026-11-27 19:52:08,630 - mineflayer - INFO - [90m    at afterWriteDispatched (node:internal/stream_base_commons:159:15)[39m
+2026-11-27 19:52:08,630 - mineflayer - INFO - [90m    at writeGeneric (node:internal/stream_base_commons:150:3)[39m
+2026-11-27 19:52:08,630 - mineflayer - INFO - [90m    at Socket._writeGeneric (node:net:966:11)[39m
+2026-11-27 19:52:08,630 - mineflayer - INFO - [90m    at Socket._write (node:net:978:8)[39m
+2026-11-27 19:52:08,630 - mineflayer - INFO - [90m    at writeOrBuffer (node:internal/streams/writable:570:12)[39m
+2026-11-27 19:52:08,630 - mineflayer - INFO - [90m    at _write (node:internal/streams/writable:499:10)[39m
+2026-11-27 19:52:08,630 - mineflayer - INFO - [90m    at Writable.write (node:internal/streams/writable:508:10)[39m
+2026-11-27 19:52:08,630 - mineflayer - INFO - [90m    at Cipheriv.ondata (node:internal/streams/readable:1008:24)[39m
+2026-11-27 19:52:08,630 - mineflayer - INFO - [90m    at Cipheriv.emit (node:events:508:28)[39m
+2026-11-27 19:52:08,631 - mineflayer - INFO - [90m    at addChunk (node:internal/streams/readable:559:12)[39m {
+2026-11-27 19:52:08,631 - mineflayer - INFO - errno: [33m-4079[39m,
+2026-11-27 19:52:08,631 - mineflayer - INFO - code: [32m'ECONNABORTED'[39m,
+2026-11-27 19:52:08,631 - mineflayer - INFO - syscall: [32m'write'[39m
+2026-11-27 19:52:08,631 - mineflayer - INFO - }

@@ -1,0 +1,38 @@
+2026-11-19 15:21:08,485 - mineflayer - INFO - Stopping subprocess.
+2026-11-19 15:21:09,495 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-19 15:21:11,106 - mineflayer - INFO - Server started on port 3000
+2026-11-19 15:21:11,107 - mineflayer - INFO - Subprocess is ready.
+2026-11-19 15:21:11,146 - mineflayer - INFO - {
+2026-11-19 15:21:11,146 - mineflayer - INFO - port: [33m63625[39m,
+2026-11-19 15:21:11,146 - mineflayer - INFO - reset: [32m'hard'[39m,
+2026-11-19 15:21:11,146 - mineflayer - INFO - inventory: {},
+2026-11-19 15:21:11,147 - mineflayer - INFO - equipment: [],
+2026-11-19 15:21:11,147 - mineflayer - INFO - spread: [33mfalse[39m,
+2026-11-19 15:21:11,148 - mineflayer - INFO - waitTicks: [33m20[39m,
+2026-11-19 15:21:11,148 - mineflayer - INFO - position: [1mnull[22m
+2026-11-19 15:21:11,148 - mineflayer - INFO - }
+2026-11-19 15:21:15,749 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-19 15:21:15,769 - mineflayer - INFO - node:internal/process/promises:394
+2026-11-19 15:21:15,769 - mineflayer - INFO - triggerUncaughtException(err, true /* fromPromise */);
+2026-11-19 15:21:15,769 - mineflayer - INFO - ^
+2026-11-19 15:21:15,770 - mineflayer - INFO - 
+2026-11-19 15:21:15,770 - mineflayer - INFO - AssertionError [ERR_ASSERTION]: plugin needs to be a function
+2026-11-19 15:21:15,770 - mineflayer - INFO - at EventEmitter.loadPlugin (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\[4mmineflayer[24m\lib\plugin_loader.js:16:12)
+2026-11-19 15:21:15,770 - mineflayer - INFO - at EventEmitter.<anonymous> (c:\Projects\Voyager\voyager\env\mineflayer\index.js:107:13)
+2026-11-19 15:21:15,770 - mineflayer - INFO - [90m    at Object.onceWrapper (node:events:622:28)[39m
+2026-11-19 15:21:15,770 - mineflayer - INFO - [90m    at EventEmitter.emit (node:events:520:35)[39m
+2026-11-19 15:21:15,770 - mineflayer - INFO - at spawn (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\[4mmineflayer[24m\lib\plugins\health.js:15:9)
+2026-11-19 15:21:15,770 - mineflayer - INFO - at Client.<anonymous> (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\[4mmineflayer[24m\lib\plugins\health.js:38:7)
+2026-11-19 15:21:15,770 - mineflayer - INFO - [90m    at Client.emit (node:events:508:28)[39m
+2026-11-19 15:21:15,770 - mineflayer - INFO - at emitPacket (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\[4mminecraft-protocol[24m\src\client.js:85:12)
+2026-11-19 15:21:15,771 - mineflayer - INFO - at FullPacketParser.<anonymous> (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\[4mminecraft-protocol[24m\src\client.js:114:9)
+2026-11-19 15:21:15,771 - mineflayer - INFO - [90m    at FullPacketParser.emit (node:events:508:28)[39m {
+2026-11-19 15:21:15,771 - mineflayer - INFO - generatedMessage: [33mfalse[39m,
+2026-11-19 15:21:15,771 - mineflayer - INFO - code: [32m'ERR_ASSERTION'[39m,
+2026-11-19 15:21:15,771 - mineflayer - INFO - actual: [33mfalse[39m,
+2026-11-19 15:21:15,771 - mineflayer - INFO - expected: [33mtrue[39m,
+2026-11-19 15:21:15,771 - mineflayer - INFO - operator: [32m'=='[39m,
+2026-11-19 15:21:15,771 - mineflayer - INFO - diff: [32m'simple'[39m
+2026-11-19 15:21:15,771 - mineflayer - INFO - }
+2026-11-19 15:21:15,771 - mineflayer - INFO - 
+2026-11-19 15:21:15,771 - mineflayer - INFO - Node.js v24.13.0

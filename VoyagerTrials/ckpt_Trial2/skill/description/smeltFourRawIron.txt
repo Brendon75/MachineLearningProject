@@ -1,0 +1,3 @@
+async function smeltFourRawIron(bot) {
+    // The function attempts to smelt 4 raw iron by first checking if there are enough raw iron items in the inventory. It then ensures there is sufficient fuel, prioritizing coal or oak planks, and tries to craft planks from logs or mine coal ore if necessary. If no furnace is nearby, it places one next to the player. After securing fuel and a furnace, it smelts the 4 raw iron items. Finally, it verifies if the smelting was successful by checking for iron ingots in the inventory.
+}

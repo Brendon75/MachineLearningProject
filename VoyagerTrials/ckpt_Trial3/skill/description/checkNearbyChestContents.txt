@@ -1,0 +1,3 @@
+async function checkNearbyChestContents(bot) {
+    // The function moves the bot to a specific nearby chest located at coordinates (-368, 65, -145) and checks the contents inside that chest. It initiates the process by defining the chest's position and then calls a helper function to inspect the items within the chest. The function handles the task asynchronously to ensure the bot completes the action before proceeding.
+}

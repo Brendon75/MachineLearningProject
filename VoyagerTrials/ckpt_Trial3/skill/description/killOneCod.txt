@@ -1,0 +1,3 @@
+async function killOneCod(bot) {
+    // The function attempts to find and kill one cod fish in the game. It first searches for the nearest cod entity, and if none is found, it explores in random directions until a cod is located or the search times out. Once a cod is found, it equips the best available sword from the inventory. The bot then swims towards the cod, adjusting its movement to stay close, and attacks it repeatedly until the cod is killed or a maximum number of tries is reached. The function handles swimming mechanics by moving forward and jumping to navigate underwater. Finally, it stops movement controls and reports whether the cod was successfully killed or not.
+}

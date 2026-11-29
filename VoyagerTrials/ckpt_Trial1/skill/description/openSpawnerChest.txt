@@ -1,0 +1,3 @@
+async function openSpawnerChest(bot) {
+    // The function moves the bot to a specific chest location at coordinates (83, 39, 162). It then checks the contents inside the chest at that position. After interacting with the chest, the function completes the process of opening and closing the spawner chest.
+}

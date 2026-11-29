@@ -1,0 +1,3 @@
+async function mineFiveIronOre(bot) {
+    // The function aims to mine at least 5 raw iron by first checking if the inventory already contains enough raw iron. If the bot's hunger is low, it attempts to eat available food before proceeding. It then verifies the presence of a suitable pickaxe (stone or better) in the inventory. The bot searches for nearby iron ore blocks and, if none are found, explores underground in random directions until iron ore is located. Once iron ore is found, it mines one block at a time until it accumulates at least 5 raw iron. Finally, it confirms whether the mining goal has been achieved.
+}

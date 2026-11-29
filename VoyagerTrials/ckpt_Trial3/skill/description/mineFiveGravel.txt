@@ -1,0 +1,3 @@
+async function mineFiveGravel(bot) {
+    // The function aims to mine at least 5 gravel blocks. It first checks if the inventory already contains 5 or more gravel blocks and returns if so. If not enough gravel blocks are nearby, it explores the environment in random directions until it finds at least 5 gravel blocks or times out. If a stone shovel is available in the inventory, it equips it before mining. Then, it mines the required number of gravel blocks to reach a total of 5. Finally, it confirms whether the mining was successful by checking the gravel count again.
+}

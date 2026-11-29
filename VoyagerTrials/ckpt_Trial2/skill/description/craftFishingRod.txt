@@ -1,0 +1,3 @@
+async function craftFishingRod(bot) {
+    // The function crafts a fishing rod by first checking if one already exists in the inventory. It ensures there are at least 3 sticks by crafting them from planks or logs if necessary. Then, it verifies there are at least 2 strings, searching for and killing spiders to obtain more if needed. The function checks for a nearby crafting table and crafts or places one if not found. Finally, it crafts the fishing rod using the gathered materials.
+}

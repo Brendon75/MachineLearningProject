@@ -1,0 +1,27 @@
+2026-11-28 00:52:32,400 - mineflayer - INFO - Stopping subprocess.
+2026-11-28 00:52:33,407 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-28 00:52:34,571 - mineflayer - INFO - Server started on port 3000
+2026-11-28 00:52:34,572 - mineflayer - INFO - Subprocess is ready.
+2026-11-28 00:52:34,598 - mineflayer - INFO - {
+2026-11-28 00:52:34,598 - mineflayer - INFO - port: [33m53166[39m,
+2026-11-28 00:52:34,598 - mineflayer - INFO - reset: [32m'hard'[39m,
+2026-11-28 00:52:34,598 - mineflayer - INFO - inventory: {},
+2026-11-28 00:52:34,599 - mineflayer - INFO - equipment: [],
+2026-11-28 00:52:34,599 - mineflayer - INFO - spread: [33mfalse[39m,
+2026-11-28 00:52:34,599 - mineflayer - INFO - waitTicks: [33m20[39m,
+2026-11-28 00:52:34,599 - mineflayer - INFO - position: [1mnull[22m
+2026-11-28 00:52:34,599 - mineflayer - INFO - }
+2026-11-28 00:52:36,841 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-28 00:52:42,956 - mineflayer - INFO - Stopping subprocess.
+2026-11-28 00:52:44,043 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-28 00:52:45,209 - mineflayer - INFO - Server started on port 3000
+2026-11-28 00:52:45,209 - mineflayer - INFO - Subprocess is ready.
+2026-11-28 00:52:45,230 - mineflayer - INFO - {
+2026-11-28 00:52:45,232 - mineflayer - INFO - port: [33m53166[39m,
+2026-11-28 00:52:45,232 - mineflayer - INFO - reset: [32m'hard'[39m,
+2026-11-28 00:52:45,232 - mineflayer - INFO - inventory: {},
+2026-11-28 00:52:45,232 - mineflayer - INFO - equipment: [],
+2026-11-28 00:52:45,232 - mineflayer - INFO - spread: [33mfalse[39m,
+2026-11-28 00:52:45,232 - mineflayer - INFO - waitTicks: [33m20[39m,
+2026-11-28 00:52:45,232 - mineflayer - INFO - position: [1mnull[22m
+2026-11-28 00:52:45,232 - mineflayer - INFO - }

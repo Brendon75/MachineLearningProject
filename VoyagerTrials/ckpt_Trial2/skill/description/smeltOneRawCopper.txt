@@ -1,0 +1,3 @@
+async function smeltOneRawCopper(bot) {
+    // The function smelts one raw copper into a copper ingot if the bot does not already have a copper ingot. It first checks for the presence of raw copper and a furnace in the inventory, returning if either is missing. If a furnace block is not nearby, it places one next to the bot. It then verifies the availability of coal as fuel before proceeding to smelt one raw copper using one coal. Finally, it checks if the smelting was successful by confirming the presence of a copper ingot in the inventory.
+}

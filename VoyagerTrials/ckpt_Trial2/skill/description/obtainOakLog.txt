@@ -1,0 +1,3 @@
+async function obtainOakLog(bot) {
+    // The function attempts to obtain at least one oak log by first checking if the inventory already contains one. If not found nearby within a 32-block radius, it explores in multiple random directions up to five attempts to locate an oak log block. Once an oak log block is found, it proceeds to mine one oak log. If no oak logs are found after exploring, the function terminates without obtaining any. The process involves searching, exploring, and mining to ensure the acquisition of an oak log.
+}

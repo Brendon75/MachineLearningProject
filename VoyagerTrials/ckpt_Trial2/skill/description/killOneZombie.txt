@@ -1,0 +1,3 @@
+async function killOneZombie(bot) {
+    // The function attempts to find the nearest zombie within 32 blocks or explores the surroundings until one is found. If the bot's health is low, it consumes an apple if available before engaging in combat. It then equips the best available pickaxe weapon, prioritizing iron, stone, and wooden pickaxes, or uses bare hands if none are found. The bot proceeds to attack the zombie for up to 300 ticks. After the attack, it checks if the zombie is still nearby to confirm whether the zombie was successfully killed.
+}

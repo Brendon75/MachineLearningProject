@@ -1,0 +1,199 @@
+2026-11-23 21:15:24,528 - mineflayer - INFO - Stopping subprocess.
+2026-11-23 21:15:25,529 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-23 21:15:26,634 - mineflayer - INFO - Server started on port 3000
+2026-11-23 21:15:26,636 - mineflayer - INFO - Subprocess is ready.
+2026-11-23 21:15:26,667 - mineflayer - INFO - {
+2026-11-23 21:15:26,667 - mineflayer - INFO - port: [33m52570[39m,
+2026-11-23 21:15:26,667 - mineflayer - INFO - reset: [32m'soft'[39m,
+2026-11-23 21:15:26,667 - mineflayer - INFO - inventory: {},
+2026-11-23 21:15:26,687 - mineflayer - INFO - equipment: [],
+2026-11-23 21:15:26,687 - mineflayer - INFO - spread: [33mfalse[39m,
+2026-11-23 21:15:26,687 - mineflayer - INFO - waitTicks: [33m20[39m,
+2026-11-23 21:15:26,687 - mineflayer - INFO - position: [1mnull[22m
+2026-11-23 21:15:26,687 - mineflayer - INFO - }
+2026-11-23 21:15:29,202 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-23 21:15:31,423 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-23 21:16:01,605 - mineflayer - INFO - Stopping subprocess.
+2026-11-23 21:16:02,651 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-23 21:16:03,900 - mineflayer - INFO - Server started on port 3000
+2026-11-23 21:16:03,900 - mineflayer - INFO - Subprocess is ready.
+2026-11-23 21:16:03,946 - mineflayer - INFO - {
+2026-11-23 21:16:03,946 - mineflayer - INFO - port: [33m52570[39m,
+2026-11-23 21:16:03,946 - mineflayer - INFO - reset: [32m'soft'[39m,
+2026-11-23 21:16:03,946 - mineflayer - INFO - inventory: {},
+2026-11-23 21:16:03,946 - mineflayer - INFO - equipment: [],
+2026-11-23 21:16:03,946 - mineflayer - INFO - spread: [33mfalse[39m,
+2026-11-23 21:16:03,947 - mineflayer - INFO - waitTicks: [33m20[39m,
+2026-11-23 21:16:03,947 - mineflayer - INFO - position: [1mnull[22m
+2026-11-23 21:16:03,947 - mineflayer - INFO - }
+2026-11-23 21:16:06,398 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-23 21:16:08,565 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-23 21:16:16,900 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-23 21:16:17,951 - mineflayer - INFO - PartialReadError: Read error for undefined : Missing characters in string, found size is 77 expected size was 1865
+2026-11-23 21:16:17,951 - mineflayer - INFO - at new ExtendableError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:63:13)
+2026-11-23 21:16:17,951 - mineflayer - INFO - at new PartialReadError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:70:5)
+2026-11-23 21:16:17,951 - mineflayer - INFO - at Object.shortString (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2473:15)
+2026-11-23 21:16:17,952 - mineflayer - INFO - at Object.readPString [as nbtTagName] (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:30:35)
+2026-11-23 21:16:17,952 - mineflayer - INFO - at Object.nbt (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:83:61)
+2026-11-23 21:16:17,952 - mineflayer - INFO - at Object.entityMetadataItem (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:279:34)
+2026-11-23 21:16:17,952 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:300:75)
+2026-11-23 21:16:17,952 - mineflayer - INFO - at Object.entityMetadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:302:9)
+2026-11-23 21:16:17,952 - mineflayer - INFO - at Object.packet_entity_metadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:1817:73)
+2026-11-23 21:16:17,952 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2436:70)
+2026-11-23 21:16:17,953 - mineflayer - INFO - PartialReadError: Read error for undefined : Missing characters in string, found size is 77 expected size was 1865
+2026-11-23 21:16:17,953 - mineflayer - INFO - at new ExtendableError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:63:13)
+2026-11-23 21:16:17,953 - mineflayer - INFO - at new PartialReadError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:70:5)
+2026-11-23 21:16:17,954 - mineflayer - INFO - at Object.shortString (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2473:15)
+2026-11-23 21:16:17,954 - mineflayer - INFO - at Object.readPString [as nbtTagName] (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:30:35)
+2026-11-23 21:16:17,954 - mineflayer - INFO - at Object.nbt (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:83:61)
+2026-11-23 21:16:17,954 - mineflayer - INFO - at Object.entityMetadataItem (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:279:34)
+2026-11-23 21:16:17,954 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:300:75)
+2026-11-23 21:16:17,954 - mineflayer - INFO - at Object.entityMetadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:302:9)
+2026-11-23 21:16:17,954 - mineflayer - INFO - at Object.packet_entity_metadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:1817:73)
+2026-11-23 21:16:17,954 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2436:70)
+2026-11-23 21:16:17,954 - mineflayer - INFO - PartialReadError: Read error for undefined : Missing characters in string, found size is 77 expected size was 1865
+2026-11-23 21:16:17,956 - mineflayer - INFO - at new ExtendableError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:63:13)
+2026-11-23 21:16:17,956 - mineflayer - INFO - at new PartialReadError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:70:5)
+2026-11-23 21:16:17,956 - mineflayer - INFO - at Object.shortString (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2473:15)
+2026-11-23 21:16:17,956 - mineflayer - INFO - at Object.readPString [as nbtTagName] (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:30:35)
+2026-11-23 21:16:17,956 - mineflayer - INFO - at Object.nbt (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:83:61)
+2026-11-23 21:16:17,956 - mineflayer - INFO - at Object.entityMetadataItem (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:279:34)
+2026-11-23 21:16:17,956 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:300:75)
+2026-11-23 21:16:17,956 - mineflayer - INFO - at Object.entityMetadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:302:9)
+2026-11-23 21:16:17,956 - mineflayer - INFO - at Object.packet_entity_metadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:1817:73)
+2026-11-23 21:16:17,956 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2436:70)
+2026-11-23 21:16:32,812 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-23 21:16:45,910 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-23 21:17:01,510 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-23 21:17:39,504 - mineflayer - INFO - No path to wheat at (105, 74, 162)! Skip it!
+2026-11-23 21:17:44,555 - mineflayer - INFO - No path to wheat at (109, 75, 163)! Skip it!
+2026-11-23 21:17:49,599 - mineflayer - INFO - No path to wheat at (111, 74, 161)! Skip it!
+2026-11-23 21:17:54,657 - mineflayer - INFO - No path to wheat at (110, 74, 160)! Skip it!
+2026-11-23 21:18:00,801 - mineflayer - INFO - No path to wheat at (109, 75, 160)! Skip it!
+2026-11-23 21:18:05,851 - mineflayer - INFO - No path to wheat at (109, 74, 159)! Skip it!
+2026-11-23 21:18:10,899 - mineflayer - INFO - No path to wheat at (110, 72, 159)! Skip it!
+2026-11-23 21:18:15,960 - mineflayer - INFO - No path to wheat at (110, 71, 158)! Skip it!
+2026-11-23 21:18:21,025 - mineflayer - INFO - No path to wheat at (112, 71, 159)! Skip it!
+2026-11-23 21:18:26,050 - mineflayer - INFO - No path to wheat at (112, 71, 160)! Skip it!
+2026-11-23 21:18:32,152 - mineflayer - INFO - No path to wheat at (112, 72, 161)! Skip it!
+2026-11-23 21:18:37,198 - mineflayer - INFO - No path to wheat at (115, 71, 161)! Skip it!
+2026-11-23 21:18:42,249 - mineflayer - INFO - No path to wheat at (116, 71, 162)! Skip it!
+2026-11-23 21:18:47,304 - mineflayer - INFO - No path to wheat at (116, 71, 161)! Skip it!
+2026-11-23 21:18:52,354 - mineflayer - INFO - No path to wheat at (117, 70, 160)! Skip it!
+2026-11-23 21:18:57,403 - mineflayer - INFO - No path to wheat at (117, 70, 159)! Skip it!
+2026-11-23 21:19:02,445 - mineflayer - INFO - No path to wheat at (116, 70, 160)! Skip it!
+2026-11-23 21:19:07,504 - mineflayer - INFO - No path to wheat at (115, 70, 160)! Skip it!
+2026-11-23 21:19:12,535 - mineflayer - INFO - No path to wheat at (117, 70, 158)! Skip it!
+2026-11-23 21:19:17,588 - mineflayer - INFO - No path to wheat at (117, 70, 157)! Skip it!
+2026-11-23 21:19:22,607 - mineflayer - INFO - No path to wheat at (114, 70, 156)! Skip it!
+2026-11-23 21:19:27,640 - mineflayer - INFO - No path to wheat at (113, 70, 156)! Skip it!
+2026-11-23 21:19:32,696 - mineflayer - INFO - No path to wheat at (112, 70, 156)! Skip it!
+2026-11-23 21:19:37,747 - mineflayer - INFO - No path to wheat at (111, 70, 156)! Skip it!
+2026-11-23 21:19:42,800 - mineflayer - INFO - No path to wheat at (110, 70, 157)! Skip it!
+2026-11-23 21:19:49,450 - mineflayer - INFO - No path to wheat at (121, 71, 155)! Skip it!
+2026-11-23 21:19:55,451 - mineflayer - INFO - No path to wheat at (122, 71, 153)! Skip it!
+2026-11-23 21:20:00,538 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-23 21:20:06,070 - mineflayer - INFO - No path to wheat at (126, 72, 154)! Skip it!
+2026-11-23 21:20:11,097 - mineflayer - INFO - No path to wheat at (126, 72, 153)! Skip it!
+2026-11-23 21:20:16,149 - mineflayer - INFO - No path to wheat at (124, 71, 148)! Skip it!
+2026-11-23 21:20:21,158 - mineflayer - INFO - No path to wheat at (124, 71, 147)! Skip it!
+2026-11-23 21:20:26,233 - mineflayer - INFO - No path to wheat at (123, 71, 147)! Skip it!
+2026-11-23 21:20:31,259 - mineflayer - INFO - No path to wheat at (123, 71, 146)! Skip it!
+2026-11-23 21:20:36,315 - mineflayer - INFO - No path to wheat at (124, 71, 144)! Skip it!
+2026-11-23 21:20:41,345 - mineflayer - INFO - No path to wheat at (125, 71, 144)! Skip it!
+2026-11-23 21:20:51,441 - mineflayer - INFO - No path to wheat at (107, 72, 145)! Skip it!
+2026-11-23 21:20:56,518 - mineflayer - INFO - No path to wheat at (107, 72, 146)! Skip it!
+2026-11-23 21:21:01,550 - mineflayer - INFO - No path to wheat at (106, 72, 146)! Skip it!
+2026-11-23 21:21:06,602 - mineflayer - INFO - No path to wheat at (106, 72, 145)! Skip it!
+2026-11-23 21:21:11,649 - mineflayer - INFO - No path to wheat at (105, 72, 146)! Skip it!
+2026-11-23 21:21:16,700 - mineflayer - INFO - No path to wheat at (105, 72, 145)! Skip it!
+2026-11-23 21:21:21,754 - mineflayer - INFO - No path to wheat at (106, 72, 144)! Skip it!
+2026-11-23 21:21:26,803 - mineflayer - INFO - No path to wheat at (107, 72, 144)! Skip it!
+2026-11-23 21:21:31,852 - mineflayer - INFO - No path to wheat at (107, 72, 142)! Skip it!
+2026-11-23 21:21:36,885 - mineflayer - INFO - No path to wheat at (107, 72, 141)! Skip it!
+2026-11-23 21:21:41,905 - mineflayer - INFO - No path to wheat at (107, 72, 140)! Skip it!
+2026-11-23 21:21:46,963 - mineflayer - INFO - No path to wheat at (106, 72, 141)! Skip it!
+2026-11-23 21:21:51,983 - mineflayer - INFO - No path to wheat at (106, 72, 140)! Skip it!
+2026-11-23 21:21:57,003 - mineflayer - INFO - No path to wheat at (105, 72, 141)! Skip it!
+2026-11-23 21:22:02,044 - mineflayer - INFO - No path to wheat at (105, 72, 140)! Skip it!
+2026-11-23 21:22:07,105 - mineflayer - INFO - No path to wheat at (103, 72, 141)! Skip it!
+2026-11-23 21:22:12,140 - mineflayer - INFO - No path to wheat at (103, 72, 140)! Skip it!
+2026-11-23 21:22:17,199 - mineflayer - INFO - No path to wheat at (102, 72, 141)! Skip it!
+2026-11-23 21:22:22,250 - mineflayer - INFO - No path to wheat at (102, 72, 142)! Skip it!
+2026-11-23 21:22:27,303 - mineflayer - INFO - No path to wheat at (101, 72, 142)! Skip it!
+2026-11-23 21:22:32,356 - mineflayer - INFO - No path to wheat at (101, 72, 144)! Skip it!
+2026-11-23 21:22:37,403 - mineflayer - INFO - No path to wheat at (101, 72, 145)! Skip it!
+2026-11-23 21:22:42,456 - mineflayer - INFO - No path to wheat at (102, 72, 146)! Skip it!
+2026-11-23 21:22:47,501 - mineflayer - INFO - No path to wheat at (103, 72, 146)! Skip it!
+2026-11-23 21:22:52,557 - mineflayer - INFO - No path to wheat at (103, 72, 145)! Skip it!
+2026-11-23 21:22:57,610 - mineflayer - INFO - No path to wheat at (102, 72, 145)! Skip it!
+2026-11-23 21:23:02,632 - mineflayer - INFO - No path to wheat at (102, 72, 140)! Skip it!
+2026-11-23 21:23:07,654 - mineflayer - INFO - No path to wheat at (101, 72, 140)! Skip it!
+2026-11-23 21:23:12,707 - mineflayer - INFO - No path to wheat at (93, 70, 146)! Skip it!
+2026-11-23 21:23:17,750 - mineflayer - INFO - No path to wheat at (92, 70, 145)! Skip it!
+2026-11-23 21:23:22,790 - mineflayer - INFO - No path to wheat at (91, 70, 145)! Skip it!
+2026-11-23 21:23:27,803 - mineflayer - INFO - No path to wheat at (90, 68, 150)! Skip it!
+2026-11-23 21:23:32,852 - mineflayer - INFO - No path to wheat at (89, 69, 150)! Skip it!
+2026-11-23 21:23:37,907 - mineflayer - INFO - No path to wheat at (86, 70, 149)! Skip it!
+2026-11-23 21:23:42,961 - mineflayer - INFO - No path to wheat at (85, 70, 150)! Skip it!
+2026-11-23 21:23:48,020 - mineflayer - INFO - No path to wheat at (84, 70, 150)! Skip it!
+2026-11-23 21:23:53,100 - mineflayer - INFO - No path to wheat at (84, 70, 149)! Skip it!
+2026-11-23 21:23:58,152 - mineflayer - INFO - No path to wheat at (85, 70, 148)! Skip it!
+2026-11-23 21:24:03,203 - mineflayer - INFO - No path to wheat at (86, 70, 147)! Skip it!
+2026-11-23 21:24:08,254 - mineflayer - INFO - No path to wheat at (85, 70, 147)! Skip it!
+2026-11-23 21:24:13,328 - mineflayer - INFO - No path to wheat at (84, 70, 148)! Skip it!
+2026-11-23 21:24:18,350 - mineflayer - INFO - No path to wheat at (83, 70, 149)! Skip it!
+2026-11-23 21:24:23,417 - mineflayer - INFO - No path to wheat at (82, 70, 148)! Skip it!
+2026-11-23 21:24:28,493 - mineflayer - INFO - No path to wheat at (82, 70, 147)! Skip it!
+2026-11-23 21:24:33,550 - mineflayer - INFO - No path to wheat at (82, 70, 146)! Skip it!
+2026-11-23 21:24:44,389 - mineflayer - INFO - No path to wheat at (93, 66, 150)! Skip it!
+2026-11-23 21:32:21,623 - mineflayer - INFO - No path to wheat at (92, 63, 150)! Skip it!
+2026-11-23 21:33:46,745 - mineflayer - INFO - PartialReadError: Read error for undefined : Missing characters in string, found size is 77 expected size was 1865
+2026-11-23 21:33:46,745 - mineflayer - INFO - at new ExtendableError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:63:13)
+2026-11-23 21:33:46,745 - mineflayer - INFO - at new PartialReadError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:70:5)
+2026-11-23 21:33:46,745 - mineflayer - INFO - at Object.shortString (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2473:15)
+2026-11-23 21:33:46,745 - mineflayer - INFO - at Object.readPString [as nbtTagName] (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:30:35)
+2026-11-23 21:33:46,745 - mineflayer - INFO - at Object.nbt (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:83:61)
+2026-11-23 21:33:46,745 - mineflayer - INFO - at Object.entityMetadataItem (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:279:34)
+2026-11-23 21:33:46,745 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:300:75)
+2026-11-23 21:33:46,745 - mineflayer - INFO - at Object.entityMetadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:302:9)
+2026-11-23 21:33:46,745 - mineflayer - INFO - at Object.packet_entity_metadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:1817:73)
+2026-11-23 21:33:46,745 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2436:70)
+2026-11-23 21:33:46,746 - mineflayer - INFO - PartialReadError: Read error for undefined : Missing characters in string, found size is 77 expected size was 1865
+2026-11-23 21:33:46,746 - mineflayer - INFO - at new ExtendableError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:63:13)
+2026-11-23 21:33:46,746 - mineflayer - INFO - at new PartialReadError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:70:5)
+2026-11-23 21:33:46,746 - mineflayer - INFO - at Object.shortString (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2473:15)
+2026-11-23 21:33:46,746 - mineflayer - INFO - at Object.readPString [as nbtTagName] (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:30:35)
+2026-11-23 21:33:46,746 - mineflayer - INFO - at Object.nbt (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:83:61)
+2026-11-23 21:33:46,746 - mineflayer - INFO - at Object.entityMetadataItem (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:279:34)
+2026-11-23 21:33:46,746 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:300:75)
+2026-11-23 21:33:46,746 - mineflayer - INFO - at Object.entityMetadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:302:9)
+2026-11-23 21:33:46,746 - mineflayer - INFO - at Object.packet_entity_metadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:1817:73)
+2026-11-23 21:33:46,746 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2436:70)
+2026-11-23 21:34:10,298 - mineflayer - INFO - No path to wheat at (106, 68, 126)! Skip it!
+2026-11-23 21:34:15,349 - mineflayer - INFO - No path to wheat at (107, 68, 127)! Skip it!
+2026-11-23 21:34:20,402 - mineflayer - INFO - No path to wheat at (111, 68, 127)! Skip it!
+2026-11-23 21:34:34,150 - mineflayer - INFO - No path to wheat at (114, 78, 164)! Skip it!
+2026-11-23 21:34:39,212 - mineflayer - INFO - No path to wheat at (115, 78, 164)! Skip it!
+2026-11-23 21:34:45,332 - mineflayer - INFO - No path to wheat at (115, 79, 165)! Skip it!
+2026-11-23 21:34:50,354 - mineflayer - INFO - No path to wheat at (109, 77, 166)! Skip it!
+2026-11-23 21:34:55,418 - mineflayer - INFO - No path to wheat at (105, 76, 166)! Skip it!
+2026-11-23 21:35:00,451 - mineflayer - INFO - No path to wheat at (104, 76, 166)! Skip it!
+2026-11-23 21:35:06,598 - mineflayer - INFO - No path to wheat at (104, 77, 167)! Skip it!
+2026-11-23 21:35:11,655 - mineflayer - INFO - No path to wheat at (103, 77, 167)! Skip it!
+2026-11-23 21:35:16,697 - mineflayer - INFO - No path to wheat at (102, 77, 168)! Skip it!
+2026-11-23 21:35:22,801 - mineflayer - INFO - No path to wheat at (102, 78, 169)! Skip it!
+2026-11-23 21:35:28,927 - mineflayer - INFO - No path to wheat at (103, 78, 169)! Skip it!
+2026-11-23 21:35:35,197 - mineflayer - INFO - No path to wheat at (104, 79, 169)! Skip it!
+2026-11-23 21:35:40,252 - mineflayer - INFO - No path to wheat at (105, 78, 168)! Skip it!
+2026-11-23 21:35:45,303 - mineflayer - INFO - No path to wheat at (103, 76, 166)! Skip it!
+2026-11-23 21:35:50,368 - mineflayer - INFO - No path to wheat at (103, 76, 165)! Skip it!
+2026-11-23 21:35:55,397 - mineflayer - INFO - No path to wheat at (102, 76, 166)! Skip it!
+2026-11-23 21:36:00,448 - mineflayer - INFO - No path to wheat at (101, 76, 166)! Skip it!
+2026-11-23 21:36:05,502 - mineflayer - INFO - No path to wheat at (98, 76, 165)! Skip it!
+2026-11-23 21:36:10,555 - mineflayer - INFO - No path to wheat at (97, 76, 166)! Skip it!
+2026-11-23 21:36:15,607 - mineflayer - INFO - No path to wheat at (96, 76, 166)! Skip it!
+2026-11-23 21:36:20,645 - mineflayer - INFO - No path to wheat at (96, 75, 165)! Skip it!
+2026-11-23 21:36:25,661 - mineflayer - INFO - No path to wheat at (96, 75, 164)! Skip it!
+2026-11-23 21:36:30,734 - mineflayer - INFO - No path to wheat at (97, 75, 164)! Skip it!
+2026-11-23 21:36:35,796 - mineflayer - INFO - No path to wheat at (95, 75, 165)! Skip it!

@@ -1,0 +1,3 @@
+async function equipShield(bot) {
+    // The function equips a shield in the off-hand slot if it is not already equipped. It first checks if a shield is currently equipped in the off-hand. If not, it searches the inventory for a shield item. If a shield is found, it equips the shield in the off-hand slot. Finally, it verifies whether the shield was successfully equipped and provides feedback accordingly.
+}

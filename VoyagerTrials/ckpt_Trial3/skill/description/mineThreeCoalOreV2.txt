@@ -1,0 +1,3 @@
+async function mineThreeCoalOre(bot) {
+    // The function mines 3 coal ore blocks using a pickaxe if available in the inventory. It first checks if the bot has any pickaxe from wooden to netherite. Then it searches for at least 3 coal ore blocks within a 32-block radius. If fewer than 3 are found, it explores in a random direction until enough coal ore blocks are located or the search times out. Once 3 coal ore blocks are found, it proceeds to mine them. Finally, it confirms the amount of coal in the inventory after mining.
+}

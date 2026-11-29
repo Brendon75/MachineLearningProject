@@ -1,0 +1,3 @@
+async function mineThreeCopperOre(bot) {
+    // The function attempts to mine 3 copper ore blocks using a suitable pickaxe (stone or better). It first checks if the bot has an appropriate pickaxe in its inventory. Then it searches for up to 3 copper ore blocks within a 32-block radius. If fewer than 3 are found, it explores in a random direction until enough copper ore blocks are located or a timeout occurs. Once 3 copper ore blocks are found, it proceeds to mine them. Finally, it checks and reports the amount of raw copper now present in the inventory.
+}

@@ -1,0 +1,159 @@
+2026-11-24 17:42:37,774 - mineflayer - INFO - Stopping subprocess.
+2026-11-24 17:42:38,784 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-24 17:42:39,853 - mineflayer - INFO - Server started on port 3000
+2026-11-24 17:42:39,853 - mineflayer - INFO - Subprocess is ready.
+2026-11-24 17:42:39,876 - mineflayer - INFO - {
+2026-11-24 17:42:39,876 - mineflayer - INFO - port: [33m60116[39m,
+2026-11-24 17:42:39,876 - mineflayer - INFO - reset: [32m'soft'[39m,
+2026-11-24 17:42:39,876 - mineflayer - INFO - inventory: {},
+2026-11-24 17:42:39,887 - mineflayer - INFO - equipment: [],
+2026-11-24 17:42:39,887 - mineflayer - INFO - spread: [33mfalse[39m,
+2026-11-24 17:42:39,887 - mineflayer - INFO - waitTicks: [33m20[39m,
+2026-11-24 17:42:39,887 - mineflayer - INFO - position: [1mnull[22m
+2026-11-24 17:42:39,887 - mineflayer - INFO - }
+2026-11-24 17:42:41,829 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-24 17:42:44,337 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-24 17:43:07,707 - mineflayer - INFO - Stopping subprocess.
+2026-11-24 17:43:08,744 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-24 17:43:09,830 - mineflayer - INFO - Server started on port 3000
+2026-11-24 17:43:09,830 - mineflayer - INFO - Subprocess is ready.
+2026-11-24 17:43:09,851 - mineflayer - INFO - {
+2026-11-24 17:43:09,852 - mineflayer - INFO - port: [33m60116[39m,
+2026-11-24 17:43:09,852 - mineflayer - INFO - reset: [32m'soft'[39m,
+2026-11-24 17:43:09,852 - mineflayer - INFO - inventory: {},
+2026-11-24 17:43:09,852 - mineflayer - INFO - equipment: [],
+2026-11-24 17:43:09,852 - mineflayer - INFO - spread: [33mfalse[39m,
+2026-11-24 17:43:09,852 - mineflayer - INFO - waitTicks: [33m20[39m,
+2026-11-24 17:43:09,852 - mineflayer - INFO - position: [1mnull[22m
+2026-11-24 17:43:09,852 - mineflayer - INFO - }
+2026-11-24 17:43:11,499 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-24 17:43:14,065 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-24 17:43:25,016 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-24 17:43:48,980 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-24 17:45:04,769 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-24 17:45:28,584 - mineflayer - INFO - Timeout: Took to long to decide path to goal!
+2026-11-24 17:45:28,584 - mineflayer - INFO - at error (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\mineflayer-pathfinder\lib\goto.js:2:15)
+2026-11-24 17:45:28,585 - mineflayer - INFO - at EventEmitter.noPathListener (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\mineflayer-pathfinder\lib\goto.js:28:17)
+2026-11-24 17:45:28,585 - mineflayer - INFO - at EventEmitter.emit (node:events:508:28)
+2026-11-24 17:45:28,585 - mineflayer - INFO - at EventEmitter.monitorMovement (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\mineflayer-pathfinder\index.js:446:11)
+2026-11-24 17:45:28,585 - mineflayer - INFO - at EventEmitter.emit (node:events:520:35)
+2026-11-24 17:45:28,585 - mineflayer - INFO - at tickPhysics (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\mineflayer\lib\plugins\physics.js:85:11)
+2026-11-24 17:45:28,585 - mineflayer - INFO - at Timeout.doPhysics [as _onTimeout] (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\mineflayer\lib\plugins\physics.js:72:7)
+2026-11-24 17:45:28,585 - mineflayer - INFO - at listOnTimeout (node:internal/timers:605:17)
+2026-11-24 17:45:28,585 - mineflayer - INFO - at process.processTimers (node:internal/timers:541:7)
+2026-11-24 17:45:28,585 - mineflayer - INFO - Took to long to decide path to goal!
+2026-11-24 17:45:43,684 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-24 17:46:31,785 - mineflayer - INFO - Stopping subprocess.
+2026-11-24 17:46:32,833 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-24 17:46:34,011 - mineflayer - INFO - Server started on port 3000
+2026-11-24 17:46:34,011 - mineflayer - INFO - Subprocess is ready.
+2026-11-24 17:46:34,058 - mineflayer - INFO - {
+2026-11-24 17:46:34,058 - mineflayer - INFO - port: [33m60116[39m,
+2026-11-24 17:46:34,058 - mineflayer - INFO - reset: [32m'soft'[39m,
+2026-11-24 17:46:34,058 - mineflayer - INFO - inventory: {},
+2026-11-24 17:46:34,058 - mineflayer - INFO - equipment: [],
+2026-11-24 17:46:34,058 - mineflayer - INFO - spread: [33mfalse[39m,
+2026-11-24 17:46:34,059 - mineflayer - INFO - waitTicks: [33m20[39m,
+2026-11-24 17:46:34,059 - mineflayer - INFO - position: [1mnull[22m
+2026-11-24 17:46:34,059 - mineflayer - INFO - }
+2026-11-24 17:46:36,245 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-24 17:46:38,753 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-24 17:46:49,216 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-24 17:47:02,456 - mineflayer - INFO - No path to andesite at (49, 46, -55)! Skip it!
+2026-11-24 17:47:07,509 - mineflayer - INFO - No path to andesite at (50, 46, -51)! Skip it!
+2026-11-24 17:48:44,455 - mineflayer - INFO - No path to andesite at (50, 46, -52)! Skip it!
+2026-11-24 17:49:01,108 - mineflayer - INFO - No path to andesite at (49, 46, -51)! Skip it!
+2026-11-24 17:50:38,357 - mineflayer - INFO - No path to andesite at (56, 45, -44)! Skip it!
+2026-11-24 17:50:48,952 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-24 17:51:03,090 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-24 17:51:12,798 - mineflayer - INFO - No path to andesite at (47, 46, -46)! Skip it!
+2026-11-24 17:53:07,307 - mineflayer - INFO - No path to andesite at (46, 46, -45)! Skip it!
+2026-11-24 17:53:10,986 - mineflayer - INFO - andesite at (46, 46, -46) is not safe to break! Skip it!
+2026-11-24 17:53:16,005 - mineflayer - INFO - No path to andesite at (46, 46, -47)! Skip it!
+2026-11-24 17:55:15,696 - mineflayer - INFO - No path to andesite at (45, 46, -47)! Skip it!
+2026-11-24 17:55:19,280 - mineflayer - INFO - andesite at (45, 46, -46) is not safe to break! Skip it!
+2026-11-24 17:55:24,306 - mineflayer - INFO - No path to andesite at (45, 46, -45)! Skip it!
+2026-11-24 17:55:27,980 - mineflayer - INFO - andesite at (44, 46, -45) is not safe to break! Skip it!
+2026-11-24 17:55:32,991 - mineflayer - INFO - No path to andesite at (43, 46, -44)! Skip it!
+2026-11-24 17:55:41,552 - mineflayer - INFO - No path to andesite at (44, 46, -43)! Skip it!
+2026-11-24 17:55:50,101 - mineflayer - INFO - No path to andesite at (44, 46, -40)! Skip it!
+2026-11-24 17:55:53,743 - mineflayer - INFO - andesite at (43, 46, -39) is not safe to break! Skip it!
+2026-11-24 17:55:58,758 - mineflayer - INFO - No path to andesite at (43, 46, -38)! Skip it!
+2026-11-24 17:56:02,439 - mineflayer - INFO - andesite at (43, 46, -37) is not safe to break! Skip it!
+2026-11-24 17:56:07,454 - mineflayer - INFO - No path to andesite at (43, 46, -36)! Skip it!
+2026-11-24 17:56:11,089 - mineflayer - INFO - andesite at (42, 46, -37) is not safe to break! Skip it!
+2026-11-24 17:56:16,107 - mineflayer - INFO - No path to andesite at (42, 46, -38)! Skip it!
+2026-11-24 17:56:19,734 - mineflayer - INFO - andesite at (42, 46, -39) is not safe to break! Skip it!
+2026-11-24 17:56:24,756 - mineflayer - INFO - No path to andesite at (41, 46, -38)! Skip it!
+2026-11-24 17:56:28,392 - mineflayer - INFO - andesite at (41, 46, -39) is not safe to break! Skip it!
+2026-11-24 17:56:33,409 - mineflayer - INFO - No path to andesite at (41, 46, -40)! Skip it!
+2026-11-24 17:56:37,092 - mineflayer - INFO - andesite at (42, 46, -40) is not safe to break! Skip it!
+2026-11-24 17:56:42,106 - mineflayer - INFO - No path to andesite at (43, 46, -40)! Skip it!
+2026-11-24 17:56:50,717 - mineflayer - INFO - No path to andesite at (44, 46, -41)! Skip it!
+2026-11-24 17:56:59,289 - mineflayer - INFO - No path to andesite at (43, 46, -41)! Skip it!
+2026-11-24 17:57:07,857 - mineflayer - INFO - No path to andesite at (43, 46, -42)! Skip it!
+2026-11-24 17:57:11,493 - mineflayer - INFO - andesite at (42, 46, -41) is not safe to break! Skip it!
+2026-11-24 17:57:16,510 - mineflayer - INFO - No path to andesite at (41, 46, -41)! Skip it!
+2026-11-24 17:57:20,179 - mineflayer - INFO - andesite at (42, 46, -42) is not safe to break! Skip it!
+2026-11-24 17:57:25,198 - mineflayer - INFO - No path to andesite at (41, 46, -42)! Skip it!
+2026-11-24 17:57:28,878 - mineflayer - INFO - andesite at (42, 46, -43) is not safe to break! Skip it!
+2026-11-24 17:57:33,896 - mineflayer - INFO - No path to andesite at (43, 46, -43)! Skip it!
+2026-11-24 17:57:37,584 - mineflayer - INFO - andesite at (42, 46, -44) is not safe to break! Skip it!
+2026-11-24 17:57:42,607 - mineflayer - INFO - No path to andesite at (41, 46, -43)! Skip it!
+2026-11-24 17:57:46,241 - mineflayer - INFO - andesite at (40, 46, -42) is not safe to break! Skip it!
+2026-11-24 17:57:51,255 - mineflayer - INFO - No path to andesite at (40, 46, -41)! Skip it!
+2026-11-24 17:57:54,893 - mineflayer - INFO - andesite at (40, 46, -40) is not safe to break! Skip it!
+2026-11-24 17:57:59,905 - mineflayer - INFO - No path to andesite at (39, 46, -41)! Skip it!
+2026-11-24 17:58:05,729 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-24 17:58:15,897 - mineflayer - INFO - No path to andesite at (38, 47, -38)! Skip it!
+2026-11-24 17:58:19,531 - mineflayer - INFO - andesite at (38, 47, -37) is not safe to break! Skip it!
+2026-11-24 17:58:24,543 - mineflayer - INFO - No path to andesite at (37, 47, -38)! Skip it!
+2026-11-24 17:58:30,927 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-24 17:58:32,694 - mineflayer - INFO - andesite at (38, 47, -38) is not safe to break! Skip it!
+2026-11-24 17:58:41,285 - mineflayer - INFO - No path to andesite at (38, 47, -37)! Skip it!
+2026-11-24 17:58:44,938 - mineflayer - INFO - andesite at (37, 47, -38) is not safe to break! Skip it!
+2026-11-24 17:58:49,942 - mineflayer - INFO - No path to andesite at (37, 46, -37)! Skip it!
+2026-11-24 17:59:02,059 - mineflayer - INFO - No path to andesite at (38, 46, -37)! Skip it!
+2026-11-24 17:59:05,691 - mineflayer - INFO - andesite at (38, 46, -36) is not safe to break! Skip it!
+2026-11-24 17:59:10,708 - mineflayer - INFO - No path to andesite at (39, 46, -36)! Skip it!
+2026-11-24 17:59:14,328 - mineflayer - INFO - andesite at (40, 46, -36) is not safe to break! Skip it!
+2026-11-24 17:59:19,357 - mineflayer - INFO - No path to andesite at (41, 46, -35)! Skip it!
+2026-11-24 17:59:27,950 - mineflayer - INFO - No path to andesite at (42, 46, -34)! Skip it!
+2026-11-24 17:59:31,639 - mineflayer - INFO - andesite at (41, 46, -33) is not safe to break! Skip it!
+2026-11-24 17:59:36,642 - mineflayer - INFO - No path to andesite at (40, 46, -33)! Skip it!
+2026-11-24 17:59:45,205 - mineflayer - INFO - No path to andesite at (39, 46, -33)! Skip it!
+2026-11-24 17:59:48,835 - mineflayer - INFO - andesite at (38, 46, -33) is not safe to break! Skip it!
+2026-11-24 17:59:53,859 - mineflayer - INFO - No path to andesite at (37, 46, -33)! Skip it!
+2026-11-24 17:59:57,541 - mineflayer - INFO - andesite at (36, 46, -33) is not safe to break! Skip it!
+2026-11-24 18:00:02,555 - mineflayer - INFO - No path to andesite at (37, 46, -34)! Skip it!
+2026-11-24 18:00:06,186 - mineflayer - INFO - andesite at (38, 46, -34) is not safe to break! Skip it!
+2026-11-24 18:00:11,200 - mineflayer - INFO - No path to andesite at (39, 46, -34)! Skip it!
+2026-11-24 18:00:14,836 - mineflayer - INFO - andesite at (40, 46, -34) is not safe to break! Skip it!
+2026-11-24 18:00:19,857 - mineflayer - INFO - No path to andesite at (41, 46, -34)! Skip it!
+2026-11-24 18:00:23,481 - mineflayer - INFO - andesite at (42, 46, -35) is not safe to break! Skip it!
+2026-11-24 18:00:28,502 - mineflayer - INFO - No path to andesite at (43, 46, -35)! Skip it!
+2026-11-24 18:00:37,048 - mineflayer - INFO - No path to andesite at (43, 46, -36)! Skip it!
+2026-11-24 18:00:40,639 - mineflayer - INFO - andesite at (42, 46, -36) is not safe to break! Skip it!
+2026-11-24 18:00:45,658 - mineflayer - INFO - No path to andesite at (42, 46, -37)! Skip it!
+2026-11-24 18:00:49,327 - mineflayer - INFO - andesite at (43, 46, -37) is not safe to break! Skip it!
+2026-11-24 18:00:54,350 - mineflayer - INFO - No path to andesite at (43, 46, -38)! Skip it!
+2026-11-24 18:00:58,029 - mineflayer - INFO - andesite at (42, 46, -38) is not safe to break! Skip it!
+2026-11-24 18:01:03,046 - mineflayer - INFO - No path to andesite at (43, 46, -39)! Skip it!
+2026-11-24 18:01:06,678 - mineflayer - INFO - andesite at (42, 46, -39) is not safe to break! Skip it!
+2026-11-24 18:01:11,699 - mineflayer - INFO - No path to andesite at (42, 46, -40)! Skip it!
+2026-11-24 18:01:15,330 - mineflayer - INFO - andesite at (43, 46, -40) is not safe to break! Skip it!
+2026-11-24 18:01:20,345 - mineflayer - INFO - No path to andesite at (44, 46, -40)! Skip it!
+2026-11-24 18:01:23,979 - mineflayer - INFO - andesite at (44, 46, -41) is not safe to break! Skip it!
+2026-11-24 18:01:29,005 - mineflayer - INFO - No path to andesite at (43, 46, -41)! Skip it!
+2026-11-24 18:01:32,688 - mineflayer - INFO - andesite at (42, 46, -41) is not safe to break! Skip it!
+2026-11-24 18:01:37,692 - mineflayer - INFO - No path to andesite at (43, 46, -42)! Skip it!
+2026-11-24 18:01:41,329 - mineflayer - INFO - andesite at (42, 46, -42) is not safe to break! Skip it!
+2026-11-24 18:01:46,346 - mineflayer - INFO - No path to andesite at (41, 46, -41)! Skip it!
+2026-11-24 18:01:50,038 - mineflayer - INFO - andesite at (41, 46, -40) is not safe to break! Skip it!
+2026-11-24 18:01:55,041 - mineflayer - INFO - No path to andesite at (41, 46, -39)! Skip it!
+2026-11-24 18:01:58,627 - mineflayer - INFO - andesite at (41, 46, -38) is not safe to break! Skip it!
+2026-11-24 18:02:03,655 - mineflayer - INFO - No path to andesite at (41, 46, -37)! Skip it!
+2026-11-24 18:02:07,329 - mineflayer - INFO - andesite at (41, 46, -36) is not safe to break! Skip it!
+2026-11-24 18:02:12,355 - mineflayer - INFO - No path to andesite at (40, 46, -35)! Skip it!
+2026-11-24 18:02:15,989 - mineflayer - INFO - andesite at (39, 46, -35) is not safe to break! Skip it!
+2026-11-24 18:02:20,993 - mineflayer - INFO - No path to andesite at (38, 46, -35)! Skip it!

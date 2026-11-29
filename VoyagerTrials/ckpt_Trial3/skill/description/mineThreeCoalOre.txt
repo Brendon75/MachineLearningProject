@@ -1,0 +1,3 @@
+async function mineThreeCoalOre(bot) {
+    // The function attempts to mine 3 coal ore blocks using any available pickaxe in the inventory. It first checks if the player has a pickaxe and counts the current amount of coal in the inventory. Then it searches for at least 3 coal ore blocks within a 32-block radius. If not enough coal ore blocks are found nearby, it explores the surroundings until it locates sufficient coal ore. Once 3 coal ore blocks are found, it proceeds to mine them. Finally, it compares the coal count before and after mining to confirm the mining operation.
+}

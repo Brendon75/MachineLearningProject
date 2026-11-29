@@ -1,0 +1,3 @@
+async function gatherEightSweetBerries(bot) {
+    // The function gathers at least 8 sweet berries by first checking the inventory for the required amount. If not enough berries are present, it searches for nearby sweet berry bushes and explores the area up to three times if none are found. If no bushes are found but berries are available, it attempts to plant new bushes on nearby grass blocks and uses bone meal to accelerate growth if possible. The function then harvests mature sweet berry bushes until the inventory contains at least 8 berries, waiting for regrowth if necessary. Throughout the process, it navigates to bushes, activates them to harvest berries, and manages planting and growth cycles to ensure successful berry collection.
+}

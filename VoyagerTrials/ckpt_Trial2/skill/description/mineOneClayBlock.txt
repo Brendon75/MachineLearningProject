@@ -1,0 +1,3 @@
+async function mineOneClayBlock(bot) {
+    // The function attempts to mine one clay block to obtain clay balls if none are already in the inventory. It first checks for existing clay balls and returns if found. If not, it searches for a nearby clay block and explores randomly if none are nearby. It then equips the best available shovel before moving adjacent to the clay block and mining it. After mining, the bot moves to the block's position to pick up the dropped clay balls and waits briefly to ensure collection. Finally, it verifies if clay balls were successfully added to the inventory.
+}

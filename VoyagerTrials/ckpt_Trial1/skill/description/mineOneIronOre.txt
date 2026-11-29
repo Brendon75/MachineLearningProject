@@ -1,0 +1,3 @@
+async function mineOneIronOre(bot) {
+    // The function attempts to mine one raw iron ore if the inventory does not already contain it. It first checks for existing raw iron in the inventory and returns if found. If not, it searches for an iron ore block nearby or explores in a random direction until one is found. Then it equips a stone pickaxe or better from the inventory to mine the iron ore. After mining, it verifies if raw iron has been obtained in the inventory. If successful, it confirms the acquisition; otherwise, it indicates a failure.
+}

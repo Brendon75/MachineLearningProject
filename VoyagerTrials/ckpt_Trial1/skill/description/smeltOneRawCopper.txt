@@ -1,0 +1,3 @@
+async function smeltOneRawCopper(bot) {
+    // The function smelts one raw copper item by first checking if raw copper is available in the inventory. It then looks for a nearby furnace and places one next to the bot if none is found and if a furnace item is available. Next, it selects a fuel source from oak planks, oak logs, or birch logs based on availability in the inventory. The function proceeds to smelt one raw copper using the chosen fuel. Finally, it verifies if the copper ingot has been successfully added to the inventory.
+}

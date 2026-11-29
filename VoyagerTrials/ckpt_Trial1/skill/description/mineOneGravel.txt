@@ -1,0 +1,3 @@
+async function mineOneGravel(bot) {
+    // The function attempts to mine one gravel block if the inventory does not already contain at least one. It first searches for gravel blocks nearby within a certain distance. If none are found, it explores the environment in random directions until it locates gravel or times out. Once gravel is found, it equips the best available shovel from the inventory or defaults to hand or pickaxe if no shovel is present. Then, it mines one gravel block and checks if the gravel was successfully added to the inventory. Finally, it provides feedback on whether the mining was successful or not.
+}

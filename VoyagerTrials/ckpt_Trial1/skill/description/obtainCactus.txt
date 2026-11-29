@@ -1,0 +1,3 @@
+async function obtainCactus(bot) {
+    // The function attempts to obtain a cactus item by first checking if it is already in the inventory. If not found, it searches for a cactus block within a 32-block radius. If no cactus block is nearby, it explores the environment in random directions for up to 60 seconds to locate one. Once a cactus block is found, it proceeds to mine the cactus block. Finally, it verifies whether the cactus item has been successfully added to the inventory.
+}

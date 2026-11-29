@@ -1,0 +1,3 @@
+async function cookOneCod(bot) {
+    // The function attempts to cook one cod by first checking if cooked cod is already in the inventory or if raw cod is available. It then ensures a furnace is nearby, trying to place one if necessary, including placing cobblestone as a base if needed. Next, it checks for fuel such as coal or planks, crafting planks from logs if required. If fuel is available, it proceeds to smelt one cod using the furnace and fuel. Finally, it confirms whether the cooking was successful by checking for cooked cod in the inventory.
+}

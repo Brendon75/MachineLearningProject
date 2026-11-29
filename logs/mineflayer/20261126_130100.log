@@ -1,0 +1,13 @@
+2026-11-26 13:01:02,725 - mineflayer - INFO - Stopping subprocess.
+2026-11-26 13:01:03,736 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-26 13:01:04,732 - mineflayer - INFO - Server started on port 3000
+2026-11-26 13:01:04,732 - mineflayer - INFO - Subprocess is ready.
+2026-11-26 13:01:04,775 - mineflayer - INFO - {
+2026-11-26 13:01:04,775 - mineflayer - INFO - port: [33m49297[39m,
+2026-11-26 13:01:04,775 - mineflayer - INFO - reset: [32m'soft'[39m,
+2026-11-26 13:01:04,775 - mineflayer - INFO - inventory: {},
+2026-11-26 13:01:04,777 - mineflayer - INFO - equipment: [],
+2026-11-26 13:01:04,777 - mineflayer - INFO - spread: [33mfalse[39m,
+2026-11-26 13:01:04,777 - mineflayer - INFO - waitTicks: [33m20[39m,
+2026-11-26 13:01:04,777 - mineflayer - INFO - position: [1mnull[22m
+2026-11-26 13:01:04,777 - mineflayer - INFO - }

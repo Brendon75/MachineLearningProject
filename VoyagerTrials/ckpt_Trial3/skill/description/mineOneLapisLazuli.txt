@@ -1,0 +1,3 @@
+async function mineOneLapisLazuli(bot) {
+    // The function attempts to mine one lapis lazuli ore block if the bot does not already have lapis lazuli in its inventory. It first checks if the bot has a suitable pickaxe (stone or better) to mine lapis ore. Then it searches for a lapis ore block nearby within a 32-block radius. If no lapis ore is found nearby, it explores the surroundings in random directions until it finds one or times out. Once a lapis ore block is located, it proceeds to mine one block of lapis ore. Finally, it verifies if the lapis lazuli was successfully added to the inventory.
+}

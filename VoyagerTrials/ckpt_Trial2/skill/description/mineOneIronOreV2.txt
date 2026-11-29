@@ -1,0 +1,3 @@
+async function mineOneIronOre(bot) {
+    // The function attempts to mine one iron ore block if the bot does not already have raw iron or iron ore in its inventory. It first searches for a nearby iron ore block within a 32-block radius and explores the environment if none is found. Then, it checks the inventory for a stone pickaxe or better and equips it if available. After equipping the appropriate pickaxe, the bot mines one iron ore block. Finally, it verifies if the mining was successful by checking the inventory for raw iron or iron ore.
+}

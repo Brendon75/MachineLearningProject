@@ -1,0 +1,3 @@
+async function mineOneAndesite(bot) {
+    // The function attempts to mine one andesite block if the player does not already have it in their inventory. It first checks for andesite nearby and explores the surroundings if none is found within a certain distance. Then, it equips either a stone or wooden pickaxe from the inventory to prepare for mining. After equipping the pickaxe, it mines one andesite block. Finally, it verifies if the andesite was successfully added to the inventory.
+}

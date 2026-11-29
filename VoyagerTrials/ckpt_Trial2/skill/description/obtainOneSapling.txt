@@ -1,0 +1,3 @@
+async function obtainOneSapling(bot) {
+    // The function attempts to obtain one sapling by first checking if the bot already has any sapling in its inventory. If not, it searches for nearby leaf blocks to break in order to get a sapling drop. If no leaves are found nearby, it explores in random directions until it finds leaf blocks. The bot then breaks leaf blocks one by one, waiting briefly after each break to collect any drops. This process repeats up to a maximum number of attempts or until a sapling is obtained. If unsuccessful after all attempts, it stops trying to obtain a sapling.
+}

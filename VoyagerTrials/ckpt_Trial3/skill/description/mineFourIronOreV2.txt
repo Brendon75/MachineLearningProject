@@ -1,0 +1,3 @@
+async function mineFourIronOre(bot) {
+    // The function aims to mine at least 4 raw iron by first checking the current inventory for raw iron and suitable pickaxes. If there is not enough raw iron, it searches for up to 4 iron ore blocks nearby within a certain distance. If insufficient iron ore blocks are found, it explores in a random direction until enough iron ore is located or a timeout occurs. Once enough iron ore blocks are found, it mines the required amount to reach at least 4 raw iron in the inventory. Finally, it verifies if the mining was successful by recounting the raw iron in the inventory.
+}

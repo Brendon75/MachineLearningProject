@@ -1,0 +1,3 @@
+async function mineOneGranite(bot) {
+    // The function attempts to mine one granite block if the inventory does not already contain at least one. It first checks the inventory for granite, and if none is found, it searches for a granite block within a 32-block radius. If no granite is nearby, it explores in a random direction for up to 60 seconds until a granite block is found. Once a granite block is located, it proceeds to mine one granite block. If no granite is found after exploring, the function terminates without mining.
+}

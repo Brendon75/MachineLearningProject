@@ -1,0 +1,3 @@
+async function obtainBirchLog(bot) {
+    // The function attempts to obtain a birch log by first checking if one is already in the inventory. If not found, it searches for a birch log block within a 32-block radius. If no birch log block is nearby, it explores in a random direction for up to 60 seconds until it finds one. Once a birch log block is located, it proceeds to mine one birch log block. If no birch log is found after exploring, the function terminates without mining.
+}

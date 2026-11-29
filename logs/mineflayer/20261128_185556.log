@@ -1,0 +1,1284 @@
+2026-11-28 18:56:00,387 - mineflayer - INFO - Stopping subprocess.
+2026-11-28 18:56:01,399 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-28 18:56:07,277 - mineflayer - INFO - node:events:486
+2026-11-28 18:56:07,278 - mineflayer - INFO - throw er; // Unhandled 'error' event
+2026-11-28 18:56:07,278 - mineflayer - INFO - ^
+2026-11-28 18:56:07,278 - mineflayer - INFO - 
+2026-11-28 18:56:07,278 - mineflayer - INFO - Error: listen EADDRINUSE: address already in use :::3000
+2026-11-28 18:56:07,278 - mineflayer - INFO - [90m    at Server.setupListenHandle [as _listen2] (node:net:1940:16)[39m
+2026-11-28 18:56:07,278 - mineflayer - INFO - [90m    at listenInCluster (node:net:1997:12)[39m
+2026-11-28 18:56:07,278 - mineflayer - INFO - [90m    at Server.listen (node:net:2102:7)[39m
+2026-11-28 18:56:07,278 - mineflayer - INFO - at app.listen (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\[4mexpress[24m\lib\application.js:635:24)
+2026-11-28 18:56:07,278 - mineflayer - INFO - at Object.<anonymous> (c:\Projects\Voyager\voyager\env\mineflayer\index.js:423:5)
+2026-11-28 18:56:07,278 - mineflayer - INFO - [90m    at Module._compile (node:internal/modules/cjs/loader:1761:14)[39m
+2026-11-28 18:56:07,278 - mineflayer - INFO - [90m    at Object..js (node:internal/modules/cjs/loader:1893:10)[39m
+2026-11-28 18:56:07,278 - mineflayer - INFO - [90m    at Module.load (node:internal/modules/cjs/loader:1481:32)[39m
+2026-11-28 18:56:07,278 - mineflayer - INFO - [90m    at Module._load (node:internal/modules/cjs/loader:1300:12)[39m
+2026-11-28 18:56:07,279 - mineflayer - INFO - [90m    at TracingChannel.traceSync (node:diagnostics_channel:328:14)[39m
+2026-11-28 18:56:07,279 - mineflayer - INFO - Emitted 'error' event on Server instance at:
+2026-11-28 18:56:07,279 - mineflayer - INFO - [90m    at emitErrorNT (node:net:1976:8)[39m
+2026-11-28 18:56:07,279 - mineflayer - INFO - [90m    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)[39m {
+2026-11-28 18:56:07,279 - mineflayer - INFO - code: [32m'EADDRINUSE'[39m,
+2026-11-28 18:56:07,279 - mineflayer - INFO - errno: [33m-4091[39m,
+2026-11-28 18:56:07,279 - mineflayer - INFO - syscall: [32m'listen'[39m,
+2026-11-28 18:56:07,279 - mineflayer - INFO - address: [32m'::'[39m,
+2026-11-28 18:56:07,279 - mineflayer - INFO - port: [33m3000[39m
+2026-11-28 18:56:07,279 - mineflayer - INFO - }
+2026-11-28 18:56:07,279 - mineflayer - INFO - 
+2026-11-28 18:56:07,279 - mineflayer - INFO - Node.js v24.13.0
+2026-11-28 18:56:12,975 - mineflayer - INFO - Stopping subprocess.
+2026-11-28 18:56:13,982 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-28 18:56:15,187 - mineflayer - INFO - node:events:486
+2026-11-28 18:56:15,187 - mineflayer - INFO - throw er; // Unhandled 'error' event
+2026-11-28 18:56:15,187 - mineflayer - INFO - ^
+2026-11-28 18:56:15,187 - mineflayer - INFO - 
+2026-11-28 18:56:15,187 - mineflayer - INFO - Error: listen EADDRINUSE: address already in use :::3000
+2026-11-28 18:56:15,187 - mineflayer - INFO - [90m    at Server.setupListenHandle [as _listen2] (node:net:1940:16)[39m
+2026-11-28 18:56:15,187 - mineflayer - INFO - [90m    at listenInCluster (node:net:1997:12)[39m
+2026-11-28 18:56:15,187 - mineflayer - INFO - [90m    at Server.listen (node:net:2102:7)[39m
+2026-11-28 18:56:15,187 - mineflayer - INFO - at app.listen (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\[4mexpress[24m\lib\application.js:635:24)
+2026-11-28 18:56:15,187 - mineflayer - INFO - at Object.<anonymous> (c:\Projects\Voyager\voyager\env\mineflayer\index.js:423:5)
+2026-11-28 18:56:15,187 - mineflayer - INFO - [90m    at Module._compile (node:internal/modules/cjs/loader:1761:14)[39m
+2026-11-28 18:56:15,187 - mineflayer - INFO - [90m    at Object..js (node:internal/modules/cjs/loader:1893:10)[39m
+2026-11-28 18:56:15,187 - mineflayer - INFO - [90m    at Module.load (node:internal/modules/cjs/loader:1481:32)[39m
+2026-11-28 18:56:15,188 - mineflayer - INFO - [90m    at Module._load (node:internal/modules/cjs/loader:1300:12)[39m
+2026-11-28 18:56:15,188 - mineflayer - INFO - [90m    at TracingChannel.traceSync (node:diagnostics_channel:328:14)[39m
+2026-11-28 18:56:15,188 - mineflayer - INFO - Emitted 'error' event on Server instance at:
+2026-11-28 18:56:15,188 - mineflayer - INFO - [90m    at emitErrorNT (node:net:1976:8)[39m
+2026-11-28 18:56:15,188 - mineflayer - INFO - [90m    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)[39m {
+2026-11-28 18:56:15,188 - mineflayer - INFO - code: [32m'EADDRINUSE'[39m,
+2026-11-28 18:56:15,188 - mineflayer - INFO - errno: [33m-4091[39m,
+2026-11-28 18:56:15,188 - mineflayer - INFO - syscall: [32m'listen'[39m,
+2026-11-28 18:56:15,188 - mineflayer - INFO - address: [32m'::'[39m,
+2026-11-28 18:56:15,188 - mineflayer - INFO - port: [33m3000[39m
+2026-11-28 18:56:15,188 - mineflayer - INFO - }
+2026-11-28 18:56:15,188 - mineflayer - INFO - 
+2026-11-28 18:56:15,188 - mineflayer - INFO - Node.js v24.13.0
+2026-11-28 18:56:18,385 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-28 18:56:19,390 - mineflayer - INFO - node:events:486
+2026-11-28 18:56:19,390 - mineflayer - INFO - throw er; // Unhandled 'error' event
+2026-11-28 18:56:19,390 - mineflayer - INFO - ^
+2026-11-28 18:56:19,390 - mineflayer - INFO - 
+2026-11-28 18:56:19,390 - mineflayer - INFO - Error: listen EADDRINUSE: address already in use :::3000
+2026-11-28 18:56:19,390 - mineflayer - INFO - [90m    at Server.setupListenHandle [as _listen2] (node:net:1940:16)[39m
+2026-11-28 18:56:19,390 - mineflayer - INFO - [90m    at listenInCluster (node:net:1997:12)[39m
+2026-11-28 18:56:19,390 - mineflayer - INFO - [90m    at Server.listen (node:net:2102:7)[39m
+2026-11-28 18:56:19,390 - mineflayer - INFO - at app.listen (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\[4mexpress[24m\lib\application.js:635:24)
+2026-11-28 18:56:19,390 - mineflayer - INFO - at Object.<anonymous> (c:\Projects\Voyager\voyager\env\mineflayer\index.js:423:5)
+2026-11-28 18:56:19,390 - mineflayer - INFO - [90m    at Module._compile (node:internal/modules/cjs/loader:1761:14)[39m
+2026-11-28 18:56:19,390 - mineflayer - INFO - [90m    at Object..js (node:internal/modules/cjs/loader:1893:10)[39m
+2026-11-28 18:56:19,390 - mineflayer - INFO - [90m    at Module.load (node:internal/modules/cjs/loader:1481:32)[39m
+2026-11-28 18:56:19,390 - mineflayer - INFO - [90m    at Module._load (node:internal/modules/cjs/loader:1300:12)[39m
+2026-11-28 18:56:19,390 - mineflayer - INFO - [90m    at TracingChannel.traceSync (node:diagnostics_channel:328:14)[39m
+2026-11-28 18:56:19,391 - mineflayer - INFO - Emitted 'error' event on Server instance at:
+2026-11-28 18:56:19,391 - mineflayer - INFO - [90m    at emitErrorNT (node:net:1976:8)[39m
+2026-11-28 18:56:19,391 - mineflayer - INFO - [90m    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)[39m {
+2026-11-28 18:56:19,391 - mineflayer - INFO - code: [32m'EADDRINUSE'[39m,
+2026-11-28 18:56:19,391 - mineflayer - INFO - errno: [33m-4091[39m,
+2026-11-28 18:56:19,391 - mineflayer - INFO - syscall: [32m'listen'[39m,
+2026-11-28 18:56:19,391 - mineflayer - INFO - address: [32m'::'[39m,
+2026-11-28 18:56:19,391 - mineflayer - INFO - port: [33m3000[39m
+2026-11-28 18:56:19,391 - mineflayer - INFO - }
+2026-11-28 18:56:19,391 - mineflayer - INFO - 
+2026-11-28 18:56:19,391 - mineflayer - INFO - Node.js v24.13.0
+2026-11-28 18:56:29,216 - mineflayer - INFO - Stopping subprocess.
+2026-11-28 18:56:30,232 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-28 18:56:31,401 - mineflayer - INFO - node:events:486
+2026-11-28 18:56:31,401 - mineflayer - INFO - throw er; // Unhandled 'error' event
+2026-11-28 18:56:31,401 - mineflayer - INFO - ^
+2026-11-28 18:56:31,401 - mineflayer - INFO - 
+2026-11-28 18:56:31,401 - mineflayer - INFO - Error: listen EADDRINUSE: address already in use :::3000
+2026-11-28 18:56:31,402 - mineflayer - INFO - [90m    at Server.setupListenHandle [as _listen2] (node:net:1940:16)[39m
+2026-11-28 18:56:31,402 - mineflayer - INFO - [90m    at listenInCluster (node:net:1997:12)[39m
+2026-11-28 18:56:31,402 - mineflayer - INFO - [90m    at Server.listen (node:net:2102:7)[39m
+2026-11-28 18:56:31,402 - mineflayer - INFO - at app.listen (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\[4mexpress[24m\lib\application.js:635:24)
+2026-11-28 18:56:31,402 - mineflayer - INFO - at Object.<anonymous> (c:\Projects\Voyager\voyager\env\mineflayer\index.js:423:5)
+2026-11-28 18:56:31,402 - mineflayer - INFO - [90m    at Module._compile (node:internal/modules/cjs/loader:1761:14)[39m
+2026-11-28 18:56:31,402 - mineflayer - INFO - [90m    at Object..js (node:internal/modules/cjs/loader:1893:10)[39m
+2026-11-28 18:56:31,402 - mineflayer - INFO - [90m    at Module.load (node:internal/modules/cjs/loader:1481:32)[39m
+2026-11-28 18:56:31,402 - mineflayer - INFO - [90m    at Module._load (node:internal/modules/cjs/loader:1300:12)[39m
+2026-11-28 18:56:31,402 - mineflayer - INFO - [90m    at TracingChannel.traceSync (node:diagnostics_channel:328:14)[39m
+2026-11-28 18:56:31,402 - mineflayer - INFO - Emitted 'error' event on Server instance at:
+2026-11-28 18:56:31,403 - mineflayer - INFO - [90m    at emitErrorNT (node:net:1976:8)[39m
+2026-11-28 18:56:31,403 - mineflayer - INFO - [90m    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)[39m {
+2026-11-28 18:56:31,403 - mineflayer - INFO - code: [32m'EADDRINUSE'[39m,
+2026-11-28 18:56:31,403 - mineflayer - INFO - errno: [33m-4091[39m,
+2026-11-28 18:56:31,403 - mineflayer - INFO - syscall: [32m'listen'[39m,
+2026-11-28 18:56:31,403 - mineflayer - INFO - address: [32m'::'[39m,
+2026-11-28 18:56:31,403 - mineflayer - INFO - port: [33m3000[39m
+2026-11-28 18:56:31,403 - mineflayer - INFO - }
+2026-11-28 18:56:31,403 - mineflayer - INFO - 
+2026-11-28 18:56:31,403 - mineflayer - INFO - Node.js v24.13.0
+2026-11-28 18:56:33,037 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-28 18:56:34,039 - mineflayer - INFO - node:events:486
+2026-11-28 18:56:34,040 - mineflayer - INFO - throw er; // Unhandled 'error' event
+2026-11-28 18:56:34,040 - mineflayer - INFO - ^
+2026-11-28 18:56:34,040 - mineflayer - INFO - 
+2026-11-28 18:56:34,040 - mineflayer - INFO - Error: listen EADDRINUSE: address already in use :::3000
+2026-11-28 18:56:34,040 - mineflayer - INFO - [90m    at Server.setupListenHandle [as _listen2] (node:net:1940:16)[39m
+2026-11-28 18:56:34,040 - mineflayer - INFO - [90m    at listenInCluster (node:net:1997:12)[39m
+2026-11-28 18:56:34,040 - mineflayer - INFO - [90m    at Server.listen (node:net:2102:7)[39m
+2026-11-28 18:56:34,040 - mineflayer - INFO - at app.listen (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\[4mexpress[24m\lib\application.js:635:24)
+2026-11-28 18:56:34,040 - mineflayer - INFO - at Object.<anonymous> (c:\Projects\Voyager\voyager\env\mineflayer\index.js:423:5)
+2026-11-28 18:56:34,040 - mineflayer - INFO - [90m    at Module._compile (node:internal/modules/cjs/loader:1761:14)[39m
+2026-11-28 18:56:34,040 - mineflayer - INFO - [90m    at Object..js (node:internal/modules/cjs/loader:1893:10)[39m
+2026-11-28 18:56:34,040 - mineflayer - INFO - [90m    at Module.load (node:internal/modules/cjs/loader:1481:32)[39m
+2026-11-28 18:56:34,040 - mineflayer - INFO - [90m    at Module._load (node:internal/modules/cjs/loader:1300:12)[39m
+2026-11-28 18:56:34,040 - mineflayer - INFO - [90m    at TracingChannel.traceSync (node:diagnostics_channel:328:14)[39m
+2026-11-28 18:56:34,040 - mineflayer - INFO - Emitted 'error' event on Server instance at:
+2026-11-28 18:56:34,040 - mineflayer - INFO - [90m    at emitErrorNT (node:net:1976:8)[39m
+2026-11-28 18:56:34,040 - mineflayer - INFO - [90m    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)[39m {
+2026-11-28 18:56:34,041 - mineflayer - INFO - code: [32m'EADDRINUSE'[39m,
+2026-11-28 18:56:34,041 - mineflayer - INFO - errno: [33m-4091[39m,
+2026-11-28 18:56:34,041 - mineflayer - INFO - syscall: [32m'listen'[39m,
+2026-11-28 18:56:34,041 - mineflayer - INFO - address: [32m'::'[39m,
+2026-11-28 18:56:34,041 - mineflayer - INFO - port: [33m3000[39m
+2026-11-28 18:56:34,041 - mineflayer - INFO - }
+2026-11-28 18:56:34,041 - mineflayer - INFO - 
+2026-11-28 18:56:34,041 - mineflayer - INFO - Node.js v24.13.0
+2026-11-28 18:56:48,020 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-28 18:56:49,061 - mineflayer - INFO - node:events:486
+2026-11-28 18:56:49,062 - mineflayer - INFO - throw er; // Unhandled 'error' event
+2026-11-28 18:56:49,062 - mineflayer - INFO - ^
+2026-11-28 18:56:49,062 - mineflayer - INFO - 
+2026-11-28 18:56:49,062 - mineflayer - INFO - Error: listen EADDRINUSE: address already in use :::3000
+2026-11-28 18:56:49,062 - mineflayer - INFO - [90m    at Server.setupListenHandle [as _listen2] (node:net:1940:16)[39m
+2026-11-28 18:56:49,062 - mineflayer - INFO - [90m    at listenInCluster (node:net:1997:12)[39m
+2026-11-28 18:56:49,062 - mineflayer - INFO - [90m    at Server.listen (node:net:2102:7)[39m
+2026-11-28 18:56:49,062 - mineflayer - INFO - at app.listen (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\[4mexpress[24m\lib\application.js:635:24)
+2026-11-28 18:56:49,062 - mineflayer - INFO - at Object.<anonymous> (c:\Projects\Voyager\voyager\env\mineflayer\index.js:423:5)
+2026-11-28 18:56:49,062 - mineflayer - INFO - [90m    at Module._compile (node:internal/modules/cjs/loader:1761:14)[39m
+2026-11-28 18:56:49,062 - mineflayer - INFO - [90m    at Object..js (node:internal/modules/cjs/loader:1893:10)[39m
+2026-11-28 18:56:49,062 - mineflayer - INFO - [90m    at Module.load (node:internal/modules/cjs/loader:1481:32)[39m
+2026-11-28 18:56:49,062 - mineflayer - INFO - [90m    at Module._load (node:internal/modules/cjs/loader:1300:12)[39m
+2026-11-28 18:56:49,062 - mineflayer - INFO - [90m    at TracingChannel.traceSync (node:diagnostics_channel:328:14)[39m
+2026-11-28 18:56:49,062 - mineflayer - INFO - Emitted 'error' event on Server instance at:
+2026-11-28 18:56:49,062 - mineflayer - INFO - [90m    at emitErrorNT (node:net:1976:8)[39m
+2026-11-28 18:56:49,062 - mineflayer - INFO - [90m    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)[39m {
+2026-11-28 18:56:49,062 - mineflayer - INFO - code: [32m'EADDRINUSE'[39m,
+2026-11-28 18:56:49,062 - mineflayer - INFO - errno: [33m-4091[39m,
+2026-11-28 18:56:49,063 - mineflayer - INFO - syscall: [32m'listen'[39m,
+2026-11-28 18:56:49,063 - mineflayer - INFO - address: [32m'::'[39m,
+2026-11-28 18:56:49,063 - mineflayer - INFO - port: [33m3000[39m
+2026-11-28 18:56:49,063 - mineflayer - INFO - }
+2026-11-28 18:56:49,063 - mineflayer - INFO - 
+2026-11-28 18:56:49,063 - mineflayer - INFO - Node.js v24.13.0
+2026-11-28 18:57:34,100 - mineflayer - INFO - Stopping subprocess.
+2026-11-28 18:57:35,105 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-28 18:57:36,091 - mineflayer - INFO - node:events:486
+2026-11-28 18:57:36,091 - mineflayer - INFO - throw er; // Unhandled 'error' event
+2026-11-28 18:57:36,091 - mineflayer - INFO - ^
+2026-11-28 18:57:36,091 - mineflayer - INFO - 
+2026-11-28 18:57:36,091 - mineflayer - INFO - Error: listen EADDRINUSE: address already in use :::3000
+2026-11-28 18:57:36,091 - mineflayer - INFO - [90m    at Server.setupListenHandle [as _listen2] (node:net:1940:16)[39m
+2026-11-28 18:57:36,091 - mineflayer - INFO - [90m    at listenInCluster (node:net:1997:12)[39m
+2026-11-28 18:57:36,091 - mineflayer - INFO - [90m    at Server.listen (node:net:2102:7)[39m
+2026-11-28 18:57:36,091 - mineflayer - INFO - at app.listen (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\[4mexpress[24m\lib\application.js:635:24)
+2026-11-28 18:57:36,091 - mineflayer - INFO - at Object.<anonymous> (c:\Projects\Voyager\voyager\env\mineflayer\index.js:423:5)
+2026-11-28 18:57:36,091 - mineflayer - INFO - [90m    at Module._compile (node:internal/modules/cjs/loader:1761:14)[39m
+2026-11-28 18:57:36,091 - mineflayer - INFO - [90m    at Object..js (node:internal/modules/cjs/loader:1893:10)[39m
+2026-11-28 18:57:36,091 - mineflayer - INFO - [90m    at Module.load (node:internal/modules/cjs/loader:1481:32)[39m
+2026-11-28 18:57:36,091 - mineflayer - INFO - [90m    at Module._load (node:internal/modules/cjs/loader:1300:12)[39m
+2026-11-28 18:57:36,091 - mineflayer - INFO - [90m    at TracingChannel.traceSync (node:diagnostics_channel:328:14)[39m
+2026-11-28 18:57:36,092 - mineflayer - INFO - Emitted 'error' event on Server instance at:
+2026-11-28 18:57:36,092 - mineflayer - INFO - [90m    at emitErrorNT (node:net:1976:8)[39m
+2026-11-28 18:57:36,092 - mineflayer - INFO - [90m    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)[39m {
+2026-11-28 18:57:36,092 - mineflayer - INFO - code: [32m'EADDRINUSE'[39m,
+2026-11-28 18:57:36,092 - mineflayer - INFO - errno: [33m-4091[39m,
+2026-11-28 18:57:36,092 - mineflayer - INFO - syscall: [32m'listen'[39m,
+2026-11-28 18:57:36,092 - mineflayer - INFO - address: [32m'::'[39m,
+2026-11-28 18:57:36,092 - mineflayer - INFO - port: [33m3000[39m
+2026-11-28 18:57:36,092 - mineflayer - INFO - }
+2026-11-28 18:57:36,092 - mineflayer - INFO - 
+2026-11-28 18:57:36,092 - mineflayer - INFO - Node.js v24.13.0
+2026-11-28 18:57:38,024 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-28 18:57:39,009 - mineflayer - INFO - node:events:486
+2026-11-28 18:57:39,009 - mineflayer - INFO - throw er; // Unhandled 'error' event
+2026-11-28 18:57:39,009 - mineflayer - INFO - ^
+2026-11-28 18:57:39,009 - mineflayer - INFO - 
+2026-11-28 18:57:39,009 - mineflayer - INFO - Error: listen EADDRINUSE: address already in use :::3000
+2026-11-28 18:57:39,009 - mineflayer - INFO - [90m    at Server.setupListenHandle [as _listen2] (node:net:1940:16)[39m
+2026-11-28 18:57:39,009 - mineflayer - INFO - [90m    at listenInCluster (node:net:1997:12)[39m
+2026-11-28 18:57:39,009 - mineflayer - INFO - [90m    at Server.listen (node:net:2102:7)[39m
+2026-11-28 18:57:39,009 - mineflayer - INFO - at app.listen (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\[4mexpress[24m\lib\application.js:635:24)
+2026-11-28 18:57:39,009 - mineflayer - INFO - at Object.<anonymous> (c:\Projects\Voyager\voyager\env\mineflayer\index.js:423:5)
+2026-11-28 18:57:39,009 - mineflayer - INFO - [90m    at Module._compile (node:internal/modules/cjs/loader:1761:14)[39m
+2026-11-28 18:57:39,009 - mineflayer - INFO - [90m    at Object..js (node:internal/modules/cjs/loader:1893:10)[39m
+2026-11-28 18:57:39,009 - mineflayer - INFO - [90m    at Module.load (node:internal/modules/cjs/loader:1481:32)[39m
+2026-11-28 18:57:39,009 - mineflayer - INFO - [90m    at Module._load (node:internal/modules/cjs/loader:1300:12)[39m
+2026-11-28 18:57:39,009 - mineflayer - INFO - [90m    at TracingChannel.traceSync (node:diagnostics_channel:328:14)[39m
+2026-11-28 18:57:39,009 - mineflayer - INFO - Emitted 'error' event on Server instance at:
+2026-11-28 18:57:39,009 - mineflayer - INFO - [90m    at emitErrorNT (node:net:1976:8)[39m
+2026-11-28 18:57:39,009 - mineflayer - INFO - [90m    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)[39m {
+2026-11-28 18:57:39,009 - mineflayer - INFO - code: [32m'EADDRINUSE'[39m,
+2026-11-28 18:57:39,009 - mineflayer - INFO - errno: [33m-4091[39m,
+2026-11-28 18:57:39,009 - mineflayer - INFO - syscall: [32m'listen'[39m,
+2026-11-28 18:57:39,009 - mineflayer - INFO - address: [32m'::'[39m,
+2026-11-28 18:57:39,009 - mineflayer - INFO - port: [33m3000[39m
+2026-11-28 18:57:39,011 - mineflayer - INFO - }
+2026-11-28 18:57:39,011 - mineflayer - INFO - 
+2026-11-28 18:57:39,011 - mineflayer - INFO - Node.js v24.13.0
+2026-11-28 18:57:51,124 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-28 18:57:52,129 - mineflayer - INFO - node:events:486
+2026-11-28 18:57:52,129 - mineflayer - INFO - throw er; // Unhandled 'error' event
+2026-11-28 18:57:52,129 - mineflayer - INFO - ^
+2026-11-28 18:57:52,129 - mineflayer - INFO - 
+2026-11-28 18:57:52,129 - mineflayer - INFO - Error: listen EADDRINUSE: address already in use :::3000
+2026-11-28 18:57:52,129 - mineflayer - INFO - [90m    at Server.setupListenHandle [as _listen2] (node:net:1940:16)[39m
+2026-11-28 18:57:52,129 - mineflayer - INFO - [90m    at listenInCluster (node:net:1997:12)[39m
+2026-11-28 18:57:52,129 - mineflayer - INFO - [90m    at Server.listen (node:net:2102:7)[39m
+2026-11-28 18:57:52,129 - mineflayer - INFO - at app.listen (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\[4mexpress[24m\lib\application.js:635:24)
+2026-11-28 18:57:52,129 - mineflayer - INFO - at Object.<anonymous> (c:\Projects\Voyager\voyager\env\mineflayer\index.js:423:5)
+2026-11-28 18:57:52,129 - mineflayer - INFO - [90m    at Module._compile (node:internal/modules/cjs/loader:1761:14)[39m
+2026-11-28 18:57:52,129 - mineflayer - INFO - [90m    at Object..js (node:internal/modules/cjs/loader:1893:10)[39m
+2026-11-28 18:57:52,129 - mineflayer - INFO - [90m    at Module.load (node:internal/modules/cjs/loader:1481:32)[39m
+2026-11-28 18:57:52,129 - mineflayer - INFO - [90m    at Module._load (node:internal/modules/cjs/loader:1300:12)[39m
+2026-11-28 18:57:52,129 - mineflayer - INFO - [90m    at TracingChannel.traceSync (node:diagnostics_channel:328:14)[39m
+2026-11-28 18:57:52,129 - mineflayer - INFO - Emitted 'error' event on Server instance at:
+2026-11-28 18:57:52,129 - mineflayer - INFO - [90m    at emitErrorNT (node:net:1976:8)[39m
+2026-11-28 18:57:52,129 - mineflayer - INFO - [90m    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)[39m {
+2026-11-28 18:57:52,129 - mineflayer - INFO - code: [32m'EADDRINUSE'[39m,
+2026-11-28 18:57:52,131 - mineflayer - INFO - errno: [33m-4091[39m,
+2026-11-28 18:57:52,131 - mineflayer - INFO - syscall: [32m'listen'[39m,
+2026-11-28 18:57:52,131 - mineflayer - INFO - address: [32m'::'[39m,
+2026-11-28 18:57:52,131 - mineflayer - INFO - port: [33m3000[39m
+2026-11-28 18:57:52,131 - mineflayer - INFO - }
+2026-11-28 18:57:52,131 - mineflayer - INFO - 
+2026-11-28 18:57:52,131 - mineflayer - INFO - Node.js v24.13.0
+2026-11-28 18:58:03,351 - mineflayer - INFO - Stopping subprocess.
+2026-11-28 18:58:04,364 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-28 18:58:05,356 - mineflayer - INFO - node:events:486
+2026-11-28 18:58:05,356 - mineflayer - INFO - throw er; // Unhandled 'error' event
+2026-11-28 18:58:05,356 - mineflayer - INFO - ^
+2026-11-28 18:58:05,356 - mineflayer - INFO - 
+2026-11-28 18:58:05,357 - mineflayer - INFO - Error: listen EADDRINUSE: address already in use :::3000
+2026-11-28 18:58:05,357 - mineflayer - INFO - [90m    at Server.setupListenHandle [as _listen2] (node:net:1940:16)[39m
+2026-11-28 18:58:05,357 - mineflayer - INFO - [90m    at listenInCluster (node:net:1997:12)[39m
+2026-11-28 18:58:05,357 - mineflayer - INFO - [90m    at Server.listen (node:net:2102:7)[39m
+2026-11-28 18:58:05,357 - mineflayer - INFO - at app.listen (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\[4mexpress[24m\lib\application.js:635:24)
+2026-11-28 18:58:05,357 - mineflayer - INFO - at Object.<anonymous> (c:\Projects\Voyager\voyager\env\mineflayer\index.js:423:5)
+2026-11-28 18:58:05,357 - mineflayer - INFO - [90m    at Module._compile (node:internal/modules/cjs/loader:1761:14)[39m
+2026-11-28 18:58:05,357 - mineflayer - INFO - [90m    at Object..js (node:internal/modules/cjs/loader:1893:10)[39m
+2026-11-28 18:58:05,357 - mineflayer - INFO - [90m    at Module.load (node:internal/modules/cjs/loader:1481:32)[39m
+2026-11-28 18:58:05,357 - mineflayer - INFO - [90m    at Module._load (node:internal/modules/cjs/loader:1300:12)[39m
+2026-11-28 18:58:05,357 - mineflayer - INFO - [90m    at TracingChannel.traceSync (node:diagnostics_channel:328:14)[39m
+2026-11-28 18:58:05,357 - mineflayer - INFO - Emitted 'error' event on Server instance at:
+2026-11-28 18:58:05,357 - mineflayer - INFO - [90m    at emitErrorNT (node:net:1976:8)[39m
+2026-11-28 18:58:05,357 - mineflayer - INFO - [90m    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)[39m {
+2026-11-28 18:58:05,357 - mineflayer - INFO - code: [32m'EADDRINUSE'[39m,
+2026-11-28 18:58:05,357 - mineflayer - INFO - errno: [33m-4091[39m,
+2026-11-28 18:58:05,357 - mineflayer - INFO - syscall: [32m'listen'[39m,
+2026-11-28 18:58:05,357 - mineflayer - INFO - address: [32m'::'[39m,
+2026-11-28 18:58:05,357 - mineflayer - INFO - port: [33m3000[39m
+2026-11-28 18:58:05,357 - mineflayer - INFO - }
+2026-11-28 18:58:05,358 - mineflayer - INFO - 
+2026-11-28 18:58:05,358 - mineflayer - INFO - Node.js v24.13.0
+2026-11-28 18:58:07,190 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-28 18:58:08,198 - mineflayer - INFO - node:events:486
+2026-11-28 18:58:08,198 - mineflayer - INFO - throw er; // Unhandled 'error' event
+2026-11-28 18:58:08,198 - mineflayer - INFO - ^
+2026-11-28 18:58:08,198 - mineflayer - INFO - 
+2026-11-28 18:58:08,198 - mineflayer - INFO - Error: listen EADDRINUSE: address already in use :::3000
+2026-11-28 18:58:08,198 - mineflayer - INFO - [90m    at Server.setupListenHandle [as _listen2] (node:net:1940:16)[39m
+2026-11-28 18:58:08,198 - mineflayer - INFO - [90m    at listenInCluster (node:net:1997:12)[39m
+2026-11-28 18:58:08,198 - mineflayer - INFO - [90m    at Server.listen (node:net:2102:7)[39m
+2026-11-28 18:58:08,198 - mineflayer - INFO - at app.listen (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\[4mexpress[24m\lib\application.js:635:24)
+2026-11-28 18:58:08,198 - mineflayer - INFO - at Object.<anonymous> (c:\Projects\Voyager\voyager\env\mineflayer\index.js:423:5)
+2026-11-28 18:58:08,198 - mineflayer - INFO - [90m    at Module._compile (node:internal/modules/cjs/loader:1761:14)[39m
+2026-11-28 18:58:08,198 - mineflayer - INFO - [90m    at Object..js (node:internal/modules/cjs/loader:1893:10)[39m
+2026-11-28 18:58:08,198 - mineflayer - INFO - [90m    at Module.load (node:internal/modules/cjs/loader:1481:32)[39m
+2026-11-28 18:58:08,198 - mineflayer - INFO - [90m    at Module._load (node:internal/modules/cjs/loader:1300:12)[39m
+2026-11-28 18:58:08,198 - mineflayer - INFO - [90m    at TracingChannel.traceSync (node:diagnostics_channel:328:14)[39m
+2026-11-28 18:58:08,198 - mineflayer - INFO - Emitted 'error' event on Server instance at:
+2026-11-28 18:58:08,198 - mineflayer - INFO - [90m    at emitErrorNT (node:net:1976:8)[39m
+2026-11-28 18:58:08,199 - mineflayer - INFO - [90m    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)[39m {
+2026-11-28 18:58:08,199 - mineflayer - INFO - code: [32m'EADDRINUSE'[39m,
+2026-11-28 18:58:08,199 - mineflayer - INFO - errno: [33m-4091[39m,
+2026-11-28 18:58:08,199 - mineflayer - INFO - syscall: [32m'listen'[39m,
+2026-11-28 18:58:08,199 - mineflayer - INFO - address: [32m'::'[39m,
+2026-11-28 18:58:08,199 - mineflayer - INFO - port: [33m3000[39m
+2026-11-28 18:58:08,199 - mineflayer - INFO - }
+2026-11-28 18:58:08,199 - mineflayer - INFO - 
+2026-11-28 18:58:08,199 - mineflayer - INFO - Node.js v24.13.0
+2026-11-28 18:58:22,474 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-28 18:58:23,465 - mineflayer - INFO - node:events:486
+2026-11-28 18:58:23,465 - mineflayer - INFO - throw er; // Unhandled 'error' event
+2026-11-28 18:58:23,465 - mineflayer - INFO - ^
+2026-11-28 18:58:23,465 - mineflayer - INFO - 
+2026-11-28 18:58:23,465 - mineflayer - INFO - Error: listen EADDRINUSE: address already in use :::3000
+2026-11-28 18:58:23,465 - mineflayer - INFO - [90m    at Server.setupListenHandle [as _listen2] (node:net:1940:16)[39m
+2026-11-28 18:58:23,465 - mineflayer - INFO - [90m    at listenInCluster (node:net:1997:12)[39m
+2026-11-28 18:58:23,465 - mineflayer - INFO - [90m    at Server.listen (node:net:2102:7)[39m
+2026-11-28 18:58:23,465 - mineflayer - INFO - at app.listen (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\[4mexpress[24m\lib\application.js:635:24)
+2026-11-28 18:58:23,465 - mineflayer - INFO - at Object.<anonymous> (c:\Projects\Voyager\voyager\env\mineflayer\index.js:423:5)
+2026-11-28 18:58:23,466 - mineflayer - INFO - [90m    at Module._compile (node:internal/modules/cjs/loader:1761:14)[39m
+2026-11-28 18:58:23,466 - mineflayer - INFO - [90m    at Object..js (node:internal/modules/cjs/loader:1893:10)[39m
+2026-11-28 18:58:23,466 - mineflayer - INFO - [90m    at Module.load (node:internal/modules/cjs/loader:1481:32)[39m
+2026-11-28 18:58:23,466 - mineflayer - INFO - [90m    at Module._load (node:internal/modules/cjs/loader:1300:12)[39m
+2026-11-28 18:58:23,466 - mineflayer - INFO - [90m    at TracingChannel.traceSync (node:diagnostics_channel:328:14)[39m
+2026-11-28 18:58:23,466 - mineflayer - INFO - Emitted 'error' event on Server instance at:
+2026-11-28 18:58:23,466 - mineflayer - INFO - [90m    at emitErrorNT (node:net:1976:8)[39m
+2026-11-28 18:58:23,466 - mineflayer - INFO - [90m    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)[39m {
+2026-11-28 18:58:23,466 - mineflayer - INFO - code: [32m'EADDRINUSE'[39m,
+2026-11-28 18:58:23,466 - mineflayer - INFO - errno: [33m-4091[39m,
+2026-11-28 18:58:23,466 - mineflayer - INFO - syscall: [32m'listen'[39m,
+2026-11-28 18:58:23,466 - mineflayer - INFO - address: [32m'::'[39m,
+2026-11-28 18:58:23,466 - mineflayer - INFO - port: [33m3000[39m
+2026-11-28 18:58:23,466 - mineflayer - INFO - }
+2026-11-28 18:58:23,466 - mineflayer - INFO - 
+2026-11-28 18:58:23,466 - mineflayer - INFO - Node.js v24.13.0
+2026-11-28 18:58:40,035 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-28 18:58:41,027 - mineflayer - INFO - node:events:486
+2026-11-28 18:58:41,027 - mineflayer - INFO - throw er; // Unhandled 'error' event
+2026-11-28 18:58:41,027 - mineflayer - INFO - ^
+2026-11-28 18:58:41,027 - mineflayer - INFO - 
+2026-11-28 18:58:41,028 - mineflayer - INFO - Error: listen EADDRINUSE: address already in use :::3000
+2026-11-28 18:58:41,028 - mineflayer - INFO - [90m    at Server.setupListenHandle [as _listen2] (node:net:1940:16)[39m
+2026-11-28 18:58:41,028 - mineflayer - INFO - [90m    at listenInCluster (node:net:1997:12)[39m
+2026-11-28 18:58:41,028 - mineflayer - INFO - [90m    at Server.listen (node:net:2102:7)[39m
+2026-11-28 18:58:41,028 - mineflayer - INFO - at app.listen (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\[4mexpress[24m\lib\application.js:635:24)
+2026-11-28 18:58:41,028 - mineflayer - INFO - at Object.<anonymous> (c:\Projects\Voyager\voyager\env\mineflayer\index.js:423:5)
+2026-11-28 18:58:41,028 - mineflayer - INFO - [90m    at Module._compile (node:internal/modules/cjs/loader:1761:14)[39m
+2026-11-28 18:58:41,028 - mineflayer - INFO - [90m    at Object..js (node:internal/modules/cjs/loader:1893:10)[39m
+2026-11-28 18:58:41,029 - mineflayer - INFO - [90m    at Module.load (node:internal/modules/cjs/loader:1481:32)[39m
+2026-11-28 18:58:41,029 - mineflayer - INFO - [90m    at Module._load (node:internal/modules/cjs/loader:1300:12)[39m
+2026-11-28 18:58:41,029 - mineflayer - INFO - [90m    at TracingChannel.traceSync (node:diagnostics_channel:328:14)[39m
+2026-11-28 18:58:41,029 - mineflayer - INFO - Emitted 'error' event on Server instance at:
+2026-11-28 18:58:41,029 - mineflayer - INFO - [90m    at emitErrorNT (node:net:1976:8)[39m
+2026-11-28 18:58:41,029 - mineflayer - INFO - [90m    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)[39m {
+2026-11-28 18:58:41,029 - mineflayer - INFO - code: [32m'EADDRINUSE'[39m,
+2026-11-28 18:58:41,029 - mineflayer - INFO - errno: [33m-4091[39m,
+2026-11-28 18:58:41,029 - mineflayer - INFO - syscall: [32m'listen'[39m,
+2026-11-28 18:58:41,029 - mineflayer - INFO - address: [32m'::'[39m,
+2026-11-28 18:58:41,029 - mineflayer - INFO - port: [33m3000[39m
+2026-11-28 18:58:41,029 - mineflayer - INFO - }
+2026-11-28 18:58:41,029 - mineflayer - INFO - 
+2026-11-28 18:58:41,029 - mineflayer - INFO - Node.js v24.13.0
+2026-11-28 18:58:54,263 - mineflayer - INFO - Stopping subprocess.
+2026-11-28 18:58:55,278 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-28 18:58:56,249 - mineflayer - INFO - node:events:486
+2026-11-28 18:58:56,250 - mineflayer - INFO - throw er; // Unhandled 'error' event
+2026-11-28 18:58:56,250 - mineflayer - INFO - ^
+2026-11-28 18:58:56,250 - mineflayer - INFO - 
+2026-11-28 18:58:56,250 - mineflayer - INFO - Error: listen EADDRINUSE: address already in use :::3000
+2026-11-28 18:58:56,250 - mineflayer - INFO - [90m    at Server.setupListenHandle [as _listen2] (node:net:1940:16)[39m
+2026-11-28 18:58:56,250 - mineflayer - INFO - [90m    at listenInCluster (node:net:1997:12)[39m
+2026-11-28 18:58:56,251 - mineflayer - INFO - [90m    at Server.listen (node:net:2102:7)[39m
+2026-11-28 18:58:56,251 - mineflayer - INFO - at app.listen (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\[4mexpress[24m\lib\application.js:635:24)
+2026-11-28 18:58:56,251 - mineflayer - INFO - at Object.<anonymous> (c:\Projects\Voyager\voyager\env\mineflayer\index.js:423:5)
+2026-11-28 18:58:56,251 - mineflayer - INFO - [90m    at Module._compile (node:internal/modules/cjs/loader:1761:14)[39m
+2026-11-28 18:58:56,251 - mineflayer - INFO - [90m    at Object..js (node:internal/modules/cjs/loader:1893:10)[39m
+2026-11-28 18:58:56,251 - mineflayer - INFO - [90m    at Module.load (node:internal/modules/cjs/loader:1481:32)[39m
+2026-11-28 18:58:56,251 - mineflayer - INFO - [90m    at Module._load (node:internal/modules/cjs/loader:1300:12)[39m
+2026-11-28 18:58:56,251 - mineflayer - INFO - [90m    at TracingChannel.traceSync (node:diagnostics_channel:328:14)[39m
+2026-11-28 18:58:56,251 - mineflayer - INFO - Emitted 'error' event on Server instance at:
+2026-11-28 18:58:56,251 - mineflayer - INFO - [90m    at emitErrorNT (node:net:1976:8)[39m
+2026-11-28 18:58:56,251 - mineflayer - INFO - [90m    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)[39m {
+2026-11-28 18:58:56,251 - mineflayer - INFO - code: [32m'EADDRINUSE'[39m,
+2026-11-28 18:58:56,251 - mineflayer - INFO - errno: [33m-4091[39m,
+2026-11-28 18:58:56,251 - mineflayer - INFO - syscall: [32m'listen'[39m,
+2026-11-28 18:58:56,251 - mineflayer - INFO - address: [32m'::'[39m,
+2026-11-28 18:58:56,251 - mineflayer - INFO - port: [33m3000[39m
+2026-11-28 18:58:56,252 - mineflayer - INFO - }
+2026-11-28 18:58:56,252 - mineflayer - INFO - 
+2026-11-28 18:58:56,252 - mineflayer - INFO - Node.js v24.13.0
+2026-11-28 18:58:58,188 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-28 18:58:59,188 - mineflayer - INFO - node:events:486
+2026-11-28 18:58:59,188 - mineflayer - INFO - throw er; // Unhandled 'error' event
+2026-11-28 18:58:59,188 - mineflayer - INFO - ^
+2026-11-28 18:58:59,188 - mineflayer - INFO - 
+2026-11-28 18:58:59,188 - mineflayer - INFO - Error: listen EADDRINUSE: address already in use :::3000
+2026-11-28 18:58:59,188 - mineflayer - INFO - [90m    at Server.setupListenHandle [as _listen2] (node:net:1940:16)[39m
+2026-11-28 18:58:59,188 - mineflayer - INFO - [90m    at listenInCluster (node:net:1997:12)[39m
+2026-11-28 18:58:59,188 - mineflayer - INFO - [90m    at Server.listen (node:net:2102:7)[39m
+2026-11-28 18:58:59,189 - mineflayer - INFO - at app.listen (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\[4mexpress[24m\lib\application.js:635:24)
+2026-11-28 18:58:59,189 - mineflayer - INFO - at Object.<anonymous> (c:\Projects\Voyager\voyager\env\mineflayer\index.js:423:5)
+2026-11-28 18:58:59,189 - mineflayer - INFO - [90m    at Module._compile (node:internal/modules/cjs/loader:1761:14)[39m
+2026-11-28 18:58:59,189 - mineflayer - INFO - [90m    at Object..js (node:internal/modules/cjs/loader:1893:10)[39m
+2026-11-28 18:58:59,189 - mineflayer - INFO - [90m    at Module.load (node:internal/modules/cjs/loader:1481:32)[39m
+2026-11-28 18:58:59,189 - mineflayer - INFO - [90m    at Module._load (node:internal/modules/cjs/loader:1300:12)[39m
+2026-11-28 18:58:59,189 - mineflayer - INFO - [90m    at TracingChannel.traceSync (node:diagnostics_channel:328:14)[39m
+2026-11-28 18:58:59,189 - mineflayer - INFO - Emitted 'error' event on Server instance at:
+2026-11-28 18:58:59,189 - mineflayer - INFO - [90m    at emitErrorNT (node:net:1976:8)[39m
+2026-11-28 18:58:59,189 - mineflayer - INFO - [90m    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)[39m {
+2026-11-28 18:58:59,189 - mineflayer - INFO - code: [32m'EADDRINUSE'[39m,
+2026-11-28 18:58:59,189 - mineflayer - INFO - errno: [33m-4091[39m,
+2026-11-28 18:58:59,189 - mineflayer - INFO - syscall: [32m'listen'[39m,
+2026-11-28 18:58:59,189 - mineflayer - INFO - address: [32m'::'[39m,
+2026-11-28 18:58:59,190 - mineflayer - INFO - port: [33m3000[39m
+2026-11-28 18:58:59,190 - mineflayer - INFO - }
+2026-11-28 18:58:59,190 - mineflayer - INFO - 
+2026-11-28 18:58:59,190 - mineflayer - INFO - Node.js v24.13.0
+2026-11-28 18:59:11,519 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-28 18:59:12,514 - mineflayer - INFO - node:events:486
+2026-11-28 18:59:12,514 - mineflayer - INFO - throw er; // Unhandled 'error' event
+2026-11-28 18:59:12,514 - mineflayer - INFO - ^
+2026-11-28 18:59:12,514 - mineflayer - INFO - 
+2026-11-28 18:59:12,514 - mineflayer - INFO - Error: listen EADDRINUSE: address already in use :::3000
+2026-11-28 18:59:12,514 - mineflayer - INFO - [90m    at Server.setupListenHandle [as _listen2] (node:net:1940:16)[39m
+2026-11-28 18:59:12,514 - mineflayer - INFO - [90m    at listenInCluster (node:net:1997:12)[39m
+2026-11-28 18:59:12,514 - mineflayer - INFO - [90m    at Server.listen (node:net:2102:7)[39m
+2026-11-28 18:59:12,514 - mineflayer - INFO - at app.listen (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\[4mexpress[24m\lib\application.js:635:24)
+2026-11-28 18:59:12,514 - mineflayer - INFO - at Object.<anonymous> (c:\Projects\Voyager\voyager\env\mineflayer\index.js:423:5)
+2026-11-28 18:59:12,514 - mineflayer - INFO - [90m    at Module._compile (node:internal/modules/cjs/loader:1761:14)[39m
+2026-11-28 18:59:12,514 - mineflayer - INFO - [90m    at Object..js (node:internal/modules/cjs/loader:1893:10)[39m
+2026-11-28 18:59:12,514 - mineflayer - INFO - [90m    at Module.load (node:internal/modules/cjs/loader:1481:32)[39m
+2026-11-28 18:59:12,514 - mineflayer - INFO - [90m    at Module._load (node:internal/modules/cjs/loader:1300:12)[39m
+2026-11-28 18:59:12,514 - mineflayer - INFO - [90m    at TracingChannel.traceSync (node:diagnostics_channel:328:14)[39m
+2026-11-28 18:59:12,514 - mineflayer - INFO - Emitted 'error' event on Server instance at:
+2026-11-28 18:59:12,514 - mineflayer - INFO - [90m    at emitErrorNT (node:net:1976:8)[39m
+2026-11-28 18:59:12,515 - mineflayer - INFO - [90m    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)[39m {
+2026-11-28 18:59:12,515 - mineflayer - INFO - code: [32m'EADDRINUSE'[39m,
+2026-11-28 18:59:12,515 - mineflayer - INFO - errno: [33m-4091[39m,
+2026-11-28 18:59:12,515 - mineflayer - INFO - syscall: [32m'listen'[39m,
+2026-11-28 18:59:12,515 - mineflayer - INFO - address: [32m'::'[39m,
+2026-11-28 18:59:12,515 - mineflayer - INFO - port: [33m3000[39m
+2026-11-28 18:59:12,515 - mineflayer - INFO - }
+2026-11-28 18:59:12,515 - mineflayer - INFO - 
+2026-11-28 18:59:12,515 - mineflayer - INFO - Node.js v24.13.0
+2026-11-28 19:00:08,881 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-28 19:00:09,887 - mineflayer - INFO - node:events:486
+2026-11-28 19:00:09,888 - mineflayer - INFO - throw er; // Unhandled 'error' event
+2026-11-28 19:00:09,888 - mineflayer - INFO - ^
+2026-11-28 19:00:09,888 - mineflayer - INFO - 
+2026-11-28 19:00:09,888 - mineflayer - INFO - Error: listen EADDRINUSE: address already in use :::3000
+2026-11-28 19:00:09,888 - mineflayer - INFO - [90m    at Server.setupListenHandle [as _listen2] (node:net:1940:16)[39m
+2026-11-28 19:00:09,888 - mineflayer - INFO - [90m    at listenInCluster (node:net:1997:12)[39m
+2026-11-28 19:00:09,888 - mineflayer - INFO - [90m    at Server.listen (node:net:2102:7)[39m
+2026-11-28 19:00:09,888 - mineflayer - INFO - at app.listen (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\[4mexpress[24m\lib\application.js:635:24)
+2026-11-28 19:00:09,888 - mineflayer - INFO - at Object.<anonymous> (c:\Projects\Voyager\voyager\env\mineflayer\index.js:423:5)
+2026-11-28 19:00:09,888 - mineflayer - INFO - [90m    at Module._compile (node:internal/modules/cjs/loader:1761:14)[39m
+2026-11-28 19:00:09,888 - mineflayer - INFO - [90m    at Object..js (node:internal/modules/cjs/loader:1893:10)[39m
+2026-11-28 19:00:09,888 - mineflayer - INFO - [90m    at Module.load (node:internal/modules/cjs/loader:1481:32)[39m
+2026-11-28 19:00:09,888 - mineflayer - INFO - [90m    at Module._load (node:internal/modules/cjs/loader:1300:12)[39m
+2026-11-28 19:00:09,888 - mineflayer - INFO - [90m    at TracingChannel.traceSync (node:diagnostics_channel:328:14)[39m
+2026-11-28 19:00:09,888 - mineflayer - INFO - Emitted 'error' event on Server instance at:
+2026-11-28 19:00:09,888 - mineflayer - INFO - [90m    at emitErrorNT (node:net:1976:8)[39m
+2026-11-28 19:00:09,888 - mineflayer - INFO - [90m    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)[39m {
+2026-11-28 19:00:09,888 - mineflayer - INFO - code: [32m'EADDRINUSE'[39m,
+2026-11-28 19:00:09,888 - mineflayer - INFO - errno: [33m-4091[39m,
+2026-11-28 19:00:09,889 - mineflayer - INFO - syscall: [32m'listen'[39m,
+2026-11-28 19:00:09,889 - mineflayer - INFO - address: [32m'::'[39m,
+2026-11-28 19:00:09,889 - mineflayer - INFO - port: [33m3000[39m
+2026-11-28 19:00:09,889 - mineflayer - INFO - }
+2026-11-28 19:00:09,889 - mineflayer - INFO - 
+2026-11-28 19:00:09,889 - mineflayer - INFO - Node.js v24.13.0
+2026-11-28 19:00:26,274 - mineflayer - INFO - Stopping subprocess.
+2026-11-28 19:00:27,281 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-28 19:00:28,416 - mineflayer - INFO - node:events:486
+2026-11-28 19:00:28,417 - mineflayer - INFO - throw er; // Unhandled 'error' event
+2026-11-28 19:00:28,417 - mineflayer - INFO - ^
+2026-11-28 19:00:28,417 - mineflayer - INFO - 
+2026-11-28 19:00:28,417 - mineflayer - INFO - Error: listen EADDRINUSE: address already in use :::3000
+2026-11-28 19:00:28,417 - mineflayer - INFO - [90m    at Server.setupListenHandle [as _listen2] (node:net:1940:16)[39m
+2026-11-28 19:00:28,417 - mineflayer - INFO - [90m    at listenInCluster (node:net:1997:12)[39m
+2026-11-28 19:00:28,417 - mineflayer - INFO - [90m    at Server.listen (node:net:2102:7)[39m
+2026-11-28 19:00:28,417 - mineflayer - INFO - at app.listen (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\[4mexpress[24m\lib\application.js:635:24)
+2026-11-28 19:00:28,417 - mineflayer - INFO - at Object.<anonymous> (c:\Projects\Voyager\voyager\env\mineflayer\index.js:423:5)
+2026-11-28 19:00:28,417 - mineflayer - INFO - [90m    at Module._compile (node:internal/modules/cjs/loader:1761:14)[39m
+2026-11-28 19:00:28,417 - mineflayer - INFO - [90m    at Object..js (node:internal/modules/cjs/loader:1893:10)[39m
+2026-11-28 19:00:28,417 - mineflayer - INFO - [90m    at Module.load (node:internal/modules/cjs/loader:1481:32)[39m
+2026-11-28 19:00:28,417 - mineflayer - INFO - [90m    at Module._load (node:internal/modules/cjs/loader:1300:12)[39m
+2026-11-28 19:00:28,417 - mineflayer - INFO - [90m    at TracingChannel.traceSync (node:diagnostics_channel:328:14)[39m
+2026-11-28 19:00:28,417 - mineflayer - INFO - Emitted 'error' event on Server instance at:
+2026-11-28 19:00:28,418 - mineflayer - INFO - [90m    at emitErrorNT (node:net:1976:8)[39m
+2026-11-28 19:00:28,418 - mineflayer - INFO - [90m    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)[39m {
+2026-11-28 19:00:28,418 - mineflayer - INFO - code: [32m'EADDRINUSE'[39m,
+2026-11-28 19:00:28,418 - mineflayer - INFO - errno: [33m-4091[39m,
+2026-11-28 19:00:28,418 - mineflayer - INFO - syscall: [32m'listen'[39m,
+2026-11-28 19:00:28,418 - mineflayer - INFO - address: [32m'::'[39m,
+2026-11-28 19:00:28,418 - mineflayer - INFO - port: [33m3000[39m
+2026-11-28 19:00:28,418 - mineflayer - INFO - }
+2026-11-28 19:00:28,418 - mineflayer - INFO - 
+2026-11-28 19:00:28,418 - mineflayer - INFO - Node.js v24.13.0
+2026-11-28 19:00:30,294 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-28 19:00:31,364 - mineflayer - INFO - node:events:486
+2026-11-28 19:00:31,364 - mineflayer - INFO - throw er; // Unhandled 'error' event
+2026-11-28 19:00:31,364 - mineflayer - INFO - ^
+2026-11-28 19:00:31,364 - mineflayer - INFO - 
+2026-11-28 19:00:31,364 - mineflayer - INFO - Error: listen EADDRINUSE: address already in use :::3000
+2026-11-28 19:00:31,364 - mineflayer - INFO - [90m    at Server.setupListenHandle [as _listen2] (node:net:1940:16)[39m
+2026-11-28 19:00:31,365 - mineflayer - INFO - [90m    at listenInCluster (node:net:1997:12)[39m
+2026-11-28 19:00:31,365 - mineflayer - INFO - [90m    at Server.listen (node:net:2102:7)[39m
+2026-11-28 19:00:31,365 - mineflayer - INFO - at app.listen (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\[4mexpress[24m\lib\application.js:635:24)
+2026-11-28 19:00:31,365 - mineflayer - INFO - at Object.<anonymous> (c:\Projects\Voyager\voyager\env\mineflayer\index.js:423:5)
+2026-11-28 19:00:31,365 - mineflayer - INFO - [90m    at Module._compile (node:internal/modules/cjs/loader:1761:14)[39m
+2026-11-28 19:00:31,365 - mineflayer - INFO - [90m    at Object..js (node:internal/modules/cjs/loader:1893:10)[39m
+2026-11-28 19:00:31,365 - mineflayer - INFO - [90m    at Module.load (node:internal/modules/cjs/loader:1481:32)[39m
+2026-11-28 19:00:31,365 - mineflayer - INFO - [90m    at Module._load (node:internal/modules/cjs/loader:1300:12)[39m
+2026-11-28 19:00:31,365 - mineflayer - INFO - [90m    at TracingChannel.traceSync (node:diagnostics_channel:328:14)[39m
+2026-11-28 19:00:31,365 - mineflayer - INFO - Emitted 'error' event on Server instance at:
+2026-11-28 19:00:31,365 - mineflayer - INFO - [90m    at emitErrorNT (node:net:1976:8)[39m
+2026-11-28 19:00:31,365 - mineflayer - INFO - [90m    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)[39m {
+2026-11-28 19:00:31,365 - mineflayer - INFO - code: [32m'EADDRINUSE'[39m,
+2026-11-28 19:00:31,365 - mineflayer - INFO - errno: [33m-4091[39m,
+2026-11-28 19:00:31,365 - mineflayer - INFO - syscall: [32m'listen'[39m,
+2026-11-28 19:00:31,365 - mineflayer - INFO - address: [32m'::'[39m,
+2026-11-28 19:00:31,365 - mineflayer - INFO - port: [33m3000[39m
+2026-11-28 19:00:31,365 - mineflayer - INFO - }
+2026-11-28 19:00:31,365 - mineflayer - INFO - 
+2026-11-28 19:00:31,365 - mineflayer - INFO - Node.js v24.13.0
+2026-11-28 19:00:43,402 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-28 19:00:44,513 - mineflayer - INFO - node:events:486
+2026-11-28 19:00:44,513 - mineflayer - INFO - throw er; // Unhandled 'error' event
+2026-11-28 19:00:44,513 - mineflayer - INFO - ^
+2026-11-28 19:00:44,513 - mineflayer - INFO - 
+2026-11-28 19:00:44,513 - mineflayer - INFO - Error: listen EADDRINUSE: address already in use :::3000
+2026-11-28 19:00:44,513 - mineflayer - INFO - [90m    at Server.setupListenHandle [as _listen2] (node:net:1940:16)[39m
+2026-11-28 19:00:44,513 - mineflayer - INFO - [90m    at listenInCluster (node:net:1997:12)[39m
+2026-11-28 19:00:44,514 - mineflayer - INFO - [90m    at Server.listen (node:net:2102:7)[39m
+2026-11-28 19:00:44,514 - mineflayer - INFO - at app.listen (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\[4mexpress[24m\lib\application.js:635:24)
+2026-11-28 19:00:44,514 - mineflayer - INFO - at Object.<anonymous> (c:\Projects\Voyager\voyager\env\mineflayer\index.js:423:5)
+2026-11-28 19:00:44,514 - mineflayer - INFO - [90m    at Module._compile (node:internal/modules/cjs/loader:1761:14)[39m
+2026-11-28 19:00:44,514 - mineflayer - INFO - [90m    at Object..js (node:internal/modules/cjs/loader:1893:10)[39m
+2026-11-28 19:00:44,514 - mineflayer - INFO - [90m    at Module.load (node:internal/modules/cjs/loader:1481:32)[39m
+2026-11-28 19:00:44,514 - mineflayer - INFO - [90m    at Module._load (node:internal/modules/cjs/loader:1300:12)[39m
+2026-11-28 19:00:44,514 - mineflayer - INFO - [90m    at TracingChannel.traceSync (node:diagnostics_channel:328:14)[39m
+2026-11-28 19:00:44,514 - mineflayer - INFO - Emitted 'error' event on Server instance at:
+2026-11-28 19:00:44,514 - mineflayer - INFO - [90m    at emitErrorNT (node:net:1976:8)[39m
+2026-11-28 19:00:44,514 - mineflayer - INFO - [90m    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)[39m {
+2026-11-28 19:00:44,514 - mineflayer - INFO - code: [32m'EADDRINUSE'[39m,
+2026-11-28 19:00:44,514 - mineflayer - INFO - errno: [33m-4091[39m,
+2026-11-28 19:00:44,514 - mineflayer - INFO - syscall: [32m'listen'[39m,
+2026-11-28 19:00:44,514 - mineflayer - INFO - address: [32m'::'[39m,
+2026-11-28 19:00:44,514 - mineflayer - INFO - port: [33m3000[39m
+2026-11-28 19:00:44,514 - mineflayer - INFO - }
+2026-11-28 19:00:44,514 - mineflayer - INFO - 
+2026-11-28 19:00:44,514 - mineflayer - INFO - Node.js v24.13.0
+2026-11-28 19:00:52,735 - mineflayer - INFO - Stopping subprocess.
+2026-11-28 19:00:53,747 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-28 19:00:54,811 - mineflayer - INFO - node:events:486
+2026-11-28 19:00:54,812 - mineflayer - INFO - throw er; // Unhandled 'error' event
+2026-11-28 19:00:54,812 - mineflayer - INFO - ^
+2026-11-28 19:00:54,812 - mineflayer - INFO - 
+2026-11-28 19:00:54,812 - mineflayer - INFO - Error: listen EADDRINUSE: address already in use :::3000
+2026-11-28 19:00:54,812 - mineflayer - INFO - [90m    at Server.setupListenHandle [as _listen2] (node:net:1940:16)[39m
+2026-11-28 19:00:54,812 - mineflayer - INFO - [90m    at listenInCluster (node:net:1997:12)[39m
+2026-11-28 19:00:54,812 - mineflayer - INFO - [90m    at Server.listen (node:net:2102:7)[39m
+2026-11-28 19:00:54,812 - mineflayer - INFO - at app.listen (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\[4mexpress[24m\lib\application.js:635:24)
+2026-11-28 19:00:54,812 - mineflayer - INFO - at Object.<anonymous> (c:\Projects\Voyager\voyager\env\mineflayer\index.js:423:5)
+2026-11-28 19:00:54,812 - mineflayer - INFO - [90m    at Module._compile (node:internal/modules/cjs/loader:1761:14)[39m
+2026-11-28 19:00:54,812 - mineflayer - INFO - [90m    at Object..js (node:internal/modules/cjs/loader:1893:10)[39m
+2026-11-28 19:00:54,812 - mineflayer - INFO - [90m    at Module.load (node:internal/modules/cjs/loader:1481:32)[39m
+2026-11-28 19:00:54,812 - mineflayer - INFO - [90m    at Module._load (node:internal/modules/cjs/loader:1300:12)[39m
+2026-11-28 19:00:54,812 - mineflayer - INFO - [90m    at TracingChannel.traceSync (node:diagnostics_channel:328:14)[39m
+2026-11-28 19:00:54,812 - mineflayer - INFO - Emitted 'error' event on Server instance at:
+2026-11-28 19:00:54,812 - mineflayer - INFO - [90m    at emitErrorNT (node:net:1976:8)[39m
+2026-11-28 19:00:54,812 - mineflayer - INFO - [90m    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)[39m {
+2026-11-28 19:00:54,812 - mineflayer - INFO - code: [32m'EADDRINUSE'[39m,
+2026-11-28 19:00:54,812 - mineflayer - INFO - errno: [33m-4091[39m,
+2026-11-28 19:00:54,812 - mineflayer - INFO - syscall: [32m'listen'[39m,
+2026-11-28 19:00:54,812 - mineflayer - INFO - address: [32m'::'[39m,
+2026-11-28 19:00:54,812 - mineflayer - INFO - port: [33m3000[39m
+2026-11-28 19:00:54,812 - mineflayer - INFO - }
+2026-11-28 19:00:54,812 - mineflayer - INFO - 
+2026-11-28 19:00:54,813 - mineflayer - INFO - Node.js v24.13.0
+2026-11-28 19:00:56,702 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-28 19:00:57,808 - mineflayer - INFO - node:events:486
+2026-11-28 19:00:57,809 - mineflayer - INFO - throw er; // Unhandled 'error' event
+2026-11-28 19:00:57,809 - mineflayer - INFO - ^
+2026-11-28 19:00:57,809 - mineflayer - INFO - 
+2026-11-28 19:00:57,809 - mineflayer - INFO - Error: listen EADDRINUSE: address already in use :::3000
+2026-11-28 19:00:57,809 - mineflayer - INFO - [90m    at Server.setupListenHandle [as _listen2] (node:net:1940:16)[39m
+2026-11-28 19:00:57,809 - mineflayer - INFO - [90m    at listenInCluster (node:net:1997:12)[39m
+2026-11-28 19:00:57,809 - mineflayer - INFO - [90m    at Server.listen (node:net:2102:7)[39m
+2026-11-28 19:00:57,809 - mineflayer - INFO - at app.listen (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\[4mexpress[24m\lib\application.js:635:24)
+2026-11-28 19:00:57,809 - mineflayer - INFO - at Object.<anonymous> (c:\Projects\Voyager\voyager\env\mineflayer\index.js:423:5)
+2026-11-28 19:00:57,809 - mineflayer - INFO - [90m    at Module._compile (node:internal/modules/cjs/loader:1761:14)[39m
+2026-11-28 19:00:57,809 - mineflayer - INFO - [90m    at Object..js (node:internal/modules/cjs/loader:1893:10)[39m
+2026-11-28 19:00:57,809 - mineflayer - INFO - [90m    at Module.load (node:internal/modules/cjs/loader:1481:32)[39m
+2026-11-28 19:00:57,809 - mineflayer - INFO - [90m    at Module._load (node:internal/modules/cjs/loader:1300:12)[39m
+2026-11-28 19:00:57,809 - mineflayer - INFO - [90m    at TracingChannel.traceSync (node:diagnostics_channel:328:14)[39m
+2026-11-28 19:00:57,810 - mineflayer - INFO - Emitted 'error' event on Server instance at:
+2026-11-28 19:00:57,810 - mineflayer - INFO - [90m    at emitErrorNT (node:net:1976:8)[39m
+2026-11-28 19:00:57,810 - mineflayer - INFO - [90m    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)[39m {
+2026-11-28 19:00:57,810 - mineflayer - INFO - code: [32m'EADDRINUSE'[39m,
+2026-11-28 19:00:57,810 - mineflayer - INFO - errno: [33m-4091[39m,
+2026-11-28 19:00:57,810 - mineflayer - INFO - syscall: [32m'listen'[39m,
+2026-11-28 19:00:57,810 - mineflayer - INFO - address: [32m'::'[39m,
+2026-11-28 19:00:57,810 - mineflayer - INFO - port: [33m3000[39m
+2026-11-28 19:00:57,810 - mineflayer - INFO - }
+2026-11-28 19:00:57,810 - mineflayer - INFO - 
+2026-11-28 19:00:57,810 - mineflayer - INFO - Node.js v24.13.0
+2026-11-28 19:01:09,745 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-28 19:01:10,847 - mineflayer - INFO - node:events:486
+2026-11-28 19:01:10,847 - mineflayer - INFO - throw er; // Unhandled 'error' event
+2026-11-28 19:01:10,847 - mineflayer - INFO - ^
+2026-11-28 19:01:10,847 - mineflayer - INFO - 
+2026-11-28 19:01:10,848 - mineflayer - INFO - Error: listen EADDRINUSE: address already in use :::3000
+2026-11-28 19:01:10,848 - mineflayer - INFO - [90m    at Server.setupListenHandle [as _listen2] (node:net:1940:16)[39m
+2026-11-28 19:01:10,848 - mineflayer - INFO - [90m    at listenInCluster (node:net:1997:12)[39m
+2026-11-28 19:01:10,848 - mineflayer - INFO - [90m    at Server.listen (node:net:2102:7)[39m
+2026-11-28 19:01:10,848 - mineflayer - INFO - at app.listen (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\[4mexpress[24m\lib\application.js:635:24)
+2026-11-28 19:01:10,848 - mineflayer - INFO - at Object.<anonymous> (c:\Projects\Voyager\voyager\env\mineflayer\index.js:423:5)
+2026-11-28 19:01:10,848 - mineflayer - INFO - [90m    at Module._compile (node:internal/modules/cjs/loader:1761:14)[39m
+2026-11-28 19:01:10,848 - mineflayer - INFO - [90m    at Object..js (node:internal/modules/cjs/loader:1893:10)[39m
+2026-11-28 19:01:10,848 - mineflayer - INFO - [90m    at Module.load (node:internal/modules/cjs/loader:1481:32)[39m
+2026-11-28 19:01:10,848 - mineflayer - INFO - [90m    at Module._load (node:internal/modules/cjs/loader:1300:12)[39m
+2026-11-28 19:01:10,848 - mineflayer - INFO - [90m    at TracingChannel.traceSync (node:diagnostics_channel:328:14)[39m
+2026-11-28 19:01:10,848 - mineflayer - INFO - Emitted 'error' event on Server instance at:
+2026-11-28 19:01:10,848 - mineflayer - INFO - [90m    at emitErrorNT (node:net:1976:8)[39m
+2026-11-28 19:01:10,848 - mineflayer - INFO - [90m    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)[39m {
+2026-11-28 19:01:10,848 - mineflayer - INFO - code: [32m'EADDRINUSE'[39m,
+2026-11-28 19:01:10,848 - mineflayer - INFO - errno: [33m-4091[39m,
+2026-11-28 19:01:10,848 - mineflayer - INFO - syscall: [32m'listen'[39m,
+2026-11-28 19:01:10,848 - mineflayer - INFO - address: [32m'::'[39m,
+2026-11-28 19:01:10,848 - mineflayer - INFO - port: [33m3000[39m
+2026-11-28 19:01:10,848 - mineflayer - INFO - }
+2026-11-28 19:01:10,848 - mineflayer - INFO - 
+2026-11-28 19:01:10,848 - mineflayer - INFO - Node.js v24.13.0
+2026-11-28 19:01:20,199 - mineflayer - INFO - Stopping subprocess.
+2026-11-28 19:01:21,203 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-28 19:01:22,404 - mineflayer - INFO - node:events:486
+2026-11-28 19:01:22,404 - mineflayer - INFO - throw er; // Unhandled 'error' event
+2026-11-28 19:01:22,404 - mineflayer - INFO - ^
+2026-11-28 19:01:22,404 - mineflayer - INFO - 
+2026-11-28 19:01:22,404 - mineflayer - INFO - Error: listen EADDRINUSE: address already in use :::3000
+2026-11-28 19:01:22,404 - mineflayer - INFO - [90m    at Server.setupListenHandle [as _listen2] (node:net:1940:16)[39m
+2026-11-28 19:01:22,404 - mineflayer - INFO - [90m    at listenInCluster (node:net:1997:12)[39m
+2026-11-28 19:01:22,404 - mineflayer - INFO - [90m    at Server.listen (node:net:2102:7)[39m
+2026-11-28 19:01:22,404 - mineflayer - INFO - at app.listen (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\[4mexpress[24m\lib\application.js:635:24)
+2026-11-28 19:01:22,405 - mineflayer - INFO - at Object.<anonymous> (c:\Projects\Voyager\voyager\env\mineflayer\index.js:423:5)
+2026-11-28 19:01:22,405 - mineflayer - INFO - [90m    at Module._compile (node:internal/modules/cjs/loader:1761:14)[39m
+2026-11-28 19:01:22,405 - mineflayer - INFO - [90m    at Object..js (node:internal/modules/cjs/loader:1893:10)[39m
+2026-11-28 19:01:22,405 - mineflayer - INFO - [90m    at Module.load (node:internal/modules/cjs/loader:1481:32)[39m
+2026-11-28 19:01:22,405 - mineflayer - INFO - [90m    at Module._load (node:internal/modules/cjs/loader:1300:12)[39m
+2026-11-28 19:01:22,405 - mineflayer - INFO - [90m    at TracingChannel.traceSync (node:diagnostics_channel:328:14)[39m
+2026-11-28 19:01:22,405 - mineflayer - INFO - Emitted 'error' event on Server instance at:
+2026-11-28 19:01:22,405 - mineflayer - INFO - [90m    at emitErrorNT (node:net:1976:8)[39m
+2026-11-28 19:01:22,405 - mineflayer - INFO - [90m    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)[39m {
+2026-11-28 19:01:22,405 - mineflayer - INFO - code: [32m'EADDRINUSE'[39m,
+2026-11-28 19:01:22,405 - mineflayer - INFO - errno: [33m-4091[39m,
+2026-11-28 19:01:22,405 - mineflayer - INFO - syscall: [32m'listen'[39m,
+2026-11-28 19:01:22,405 - mineflayer - INFO - address: [32m'::'[39m,
+2026-11-28 19:01:22,405 - mineflayer - INFO - port: [33m3000[39m
+2026-11-28 19:01:22,405 - mineflayer - INFO - }
+2026-11-28 19:01:22,405 - mineflayer - INFO - 
+2026-11-28 19:01:22,405 - mineflayer - INFO - Node.js v24.13.0
+2026-11-28 19:01:24,363 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-28 19:01:25,461 - mineflayer - INFO - node:events:486
+2026-11-28 19:01:25,461 - mineflayer - INFO - throw er; // Unhandled 'error' event
+2026-11-28 19:01:25,461 - mineflayer - INFO - ^
+2026-11-28 19:01:25,461 - mineflayer - INFO - 
+2026-11-28 19:01:25,461 - mineflayer - INFO - Error: listen EADDRINUSE: address already in use :::3000
+2026-11-28 19:01:25,461 - mineflayer - INFO - [90m    at Server.setupListenHandle [as _listen2] (node:net:1940:16)[39m
+2026-11-28 19:01:25,461 - mineflayer - INFO - [90m    at listenInCluster (node:net:1997:12)[39m
+2026-11-28 19:01:25,462 - mineflayer - INFO - [90m    at Server.listen (node:net:2102:7)[39m
+2026-11-28 19:01:25,462 - mineflayer - INFO - at app.listen (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\[4mexpress[24m\lib\application.js:635:24)
+2026-11-28 19:01:25,462 - mineflayer - INFO - at Object.<anonymous> (c:\Projects\Voyager\voyager\env\mineflayer\index.js:423:5)
+2026-11-28 19:01:25,462 - mineflayer - INFO - [90m    at Module._compile (node:internal/modules/cjs/loader:1761:14)[39m
+2026-11-28 19:01:25,462 - mineflayer - INFO - [90m    at Object..js (node:internal/modules/cjs/loader:1893:10)[39m
+2026-11-28 19:01:25,462 - mineflayer - INFO - [90m    at Module.load (node:internal/modules/cjs/loader:1481:32)[39m
+2026-11-28 19:01:25,462 - mineflayer - INFO - [90m    at Module._load (node:internal/modules/cjs/loader:1300:12)[39m
+2026-11-28 19:01:25,462 - mineflayer - INFO - [90m    at TracingChannel.traceSync (node:diagnostics_channel:328:14)[39m
+2026-11-28 19:01:25,462 - mineflayer - INFO - Emitted 'error' event on Server instance at:
+2026-11-28 19:01:25,462 - mineflayer - INFO - [90m    at emitErrorNT (node:net:1976:8)[39m
+2026-11-28 19:01:25,462 - mineflayer - INFO - [90m    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)[39m {
+2026-11-28 19:01:25,462 - mineflayer - INFO - code: [32m'EADDRINUSE'[39m,
+2026-11-28 19:01:25,462 - mineflayer - INFO - errno: [33m-4091[39m,
+2026-11-28 19:01:25,462 - mineflayer - INFO - syscall: [32m'listen'[39m,
+2026-11-28 19:01:25,462 - mineflayer - INFO - address: [32m'::'[39m,
+2026-11-28 19:01:25,462 - mineflayer - INFO - port: [33m3000[39m
+2026-11-28 19:01:25,462 - mineflayer - INFO - }
+2026-11-28 19:01:25,462 - mineflayer - INFO - 
+2026-11-28 19:01:25,462 - mineflayer - INFO - Node.js v24.13.0
+2026-11-28 19:01:38,453 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-28 19:01:39,610 - mineflayer - INFO - node:events:486
+2026-11-28 19:01:39,610 - mineflayer - INFO - throw er; // Unhandled 'error' event
+2026-11-28 19:01:39,610 - mineflayer - INFO - ^
+2026-11-28 19:01:39,610 - mineflayer - INFO - 
+2026-11-28 19:01:39,610 - mineflayer - INFO - Error: listen EADDRINUSE: address already in use :::3000
+2026-11-28 19:01:39,610 - mineflayer - INFO - [90m    at Server.setupListenHandle [as _listen2] (node:net:1940:16)[39m
+2026-11-28 19:01:39,611 - mineflayer - INFO - [90m    at listenInCluster (node:net:1997:12)[39m
+2026-11-28 19:01:39,611 - mineflayer - INFO - [90m    at Server.listen (node:net:2102:7)[39m
+2026-11-28 19:01:39,611 - mineflayer - INFO - at app.listen (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\[4mexpress[24m\lib\application.js:635:24)
+2026-11-28 19:01:39,611 - mineflayer - INFO - at Object.<anonymous> (c:\Projects\Voyager\voyager\env\mineflayer\index.js:423:5)
+2026-11-28 19:01:39,611 - mineflayer - INFO - [90m    at Module._compile (node:internal/modules/cjs/loader:1761:14)[39m
+2026-11-28 19:01:39,611 - mineflayer - INFO - [90m    at Object..js (node:internal/modules/cjs/loader:1893:10)[39m
+2026-11-28 19:01:39,611 - mineflayer - INFO - [90m    at Module.load (node:internal/modules/cjs/loader:1481:32)[39m
+2026-11-28 19:01:39,611 - mineflayer - INFO - [90m    at Module._load (node:internal/modules/cjs/loader:1300:12)[39m
+2026-11-28 19:01:39,611 - mineflayer - INFO - [90m    at TracingChannel.traceSync (node:diagnostics_channel:328:14)[39m
+2026-11-28 19:01:39,611 - mineflayer - INFO - Emitted 'error' event on Server instance at:
+2026-11-28 19:01:39,611 - mineflayer - INFO - [90m    at emitErrorNT (node:net:1976:8)[39m
+2026-11-28 19:01:39,611 - mineflayer - INFO - [90m    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)[39m {
+2026-11-28 19:01:39,611 - mineflayer - INFO - code: [32m'EADDRINUSE'[39m,
+2026-11-28 19:01:39,611 - mineflayer - INFO - errno: [33m-4091[39m,
+2026-11-28 19:01:39,611 - mineflayer - INFO - syscall: [32m'listen'[39m,
+2026-11-28 19:01:39,612 - mineflayer - INFO - address: [32m'::'[39m,
+2026-11-28 19:01:39,612 - mineflayer - INFO - port: [33m3000[39m
+2026-11-28 19:01:39,612 - mineflayer - INFO - }
+2026-11-28 19:01:39,612 - mineflayer - INFO - 
+2026-11-28 19:01:39,612 - mineflayer - INFO - Node.js v24.13.0
+2026-11-28 19:02:17,386 - mineflayer - INFO - Stopping subprocess.
+2026-11-28 19:02:18,391 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-28 19:02:19,476 - mineflayer - INFO - node:events:486
+2026-11-28 19:02:19,476 - mineflayer - INFO - throw er; // Unhandled 'error' event
+2026-11-28 19:02:19,476 - mineflayer - INFO - ^
+2026-11-28 19:02:19,476 - mineflayer - INFO - 
+2026-11-28 19:02:19,476 - mineflayer - INFO - Error: listen EADDRINUSE: address already in use :::3000
+2026-11-28 19:02:19,476 - mineflayer - INFO - [90m    at Server.setupListenHandle [as _listen2] (node:net:1940:16)[39m
+2026-11-28 19:02:19,476 - mineflayer - INFO - [90m    at listenInCluster (node:net:1997:12)[39m
+2026-11-28 19:02:19,476 - mineflayer - INFO - [90m    at Server.listen (node:net:2102:7)[39m
+2026-11-28 19:02:19,476 - mineflayer - INFO - at app.listen (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\[4mexpress[24m\lib\application.js:635:24)
+2026-11-28 19:02:19,476 - mineflayer - INFO - at Object.<anonymous> (c:\Projects\Voyager\voyager\env\mineflayer\index.js:423:5)
+2026-11-28 19:02:19,476 - mineflayer - INFO - [90m    at Module._compile (node:internal/modules/cjs/loader:1761:14)[39m
+2026-11-28 19:02:19,476 - mineflayer - INFO - [90m    at Object..js (node:internal/modules/cjs/loader:1893:10)[39m
+2026-11-28 19:02:19,476 - mineflayer - INFO - [90m    at Module.load (node:internal/modules/cjs/loader:1481:32)[39m
+2026-11-28 19:02:19,476 - mineflayer - INFO - [90m    at Module._load (node:internal/modules/cjs/loader:1300:12)[39m
+2026-11-28 19:02:19,477 - mineflayer - INFO - [90m    at TracingChannel.traceSync (node:diagnostics_channel:328:14)[39m
+2026-11-28 19:02:19,477 - mineflayer - INFO - Emitted 'error' event on Server instance at:
+2026-11-28 19:02:19,477 - mineflayer - INFO - [90m    at emitErrorNT (node:net:1976:8)[39m
+2026-11-28 19:02:19,477 - mineflayer - INFO - [90m    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)[39m {
+2026-11-28 19:02:19,477 - mineflayer - INFO - code: [32m'EADDRINUSE'[39m,
+2026-11-28 19:02:19,477 - mineflayer - INFO - errno: [33m-4091[39m,
+2026-11-28 19:02:19,477 - mineflayer - INFO - syscall: [32m'listen'[39m,
+2026-11-28 19:02:19,477 - mineflayer - INFO - address: [32m'::'[39m,
+2026-11-28 19:02:19,477 - mineflayer - INFO - port: [33m3000[39m
+2026-11-28 19:02:19,477 - mineflayer - INFO - }
+2026-11-28 19:02:19,477 - mineflayer - INFO - 
+2026-11-28 19:02:19,477 - mineflayer - INFO - Node.js v24.13.0
+2026-11-28 19:02:21,522 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-28 19:02:22,626 - mineflayer - INFO - node:events:486
+2026-11-28 19:02:22,626 - mineflayer - INFO - throw er; // Unhandled 'error' event
+2026-11-28 19:02:22,626 - mineflayer - INFO - ^
+2026-11-28 19:02:22,627 - mineflayer - INFO - 
+2026-11-28 19:02:22,627 - mineflayer - INFO - Error: listen EADDRINUSE: address already in use :::3000
+2026-11-28 19:02:22,627 - mineflayer - INFO - [90m    at Server.setupListenHandle [as _listen2] (node:net:1940:16)[39m
+2026-11-28 19:02:22,627 - mineflayer - INFO - [90m    at listenInCluster (node:net:1997:12)[39m
+2026-11-28 19:02:22,627 - mineflayer - INFO - [90m    at Server.listen (node:net:2102:7)[39m
+2026-11-28 19:02:22,627 - mineflayer - INFO - at app.listen (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\[4mexpress[24m\lib\application.js:635:24)
+2026-11-28 19:02:22,627 - mineflayer - INFO - at Object.<anonymous> (c:\Projects\Voyager\voyager\env\mineflayer\index.js:423:5)
+2026-11-28 19:02:22,627 - mineflayer - INFO - [90m    at Module._compile (node:internal/modules/cjs/loader:1761:14)[39m
+2026-11-28 19:02:22,627 - mineflayer - INFO - [90m    at Object..js (node:internal/modules/cjs/loader:1893:10)[39m
+2026-11-28 19:02:22,627 - mineflayer - INFO - [90m    at Module.load (node:internal/modules/cjs/loader:1481:32)[39m
+2026-11-28 19:02:22,627 - mineflayer - INFO - [90m    at Module._load (node:internal/modules/cjs/loader:1300:12)[39m
+2026-11-28 19:02:22,627 - mineflayer - INFO - [90m    at TracingChannel.traceSync (node:diagnostics_channel:328:14)[39m
+2026-11-28 19:02:22,627 - mineflayer - INFO - Emitted 'error' event on Server instance at:
+2026-11-28 19:02:22,627 - mineflayer - INFO - [90m    at emitErrorNT (node:net:1976:8)[39m
+2026-11-28 19:02:22,627 - mineflayer - INFO - [90m    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)[39m {
+2026-11-28 19:02:22,627 - mineflayer - INFO - code: [32m'EADDRINUSE'[39m,
+2026-11-28 19:02:22,627 - mineflayer - INFO - errno: [33m-4091[39m,
+2026-11-28 19:02:22,627 - mineflayer - INFO - syscall: [32m'listen'[39m,
+2026-11-28 19:02:22,627 - mineflayer - INFO - address: [32m'::'[39m,
+2026-11-28 19:02:22,627 - mineflayer - INFO - port: [33m3000[39m
+2026-11-28 19:02:22,627 - mineflayer - INFO - }
+2026-11-28 19:02:22,628 - mineflayer - INFO - 
+2026-11-28 19:02:22,628 - mineflayer - INFO - Node.js v24.13.0
+2026-11-28 19:02:34,170 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-28 19:02:35,445 - mineflayer - INFO - node:events:486
+2026-11-28 19:02:35,445 - mineflayer - INFO - throw er; // Unhandled 'error' event
+2026-11-28 19:02:35,445 - mineflayer - INFO - ^
+2026-11-28 19:02:35,445 - mineflayer - INFO - 
+2026-11-28 19:02:35,445 - mineflayer - INFO - Error: listen EADDRINUSE: address already in use :::3000
+2026-11-28 19:02:35,445 - mineflayer - INFO - [90m    at Server.setupListenHandle [as _listen2] (node:net:1940:16)[39m
+2026-11-28 19:02:35,446 - mineflayer - INFO - [90m    at listenInCluster (node:net:1997:12)[39m
+2026-11-28 19:02:35,446 - mineflayer - INFO - [90m    at Server.listen (node:net:2102:7)[39m
+2026-11-28 19:02:35,446 - mineflayer - INFO - at app.listen (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\[4mexpress[24m\lib\application.js:635:24)
+2026-11-28 19:02:35,446 - mineflayer - INFO - at Object.<anonymous> (c:\Projects\Voyager\voyager\env\mineflayer\index.js:423:5)
+2026-11-28 19:02:35,446 - mineflayer - INFO - [90m    at Module._compile (node:internal/modules/cjs/loader:1761:14)[39m
+2026-11-28 19:02:35,446 - mineflayer - INFO - [90m    at Object..js (node:internal/modules/cjs/loader:1893:10)[39m
+2026-11-28 19:02:35,446 - mineflayer - INFO - [90m    at Module.load (node:internal/modules/cjs/loader:1481:32)[39m
+2026-11-28 19:02:35,446 - mineflayer - INFO - [90m    at Module._load (node:internal/modules/cjs/loader:1300:12)[39m
+2026-11-28 19:02:35,446 - mineflayer - INFO - [90m    at TracingChannel.traceSync (node:diagnostics_channel:328:14)[39m
+2026-11-28 19:02:35,446 - mineflayer - INFO - Emitted 'error' event on Server instance at:
+2026-11-28 19:02:35,446 - mineflayer - INFO - [90m    at emitErrorNT (node:net:1976:8)[39m
+2026-11-28 19:02:35,446 - mineflayer - INFO - [90m    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)[39m {
+2026-11-28 19:02:35,446 - mineflayer - INFO - code: [32m'EADDRINUSE'[39m,
+2026-11-28 19:02:35,446 - mineflayer - INFO - errno: [33m-4091[39m,
+2026-11-28 19:02:35,447 - mineflayer - INFO - syscall: [32m'listen'[39m,
+2026-11-28 19:02:35,447 - mineflayer - INFO - address: [32m'::'[39m,
+2026-11-28 19:02:35,447 - mineflayer - INFO - port: [33m3000[39m
+2026-11-28 19:02:35,447 - mineflayer - INFO - }
+2026-11-28 19:02:35,447 - mineflayer - INFO - 
+2026-11-28 19:02:35,447 - mineflayer - INFO - Node.js v24.13.0
+2026-11-28 19:03:12,368 - mineflayer - INFO - Stopping subprocess.
+2026-11-28 19:03:13,374 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-28 19:03:14,489 - mineflayer - INFO - node:events:486
+2026-11-28 19:03:14,490 - mineflayer - INFO - throw er; // Unhandled 'error' event
+2026-11-28 19:03:14,490 - mineflayer - INFO - ^
+2026-11-28 19:03:14,490 - mineflayer - INFO - 
+2026-11-28 19:03:14,490 - mineflayer - INFO - Error: listen EADDRINUSE: address already in use :::3000
+2026-11-28 19:03:14,490 - mineflayer - INFO - [90m    at Server.setupListenHandle [as _listen2] (node:net:1940:16)[39m
+2026-11-28 19:03:14,490 - mineflayer - INFO - [90m    at listenInCluster (node:net:1997:12)[39m
+2026-11-28 19:03:14,490 - mineflayer - INFO - [90m    at Server.listen (node:net:2102:7)[39m
+2026-11-28 19:03:14,490 - mineflayer - INFO - at app.listen (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\[4mexpress[24m\lib\application.js:635:24)
+2026-11-28 19:03:14,490 - mineflayer - INFO - at Object.<anonymous> (c:\Projects\Voyager\voyager\env\mineflayer\index.js:423:5)
+2026-11-28 19:03:14,490 - mineflayer - INFO - [90m    at Module._compile (node:internal/modules/cjs/loader:1761:14)[39m
+2026-11-28 19:03:14,490 - mineflayer - INFO - [90m    at Object..js (node:internal/modules/cjs/loader:1893:10)[39m
+2026-11-28 19:03:14,490 - mineflayer - INFO - [90m    at Module.load (node:internal/modules/cjs/loader:1481:32)[39m
+2026-11-28 19:03:14,490 - mineflayer - INFO - [90m    at Module._load (node:internal/modules/cjs/loader:1300:12)[39m
+2026-11-28 19:03:14,490 - mineflayer - INFO - [90m    at TracingChannel.traceSync (node:diagnostics_channel:328:14)[39m
+2026-11-28 19:03:14,490 - mineflayer - INFO - Emitted 'error' event on Server instance at:
+2026-11-28 19:03:14,490 - mineflayer - INFO - [90m    at emitErrorNT (node:net:1976:8)[39m
+2026-11-28 19:03:14,490 - mineflayer - INFO - [90m    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)[39m {
+2026-11-28 19:03:14,490 - mineflayer - INFO - code: [32m'EADDRINUSE'[39m,
+2026-11-28 19:03:14,490 - mineflayer - INFO - errno: [33m-4091[39m,
+2026-11-28 19:03:14,490 - mineflayer - INFO - syscall: [32m'listen'[39m,
+2026-11-28 19:03:14,491 - mineflayer - INFO - address: [32m'::'[39m,
+2026-11-28 19:03:14,491 - mineflayer - INFO - port: [33m3000[39m
+2026-11-28 19:03:14,491 - mineflayer - INFO - }
+2026-11-28 19:03:14,491 - mineflayer - INFO - 
+2026-11-28 19:03:14,491 - mineflayer - INFO - Node.js v24.13.0
+2026-11-28 19:03:16,423 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-28 19:03:17,714 - mineflayer - INFO - node:events:486
+2026-11-28 19:03:17,714 - mineflayer - INFO - throw er; // Unhandled 'error' event
+2026-11-28 19:03:17,714 - mineflayer - INFO - ^
+2026-11-28 19:03:17,714 - mineflayer - INFO - 
+2026-11-28 19:03:17,714 - mineflayer - INFO - Error: listen EADDRINUSE: address already in use :::3000
+2026-11-28 19:03:17,714 - mineflayer - INFO - [90m    at Server.setupListenHandle [as _listen2] (node:net:1940:16)[39m
+2026-11-28 19:03:17,714 - mineflayer - INFO - [90m    at listenInCluster (node:net:1997:12)[39m
+2026-11-28 19:03:17,714 - mineflayer - INFO - [90m    at Server.listen (node:net:2102:7)[39m
+2026-11-28 19:03:17,715 - mineflayer - INFO - at app.listen (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\[4mexpress[24m\lib\application.js:635:24)
+2026-11-28 19:03:17,715 - mineflayer - INFO - at Object.<anonymous> (c:\Projects\Voyager\voyager\env\mineflayer\index.js:423:5)
+2026-11-28 19:03:17,715 - mineflayer - INFO - [90m    at Module._compile (node:internal/modules/cjs/loader:1761:14)[39m
+2026-11-28 19:03:17,715 - mineflayer - INFO - [90m    at Object..js (node:internal/modules/cjs/loader:1893:10)[39m
+2026-11-28 19:03:17,715 - mineflayer - INFO - [90m    at Module.load (node:internal/modules/cjs/loader:1481:32)[39m
+2026-11-28 19:03:17,715 - mineflayer - INFO - [90m    at Module._load (node:internal/modules/cjs/loader:1300:12)[39m
+2026-11-28 19:03:17,715 - mineflayer - INFO - [90m    at TracingChannel.traceSync (node:diagnostics_channel:328:14)[39m
+2026-11-28 19:03:17,715 - mineflayer - INFO - Emitted 'error' event on Server instance at:
+2026-11-28 19:03:17,715 - mineflayer - INFO - [90m    at emitErrorNT (node:net:1976:8)[39m
+2026-11-28 19:03:17,715 - mineflayer - INFO - [90m    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)[39m {
+2026-11-28 19:03:17,715 - mineflayer - INFO - code: [32m'EADDRINUSE'[39m,
+2026-11-28 19:03:17,715 - mineflayer - INFO - errno: [33m-4091[39m,
+2026-11-28 19:03:17,715 - mineflayer - INFO - syscall: [32m'listen'[39m,
+2026-11-28 19:03:17,715 - mineflayer - INFO - address: [32m'::'[39m,
+2026-11-28 19:03:17,716 - mineflayer - INFO - port: [33m3000[39m
+2026-11-28 19:03:17,716 - mineflayer - INFO - }
+2026-11-28 19:03:17,716 - mineflayer - INFO - 
+2026-11-28 19:03:17,716 - mineflayer - INFO - Node.js v24.13.0
+2026-11-28 19:03:30,651 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-28 19:03:31,793 - mineflayer - INFO - node:events:486
+2026-11-28 19:03:31,793 - mineflayer - INFO - throw er; // Unhandled 'error' event
+2026-11-28 19:03:31,793 - mineflayer - INFO - ^
+2026-11-28 19:03:31,793 - mineflayer - INFO - 
+2026-11-28 19:03:31,793 - mineflayer - INFO - Error: listen EADDRINUSE: address already in use :::3000
+2026-11-28 19:03:31,793 - mineflayer - INFO - [90m    at Server.setupListenHandle [as _listen2] (node:net:1940:16)[39m
+2026-11-28 19:03:31,793 - mineflayer - INFO - [90m    at listenInCluster (node:net:1997:12)[39m
+2026-11-28 19:03:31,793 - mineflayer - INFO - [90m    at Server.listen (node:net:2102:7)[39m
+2026-11-28 19:03:31,793 - mineflayer - INFO - at app.listen (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\[4mexpress[24m\lib\application.js:635:24)
+2026-11-28 19:03:31,794 - mineflayer - INFO - at Object.<anonymous> (c:\Projects\Voyager\voyager\env\mineflayer\index.js:423:5)
+2026-11-28 19:03:31,794 - mineflayer - INFO - [90m    at Module._compile (node:internal/modules/cjs/loader:1761:14)[39m
+2026-11-28 19:03:31,794 - mineflayer - INFO - [90m    at Object..js (node:internal/modules/cjs/loader:1893:10)[39m
+2026-11-28 19:03:31,794 - mineflayer - INFO - [90m    at Module.load (node:internal/modules/cjs/loader:1481:32)[39m
+2026-11-28 19:03:31,794 - mineflayer - INFO - [90m    at Module._load (node:internal/modules/cjs/loader:1300:12)[39m
+2026-11-28 19:03:31,794 - mineflayer - INFO - [90m    at TracingChannel.traceSync (node:diagnostics_channel:328:14)[39m
+2026-11-28 19:03:31,794 - mineflayer - INFO - Emitted 'error' event on Server instance at:
+2026-11-28 19:03:31,794 - mineflayer - INFO - [90m    at emitErrorNT (node:net:1976:8)[39m
+2026-11-28 19:03:31,794 - mineflayer - INFO - [90m    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)[39m {
+2026-11-28 19:03:31,794 - mineflayer - INFO - code: [32m'EADDRINUSE'[39m,
+2026-11-28 19:03:31,794 - mineflayer - INFO - errno: [33m-4091[39m,
+2026-11-28 19:03:31,794 - mineflayer - INFO - syscall: [32m'listen'[39m,
+2026-11-28 19:03:31,794 - mineflayer - INFO - address: [32m'::'[39m,
+2026-11-28 19:03:31,794 - mineflayer - INFO - port: [33m3000[39m
+2026-11-28 19:03:31,794 - mineflayer - INFO - }
+2026-11-28 19:03:31,794 - mineflayer - INFO - 
+2026-11-28 19:03:31,794 - mineflayer - INFO - Node.js v24.13.0
+2026-11-28 19:04:33,479 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-28 19:04:34,581 - mineflayer - INFO - node:events:486
+2026-11-28 19:04:34,581 - mineflayer - INFO - throw er; // Unhandled 'error' event
+2026-11-28 19:04:34,581 - mineflayer - INFO - ^
+2026-11-28 19:04:34,581 - mineflayer - INFO - 
+2026-11-28 19:04:34,581 - mineflayer - INFO - Error: listen EADDRINUSE: address already in use :::3000
+2026-11-28 19:04:34,581 - mineflayer - INFO - [90m    at Server.setupListenHandle [as _listen2] (node:net:1940:16)[39m
+2026-11-28 19:04:34,581 - mineflayer - INFO - [90m    at listenInCluster (node:net:1997:12)[39m
+2026-11-28 19:04:34,581 - mineflayer - INFO - [90m    at Server.listen (node:net:2102:7)[39m
+2026-11-28 19:04:34,581 - mineflayer - INFO - at app.listen (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\[4mexpress[24m\lib\application.js:635:24)
+2026-11-28 19:04:34,581 - mineflayer - INFO - at Object.<anonymous> (c:\Projects\Voyager\voyager\env\mineflayer\index.js:423:5)
+2026-11-28 19:04:34,581 - mineflayer - INFO - [90m    at Module._compile (node:internal/modules/cjs/loader:1761:14)[39m
+2026-11-28 19:04:34,581 - mineflayer - INFO - [90m    at Object..js (node:internal/modules/cjs/loader:1893:10)[39m
+2026-11-28 19:04:34,581 - mineflayer - INFO - [90m    at Module.load (node:internal/modules/cjs/loader:1481:32)[39m
+2026-11-28 19:04:34,581 - mineflayer - INFO - [90m    at Module._load (node:internal/modules/cjs/loader:1300:12)[39m
+2026-11-28 19:04:34,581 - mineflayer - INFO - [90m    at TracingChannel.traceSync (node:diagnostics_channel:328:14)[39m
+2026-11-28 19:04:34,581 - mineflayer - INFO - Emitted 'error' event on Server instance at:
+2026-11-28 19:04:34,582 - mineflayer - INFO - [90m    at emitErrorNT (node:net:1976:8)[39m
+2026-11-28 19:04:34,582 - mineflayer - INFO - [90m    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)[39m {
+2026-11-28 19:04:34,582 - mineflayer - INFO - code: [32m'EADDRINUSE'[39m,
+2026-11-28 19:04:34,582 - mineflayer - INFO - errno: [33m-4091[39m,
+2026-11-28 19:04:34,582 - mineflayer - INFO - syscall: [32m'listen'[39m,
+2026-11-28 19:04:34,582 - mineflayer - INFO - address: [32m'::'[39m,
+2026-11-28 19:04:34,582 - mineflayer - INFO - port: [33m3000[39m
+2026-11-28 19:04:34,582 - mineflayer - INFO - }
+2026-11-28 19:04:34,582 - mineflayer - INFO - 
+2026-11-28 19:04:34,582 - mineflayer - INFO - Node.js v24.13.0
+2026-11-28 19:04:44,465 - mineflayer - INFO - Stopping subprocess.
+2026-11-28 19:04:45,470 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-28 19:04:46,634 - mineflayer - INFO - node:events:486
+2026-11-28 19:04:46,634 - mineflayer - INFO - throw er; // Unhandled 'error' event
+2026-11-28 19:04:46,634 - mineflayer - INFO - ^
+2026-11-28 19:04:46,634 - mineflayer - INFO - 
+2026-11-28 19:04:46,634 - mineflayer - INFO - Error: listen EADDRINUSE: address already in use :::3000
+2026-11-28 19:04:46,634 - mineflayer - INFO - [90m    at Server.setupListenHandle [as _listen2] (node:net:1940:16)[39m
+2026-11-28 19:04:46,634 - mineflayer - INFO - [90m    at listenInCluster (node:net:1997:12)[39m
+2026-11-28 19:04:46,634 - mineflayer - INFO - [90m    at Server.listen (node:net:2102:7)[39m
+2026-11-28 19:04:46,634 - mineflayer - INFO - at app.listen (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\[4mexpress[24m\lib\application.js:635:24)
+2026-11-28 19:04:46,634 - mineflayer - INFO - at Object.<anonymous> (c:\Projects\Voyager\voyager\env\mineflayer\index.js:423:5)
+2026-11-28 19:04:46,634 - mineflayer - INFO - [90m    at Module._compile (node:internal/modules/cjs/loader:1761:14)[39m
+2026-11-28 19:04:46,634 - mineflayer - INFO - [90m    at Object..js (node:internal/modules/cjs/loader:1893:10)[39m
+2026-11-28 19:04:46,634 - mineflayer - INFO - [90m    at Module.load (node:internal/modules/cjs/loader:1481:32)[39m
+2026-11-28 19:04:46,634 - mineflayer - INFO - [90m    at Module._load (node:internal/modules/cjs/loader:1300:12)[39m
+2026-11-28 19:04:46,634 - mineflayer - INFO - [90m    at TracingChannel.traceSync (node:diagnostics_channel:328:14)[39m
+2026-11-28 19:04:46,634 - mineflayer - INFO - Emitted 'error' event on Server instance at:
+2026-11-28 19:04:46,635 - mineflayer - INFO - [90m    at emitErrorNT (node:net:1976:8)[39m
+2026-11-28 19:04:46,635 - mineflayer - INFO - [90m    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)[39m {
+2026-11-28 19:04:46,635 - mineflayer - INFO - code: [32m'EADDRINUSE'[39m,
+2026-11-28 19:04:46,635 - mineflayer - INFO - errno: [33m-4091[39m,
+2026-11-28 19:04:46,635 - mineflayer - INFO - syscall: [32m'listen'[39m,
+2026-11-28 19:04:46,635 - mineflayer - INFO - address: [32m'::'[39m,
+2026-11-28 19:04:46,635 - mineflayer - INFO - port: [33m3000[39m
+2026-11-28 19:04:46,635 - mineflayer - INFO - }
+2026-11-28 19:04:46,635 - mineflayer - INFO - 
+2026-11-28 19:04:46,635 - mineflayer - INFO - Node.js v24.13.0
+2026-11-28 19:04:48,524 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-28 19:04:49,629 - mineflayer - INFO - node:events:486
+2026-11-28 19:04:49,629 - mineflayer - INFO - throw er; // Unhandled 'error' event
+2026-11-28 19:04:49,629 - mineflayer - INFO - ^
+2026-11-28 19:04:49,629 - mineflayer - INFO - 
+2026-11-28 19:04:49,629 - mineflayer - INFO - Error: listen EADDRINUSE: address already in use :::3000
+2026-11-28 19:04:49,629 - mineflayer - INFO - [90m    at Server.setupListenHandle [as _listen2] (node:net:1940:16)[39m
+2026-11-28 19:04:49,629 - mineflayer - INFO - [90m    at listenInCluster (node:net:1997:12)[39m
+2026-11-28 19:04:49,629 - mineflayer - INFO - [90m    at Server.listen (node:net:2102:7)[39m
+2026-11-28 19:04:49,629 - mineflayer - INFO - at app.listen (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\[4mexpress[24m\lib\application.js:635:24)
+2026-11-28 19:04:49,629 - mineflayer - INFO - at Object.<anonymous> (c:\Projects\Voyager\voyager\env\mineflayer\index.js:423:5)
+2026-11-28 19:04:49,629 - mineflayer - INFO - [90m    at Module._compile (node:internal/modules/cjs/loader:1761:14)[39m
+2026-11-28 19:04:49,629 - mineflayer - INFO - [90m    at Object..js (node:internal/modules/cjs/loader:1893:10)[39m
+2026-11-28 19:04:49,629 - mineflayer - INFO - [90m    at Module.load (node:internal/modules/cjs/loader:1481:32)[39m
+2026-11-28 19:04:49,629 - mineflayer - INFO - [90m    at Module._load (node:internal/modules/cjs/loader:1300:12)[39m
+2026-11-28 19:04:49,629 - mineflayer - INFO - [90m    at TracingChannel.traceSync (node:diagnostics_channel:328:14)[39m
+2026-11-28 19:04:49,630 - mineflayer - INFO - Emitted 'error' event on Server instance at:
+2026-11-28 19:04:49,630 - mineflayer - INFO - [90m    at emitErrorNT (node:net:1976:8)[39m
+2026-11-28 19:04:49,630 - mineflayer - INFO - [90m    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)[39m {
+2026-11-28 19:04:49,630 - mineflayer - INFO - code: [32m'EADDRINUSE'[39m,
+2026-11-28 19:04:49,630 - mineflayer - INFO - errno: [33m-4091[39m,
+2026-11-28 19:04:49,630 - mineflayer - INFO - syscall: [32m'listen'[39m,
+2026-11-28 19:04:49,630 - mineflayer - INFO - address: [32m'::'[39m,
+2026-11-28 19:04:49,630 - mineflayer - INFO - port: [33m3000[39m
+2026-11-28 19:04:49,630 - mineflayer - INFO - }
+2026-11-28 19:04:49,630 - mineflayer - INFO - 
+2026-11-28 19:04:49,630 - mineflayer - INFO - Node.js v24.13.0
+2026-11-28 19:04:59,333 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-28 19:05:00,479 - mineflayer - INFO - node:events:486
+2026-11-28 19:05:00,479 - mineflayer - INFO - throw er; // Unhandled 'error' event
+2026-11-28 19:05:00,479 - mineflayer - INFO - ^
+2026-11-28 19:05:00,479 - mineflayer - INFO - 
+2026-11-28 19:05:00,479 - mineflayer - INFO - Error: listen EADDRINUSE: address already in use :::3000
+2026-11-28 19:05:00,479 - mineflayer - INFO - [90m    at Server.setupListenHandle [as _listen2] (node:net:1940:16)[39m
+2026-11-28 19:05:00,479 - mineflayer - INFO - [90m    at listenInCluster (node:net:1997:12)[39m
+2026-11-28 19:05:00,479 - mineflayer - INFO - [90m    at Server.listen (node:net:2102:7)[39m
+2026-11-28 19:05:00,479 - mineflayer - INFO - at app.listen (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\[4mexpress[24m\lib\application.js:635:24)
+2026-11-28 19:05:00,479 - mineflayer - INFO - at Object.<anonymous> (c:\Projects\Voyager\voyager\env\mineflayer\index.js:423:5)
+2026-11-28 19:05:00,479 - mineflayer - INFO - [90m    at Module._compile (node:internal/modules/cjs/loader:1761:14)[39m
+2026-11-28 19:05:00,480 - mineflayer - INFO - [90m    at Object..js (node:internal/modules/cjs/loader:1893:10)[39m
+2026-11-28 19:05:00,480 - mineflayer - INFO - [90m    at Module.load (node:internal/modules/cjs/loader:1481:32)[39m
+2026-11-28 19:05:00,480 - mineflayer - INFO - [90m    at Module._load (node:internal/modules/cjs/loader:1300:12)[39m
+2026-11-28 19:05:00,480 - mineflayer - INFO - [90m    at TracingChannel.traceSync (node:diagnostics_channel:328:14)[39m
+2026-11-28 19:05:00,480 - mineflayer - INFO - Emitted 'error' event on Server instance at:
+2026-11-28 19:05:00,480 - mineflayer - INFO - [90m    at emitErrorNT (node:net:1976:8)[39m
+2026-11-28 19:05:00,480 - mineflayer - INFO - [90m    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)[39m {
+2026-11-28 19:05:00,480 - mineflayer - INFO - code: [32m'EADDRINUSE'[39m,
+2026-11-28 19:05:00,480 - mineflayer - INFO - errno: [33m-4091[39m,
+2026-11-28 19:05:00,480 - mineflayer - INFO - syscall: [32m'listen'[39m,
+2026-11-28 19:05:00,480 - mineflayer - INFO - address: [32m'::'[39m,
+2026-11-28 19:05:00,480 - mineflayer - INFO - port: [33m3000[39m
+2026-11-28 19:05:00,480 - mineflayer - INFO - }
+2026-11-28 19:05:00,480 - mineflayer - INFO - 
+2026-11-28 19:05:00,480 - mineflayer - INFO - Node.js v24.13.0
+2026-11-28 19:05:09,941 - mineflayer - INFO - Stopping subprocess.
+2026-11-28 19:05:10,948 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-28 19:05:12,097 - mineflayer - INFO - node:events:486
+2026-11-28 19:05:12,097 - mineflayer - INFO - throw er; // Unhandled 'error' event
+2026-11-28 19:05:12,097 - mineflayer - INFO - ^
+2026-11-28 19:05:12,097 - mineflayer - INFO - 
+2026-11-28 19:05:12,097 - mineflayer - INFO - Error: listen EADDRINUSE: address already in use :::3000
+2026-11-28 19:05:12,097 - mineflayer - INFO - [90m    at Server.setupListenHandle [as _listen2] (node:net:1940:16)[39m
+2026-11-28 19:05:12,097 - mineflayer - INFO - [90m    at listenInCluster (node:net:1997:12)[39m
+2026-11-28 19:05:12,097 - mineflayer - INFO - [90m    at Server.listen (node:net:2102:7)[39m
+2026-11-28 19:05:12,097 - mineflayer - INFO - at app.listen (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\[4mexpress[24m\lib\application.js:635:24)
+2026-11-28 19:05:12,097 - mineflayer - INFO - at Object.<anonymous> (c:\Projects\Voyager\voyager\env\mineflayer\index.js:423:5)
+2026-11-28 19:05:12,097 - mineflayer - INFO - [90m    at Module._compile (node:internal/modules/cjs/loader:1761:14)[39m
+2026-11-28 19:05:12,097 - mineflayer - INFO - [90m    at Object..js (node:internal/modules/cjs/loader:1893:10)[39m
+2026-11-28 19:05:12,097 - mineflayer - INFO - [90m    at Module.load (node:internal/modules/cjs/loader:1481:32)[39m
+2026-11-28 19:05:12,097 - mineflayer - INFO - [90m    at Module._load (node:internal/modules/cjs/loader:1300:12)[39m
+2026-11-28 19:05:12,097 - mineflayer - INFO - [90m    at TracingChannel.traceSync (node:diagnostics_channel:328:14)[39m
+2026-11-28 19:05:12,098 - mineflayer - INFO - Emitted 'error' event on Server instance at:
+2026-11-28 19:05:12,098 - mineflayer - INFO - [90m    at emitErrorNT (node:net:1976:8)[39m
+2026-11-28 19:05:12,098 - mineflayer - INFO - [90m    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)[39m {
+2026-11-28 19:05:12,098 - mineflayer - INFO - code: [32m'EADDRINUSE'[39m,
+2026-11-28 19:05:12,098 - mineflayer - INFO - errno: [33m-4091[39m,
+2026-11-28 19:05:12,098 - mineflayer - INFO - syscall: [32m'listen'[39m,
+2026-11-28 19:05:12,098 - mineflayer - INFO - address: [32m'::'[39m,
+2026-11-28 19:05:12,098 - mineflayer - INFO - port: [33m3000[39m
+2026-11-28 19:05:12,098 - mineflayer - INFO - }
+2026-11-28 19:05:12,098 - mineflayer - INFO - 
+2026-11-28 19:05:12,098 - mineflayer - INFO - Node.js v24.13.0
+2026-11-28 19:05:14,024 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-28 19:05:15,125 - mineflayer - INFO - node:events:486
+2026-11-28 19:05:15,125 - mineflayer - INFO - throw er; // Unhandled 'error' event
+2026-11-28 19:05:15,125 - mineflayer - INFO - ^
+2026-11-28 19:05:15,125 - mineflayer - INFO - 
+2026-11-28 19:05:15,125 - mineflayer - INFO - Error: listen EADDRINUSE: address already in use :::3000
+2026-11-28 19:05:15,125 - mineflayer - INFO - [90m    at Server.setupListenHandle [as _listen2] (node:net:1940:16)[39m
+2026-11-28 19:05:15,125 - mineflayer - INFO - [90m    at listenInCluster (node:net:1997:12)[39m
+2026-11-28 19:05:15,125 - mineflayer - INFO - [90m    at Server.listen (node:net:2102:7)[39m
+2026-11-28 19:05:15,126 - mineflayer - INFO - at app.listen (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\[4mexpress[24m\lib\application.js:635:24)
+2026-11-28 19:05:15,126 - mineflayer - INFO - at Object.<anonymous> (c:\Projects\Voyager\voyager\env\mineflayer\index.js:423:5)
+2026-11-28 19:05:15,126 - mineflayer - INFO - [90m    at Module._compile (node:internal/modules/cjs/loader:1761:14)[39m
+2026-11-28 19:05:15,126 - mineflayer - INFO - [90m    at Object..js (node:internal/modules/cjs/loader:1893:10)[39m
+2026-11-28 19:05:15,126 - mineflayer - INFO - [90m    at Module.load (node:internal/modules/cjs/loader:1481:32)[39m
+2026-11-28 19:05:15,126 - mineflayer - INFO - [90m    at Module._load (node:internal/modules/cjs/loader:1300:12)[39m
+2026-11-28 19:05:15,126 - mineflayer - INFO - [90m    at TracingChannel.traceSync (node:diagnostics_channel:328:14)[39m
+2026-11-28 19:05:15,126 - mineflayer - INFO - Emitted 'error' event on Server instance at:
+2026-11-28 19:05:15,126 - mineflayer - INFO - [90m    at emitErrorNT (node:net:1976:8)[39m
+2026-11-28 19:05:15,126 - mineflayer - INFO - [90m    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)[39m {
+2026-11-28 19:05:15,126 - mineflayer - INFO - code: [32m'EADDRINUSE'[39m,
+2026-11-28 19:05:15,126 - mineflayer - INFO - errno: [33m-4091[39m,
+2026-11-28 19:05:15,126 - mineflayer - INFO - syscall: [32m'listen'[39m,
+2026-11-28 19:05:15,126 - mineflayer - INFO - address: [32m'::'[39m,
+2026-11-28 19:05:15,126 - mineflayer - INFO - port: [33m3000[39m
+2026-11-28 19:05:15,126 - mineflayer - INFO - }
+2026-11-28 19:05:15,126 - mineflayer - INFO - 
+2026-11-28 19:05:15,126 - mineflayer - INFO - Node.js v24.13.0
+2026-11-28 19:05:26,867 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-28 19:05:27,976 - mineflayer - INFO - node:events:486
+2026-11-28 19:05:27,976 - mineflayer - INFO - throw er; // Unhandled 'error' event
+2026-11-28 19:05:27,976 - mineflayer - INFO - ^
+2026-11-28 19:05:27,976 - mineflayer - INFO - 
+2026-11-28 19:05:27,976 - mineflayer - INFO - Error: listen EADDRINUSE: address already in use :::3000
+2026-11-28 19:05:27,976 - mineflayer - INFO - [90m    at Server.setupListenHandle [as _listen2] (node:net:1940:16)[39m
+2026-11-28 19:05:27,976 - mineflayer - INFO - [90m    at listenInCluster (node:net:1997:12)[39m
+2026-11-28 19:05:27,976 - mineflayer - INFO - [90m    at Server.listen (node:net:2102:7)[39m
+2026-11-28 19:05:27,976 - mineflayer - INFO - at app.listen (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\[4mexpress[24m\lib\application.js:635:24)
+2026-11-28 19:05:27,976 - mineflayer - INFO - at Object.<anonymous> (c:\Projects\Voyager\voyager\env\mineflayer\index.js:423:5)
+2026-11-28 19:05:27,976 - mineflayer - INFO - [90m    at Module._compile (node:internal/modules/cjs/loader:1761:14)[39m
+2026-11-28 19:05:27,976 - mineflayer - INFO - [90m    at Object..js (node:internal/modules/cjs/loader:1893:10)[39m
+2026-11-28 19:05:27,976 - mineflayer - INFO - [90m    at Module.load (node:internal/modules/cjs/loader:1481:32)[39m
+2026-11-28 19:05:27,978 - mineflayer - INFO - [90m    at Module._load (node:internal/modules/cjs/loader:1300:12)[39m
+2026-11-28 19:05:27,978 - mineflayer - INFO - [90m    at TracingChannel.traceSync (node:diagnostics_channel:328:14)[39m
+2026-11-28 19:05:27,978 - mineflayer - INFO - Emitted 'error' event on Server instance at:
+2026-11-28 19:05:27,978 - mineflayer - INFO - [90m    at emitErrorNT (node:net:1976:8)[39m
+2026-11-28 19:05:27,978 - mineflayer - INFO - [90m    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)[39m {
+2026-11-28 19:05:27,978 - mineflayer - INFO - code: [32m'EADDRINUSE'[39m,
+2026-11-28 19:05:27,978 - mineflayer - INFO - errno: [33m-4091[39m,
+2026-11-28 19:05:27,978 - mineflayer - INFO - syscall: [32m'listen'[39m,
+2026-11-28 19:05:27,978 - mineflayer - INFO - address: [32m'::'[39m,
+2026-11-28 19:05:27,978 - mineflayer - INFO - port: [33m3000[39m
+2026-11-28 19:05:27,978 - mineflayer - INFO - }
+2026-11-28 19:05:27,978 - mineflayer - INFO - 
+2026-11-28 19:05:27,978 - mineflayer - INFO - Node.js v24.13.0
+2026-11-28 19:07:43,218 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-28 19:07:44,533 - mineflayer - INFO - node:events:486
+2026-11-28 19:07:44,533 - mineflayer - INFO - throw er; // Unhandled 'error' event
+2026-11-28 19:07:44,533 - mineflayer - INFO - ^
+2026-11-28 19:07:44,533 - mineflayer - INFO - 
+2026-11-28 19:07:44,533 - mineflayer - INFO - Error: listen EADDRINUSE: address already in use :::3000
+2026-11-28 19:07:44,533 - mineflayer - INFO - [90m    at Server.setupListenHandle [as _listen2] (node:net:1940:16)[39m
+2026-11-28 19:07:44,533 - mineflayer - INFO - [90m    at listenInCluster (node:net:1997:12)[39m
+2026-11-28 19:07:44,533 - mineflayer - INFO - [90m    at Server.listen (node:net:2102:7)[39m
+2026-11-28 19:07:44,533 - mineflayer - INFO - at app.listen (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\[4mexpress[24m\lib\application.js:635:24)
+2026-11-28 19:07:44,533 - mineflayer - INFO - at Object.<anonymous> (c:\Projects\Voyager\voyager\env\mineflayer\index.js:423:5)
+2026-11-28 19:07:44,533 - mineflayer - INFO - [90m    at Module._compile (node:internal/modules/cjs/loader:1761:14)[39m
+2026-11-28 19:07:44,533 - mineflayer - INFO - [90m    at Object..js (node:internal/modules/cjs/loader:1893:10)[39m
+2026-11-28 19:07:44,533 - mineflayer - INFO - [90m    at Module.load (node:internal/modules/cjs/loader:1481:32)[39m
+2026-11-28 19:07:44,533 - mineflayer - INFO - [90m    at Module._load (node:internal/modules/cjs/loader:1300:12)[39m
+2026-11-28 19:07:44,533 - mineflayer - INFO - [90m    at TracingChannel.traceSync (node:diagnostics_channel:328:14)[39m
+2026-11-28 19:07:44,533 - mineflayer - INFO - Emitted 'error' event on Server instance at:
+2026-11-28 19:07:44,535 - mineflayer - INFO - [90m    at emitErrorNT (node:net:1976:8)[39m
+2026-11-28 19:07:44,535 - mineflayer - INFO - [90m    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)[39m {
+2026-11-28 19:07:44,535 - mineflayer - INFO - code: [32m'EADDRINUSE'[39m,
+2026-11-28 19:07:44,535 - mineflayer - INFO - errno: [33m-4091[39m,
+2026-11-28 19:07:44,535 - mineflayer - INFO - syscall: [32m'listen'[39m,
+2026-11-28 19:07:44,535 - mineflayer - INFO - address: [32m'::'[39m,
+2026-11-28 19:07:44,535 - mineflayer - INFO - port: [33m3000[39m
+2026-11-28 19:07:44,535 - mineflayer - INFO - }
+2026-11-28 19:07:44,535 - mineflayer - INFO - 
+2026-11-28 19:07:44,535 - mineflayer - INFO - Node.js v24.13.0
+2026-11-28 19:09:09,319 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-28 19:09:10,633 - mineflayer - INFO - node:events:486
+2026-11-28 19:09:10,633 - mineflayer - INFO - throw er; // Unhandled 'error' event
+2026-11-28 19:09:10,634 - mineflayer - INFO - ^
+2026-11-28 19:09:10,634 - mineflayer - INFO - 
+2026-11-28 19:09:10,634 - mineflayer - INFO - Error: listen EADDRINUSE: address already in use :::3000
+2026-11-28 19:09:10,634 - mineflayer - INFO - [90m    at Server.setupListenHandle [as _listen2] (node:net:1940:16)[39m
+2026-11-28 19:09:10,634 - mineflayer - INFO - [90m    at listenInCluster (node:net:1997:12)[39m
+2026-11-28 19:09:10,634 - mineflayer - INFO - [90m    at Server.listen (node:net:2102:7)[39m
+2026-11-28 19:09:10,634 - mineflayer - INFO - at app.listen (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\[4mexpress[24m\lib\application.js:635:24)
+2026-11-28 19:09:10,634 - mineflayer - INFO - at Object.<anonymous> (c:\Projects\Voyager\voyager\env\mineflayer\index.js:423:5)
+2026-11-28 19:09:10,634 - mineflayer - INFO - [90m    at Module._compile (node:internal/modules/cjs/loader:1761:14)[39m
+2026-11-28 19:09:10,634 - mineflayer - INFO - [90m    at Object..js (node:internal/modules/cjs/loader:1893:10)[39m
+2026-11-28 19:09:10,634 - mineflayer - INFO - [90m    at Module.load (node:internal/modules/cjs/loader:1481:32)[39m
+2026-11-28 19:09:10,635 - mineflayer - INFO - [90m    at Module._load (node:internal/modules/cjs/loader:1300:12)[39m
+2026-11-28 19:09:10,635 - mineflayer - INFO - [90m    at TracingChannel.traceSync (node:diagnostics_channel:328:14)[39m
+2026-11-28 19:09:10,635 - mineflayer - INFO - Emitted 'error' event on Server instance at:
+2026-11-28 19:09:10,635 - mineflayer - INFO - [90m    at emitErrorNT (node:net:1976:8)[39m
+2026-11-28 19:09:10,635 - mineflayer - INFO - [90m    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)[39m {
+2026-11-28 19:09:10,635 - mineflayer - INFO - code: [32m'EADDRINUSE'[39m,
+2026-11-28 19:09:10,635 - mineflayer - INFO - errno: [33m-4091[39m,
+2026-11-28 19:09:10,635 - mineflayer - INFO - syscall: [32m'listen'[39m,
+2026-11-28 19:09:10,635 - mineflayer - INFO - address: [32m'::'[39m,
+2026-11-28 19:09:10,635 - mineflayer - INFO - port: [33m3000[39m
+2026-11-28 19:09:10,635 - mineflayer - INFO - }
+2026-11-28 19:09:10,635 - mineflayer - INFO - 
+2026-11-28 19:09:10,635 - mineflayer - INFO - Node.js v24.13.0
+2026-11-28 19:13:52,124 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-28 19:13:53,202 - mineflayer - INFO - node:events:486
+2026-11-28 19:13:53,202 - mineflayer - INFO - throw er; // Unhandled 'error' event
+2026-11-28 19:13:53,202 - mineflayer - INFO - ^
+2026-11-28 19:13:53,202 - mineflayer - INFO - 
+2026-11-28 19:13:53,202 - mineflayer - INFO - Error: listen EADDRINUSE: address already in use :::3000
+2026-11-28 19:13:53,202 - mineflayer - INFO - [90m    at Server.setupListenHandle [as _listen2] (node:net:1940:16)[39m
+2026-11-28 19:13:53,202 - mineflayer - INFO - [90m    at listenInCluster (node:net:1997:12)[39m
+2026-11-28 19:13:53,202 - mineflayer - INFO - [90m    at Server.listen (node:net:2102:7)[39m
+2026-11-28 19:13:53,202 - mineflayer - INFO - at app.listen (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\[4mexpress[24m\lib\application.js:635:24)
+2026-11-28 19:13:53,202 - mineflayer - INFO - at Object.<anonymous> (c:\Projects\Voyager\voyager\env\mineflayer\index.js:423:5)
+2026-11-28 19:13:53,202 - mineflayer - INFO - [90m    at Module._compile (node:internal/modules/cjs/loader:1761:14)[39m
+2026-11-28 19:13:53,202 - mineflayer - INFO - [90m    at Object..js (node:internal/modules/cjs/loader:1893:10)[39m
+2026-11-28 19:13:53,202 - mineflayer - INFO - [90m    at Module.load (node:internal/modules/cjs/loader:1481:32)[39m
+2026-11-28 19:13:53,202 - mineflayer - INFO - [90m    at Module._load (node:internal/modules/cjs/loader:1300:12)[39m
+2026-11-28 19:13:53,202 - mineflayer - INFO - [90m    at TracingChannel.traceSync (node:diagnostics_channel:328:14)[39m
+2026-11-28 19:13:53,202 - mineflayer - INFO - Emitted 'error' event on Server instance at:
+2026-11-28 19:13:53,203 - mineflayer - INFO - [90m    at emitErrorNT (node:net:1976:8)[39m
+2026-11-28 19:13:53,203 - mineflayer - INFO - [90m    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)[39m {
+2026-11-28 19:13:53,203 - mineflayer - INFO - code: [32m'EADDRINUSE'[39m,
+2026-11-28 19:13:53,203 - mineflayer - INFO - errno: [33m-4091[39m,
+2026-11-28 19:13:53,203 - mineflayer - INFO - syscall: [32m'listen'[39m,
+2026-11-28 19:13:53,203 - mineflayer - INFO - address: [32m'::'[39m,
+2026-11-28 19:13:53,203 - mineflayer - INFO - port: [33m3000[39m
+2026-11-28 19:13:53,203 - mineflayer - INFO - }
+2026-11-28 19:13:53,203 - mineflayer - INFO - 
+2026-11-28 19:13:53,203 - mineflayer - INFO - Node.js v24.13.0
+2026-11-28 19:18:33,936 - mineflayer - INFO - Stopping subprocess.
+2026-11-28 19:18:34,942 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-28 19:18:36,088 - mineflayer - INFO - node:events:486
+2026-11-28 19:18:36,088 - mineflayer - INFO - throw er; // Unhandled 'error' event
+2026-11-28 19:18:36,088 - mineflayer - INFO - ^
+2026-11-28 19:18:36,088 - mineflayer - INFO - 
+2026-11-28 19:18:36,088 - mineflayer - INFO - Error: listen EADDRINUSE: address already in use :::3000
+2026-11-28 19:18:36,089 - mineflayer - INFO - [90m    at Server.setupListenHandle [as _listen2] (node:net:1940:16)[39m
+2026-11-28 19:18:36,089 - mineflayer - INFO - [90m    at listenInCluster (node:net:1997:12)[39m
+2026-11-28 19:18:36,089 - mineflayer - INFO - [90m    at Server.listen (node:net:2102:7)[39m
+2026-11-28 19:18:36,089 - mineflayer - INFO - at app.listen (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\[4mexpress[24m\lib\application.js:635:24)
+2026-11-28 19:18:36,089 - mineflayer - INFO - at Object.<anonymous> (c:\Projects\Voyager\voyager\env\mineflayer\index.js:423:5)
+2026-11-28 19:18:36,089 - mineflayer - INFO - [90m    at Module._compile (node:internal/modules/cjs/loader:1761:14)[39m
+2026-11-28 19:18:36,089 - mineflayer - INFO - [90m    at Object..js (node:internal/modules/cjs/loader:1893:10)[39m
+2026-11-28 19:18:36,089 - mineflayer - INFO - [90m    at Module.load (node:internal/modules/cjs/loader:1481:32)[39m
+2026-11-28 19:18:36,089 - mineflayer - INFO - [90m    at Module._load (node:internal/modules/cjs/loader:1300:12)[39m
+2026-11-28 19:18:36,089 - mineflayer - INFO - [90m    at TracingChannel.traceSync (node:diagnostics_channel:328:14)[39m
+2026-11-28 19:18:36,089 - mineflayer - INFO - Emitted 'error' event on Server instance at:
+2026-11-28 19:18:36,089 - mineflayer - INFO - [90m    at emitErrorNT (node:net:1976:8)[39m
+2026-11-28 19:18:36,089 - mineflayer - INFO - [90m    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)[39m {
+2026-11-28 19:18:36,089 - mineflayer - INFO - code: [32m'EADDRINUSE'[39m,
+2026-11-28 19:18:36,089 - mineflayer - INFO - errno: [33m-4091[39m,
+2026-11-28 19:18:36,089 - mineflayer - INFO - syscall: [32m'listen'[39m,
+2026-11-28 19:18:36,089 - mineflayer - INFO - address: [32m'::'[39m,
+2026-11-28 19:18:36,089 - mineflayer - INFO - port: [33m3000[39m
+2026-11-28 19:18:36,089 - mineflayer - INFO - }
+2026-11-28 19:18:36,089 - mineflayer - INFO - 
+2026-11-28 19:18:36,089 - mineflayer - INFO - Node.js v24.13.0
+2026-11-28 19:18:37,850 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-28 19:18:39,078 - mineflayer - INFO - node:events:486
+2026-11-28 19:18:39,078 - mineflayer - INFO - throw er; // Unhandled 'error' event
+2026-11-28 19:18:39,078 - mineflayer - INFO - ^
+2026-11-28 19:18:39,078 - mineflayer - INFO - 
+2026-11-28 19:18:39,078 - mineflayer - INFO - Error: listen EADDRINUSE: address already in use :::3000
+2026-11-28 19:18:39,078 - mineflayer - INFO - [90m    at Server.setupListenHandle [as _listen2] (node:net:1940:16)[39m
+2026-11-28 19:18:39,078 - mineflayer - INFO - [90m    at listenInCluster (node:net:1997:12)[39m
+2026-11-28 19:18:39,078 - mineflayer - INFO - [90m    at Server.listen (node:net:2102:7)[39m
+2026-11-28 19:18:39,078 - mineflayer - INFO - at app.listen (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\[4mexpress[24m\lib\application.js:635:24)
+2026-11-28 19:18:39,078 - mineflayer - INFO - at Object.<anonymous> (c:\Projects\Voyager\voyager\env\mineflayer\index.js:423:5)
+2026-11-28 19:18:39,078 - mineflayer - INFO - [90m    at Module._compile (node:internal/modules/cjs/loader:1761:14)[39m
+2026-11-28 19:18:39,078 - mineflayer - INFO - [90m    at Object..js (node:internal/modules/cjs/loader:1893:10)[39m
+2026-11-28 19:18:39,078 - mineflayer - INFO - [90m    at Module.load (node:internal/modules/cjs/loader:1481:32)[39m
+2026-11-28 19:18:39,078 - mineflayer - INFO - [90m    at Module._load (node:internal/modules/cjs/loader:1300:12)[39m
+2026-11-28 19:18:39,078 - mineflayer - INFO - [90m    at TracingChannel.traceSync (node:diagnostics_channel:328:14)[39m
+2026-11-28 19:18:39,078 - mineflayer - INFO - Emitted 'error' event on Server instance at:
+2026-11-28 19:18:39,078 - mineflayer - INFO - [90m    at emitErrorNT (node:net:1976:8)[39m
+2026-11-28 19:18:39,078 - mineflayer - INFO - [90m    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)[39m {
+2026-11-28 19:18:39,078 - mineflayer - INFO - code: [32m'EADDRINUSE'[39m,
+2026-11-28 19:18:39,078 - mineflayer - INFO - errno: [33m-4091[39m,
+2026-11-28 19:18:39,078 - mineflayer - INFO - syscall: [32m'listen'[39m,
+2026-11-28 19:18:39,078 - mineflayer - INFO - address: [32m'::'[39m,
+2026-11-28 19:18:39,078 - mineflayer - INFO - port: [33m3000[39m
+2026-11-28 19:18:39,079 - mineflayer - INFO - }
+2026-11-28 19:18:39,079 - mineflayer - INFO - 
+2026-11-28 19:18:39,079 - mineflayer - INFO - Node.js v24.13.0
+2026-11-28 19:18:51,871 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-28 19:18:53,096 - mineflayer - INFO - node:events:486
+2026-11-28 19:18:53,096 - mineflayer - INFO - throw er; // Unhandled 'error' event
+2026-11-28 19:18:53,096 - mineflayer - INFO - ^
+2026-11-28 19:18:53,096 - mineflayer - INFO - 
+2026-11-28 19:18:53,096 - mineflayer - INFO - Error: listen EADDRINUSE: address already in use :::3000
+2026-11-28 19:18:53,096 - mineflayer - INFO - [90m    at Server.setupListenHandle [as _listen2] (node:net:1940:16)[39m
+2026-11-28 19:18:53,096 - mineflayer - INFO - [90m    at listenInCluster (node:net:1997:12)[39m
+2026-11-28 19:18:53,096 - mineflayer - INFO - [90m    at Server.listen (node:net:2102:7)[39m
+2026-11-28 19:18:53,096 - mineflayer - INFO - at app.listen (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\[4mexpress[24m\lib\application.js:635:24)
+2026-11-28 19:18:53,096 - mineflayer - INFO - at Object.<anonymous> (c:\Projects\Voyager\voyager\env\mineflayer\index.js:423:5)
+2026-11-28 19:18:53,096 - mineflayer - INFO - [90m    at Module._compile (node:internal/modules/cjs/loader:1761:14)[39m
+2026-11-28 19:18:53,096 - mineflayer - INFO - [90m    at Object..js (node:internal/modules/cjs/loader:1893:10)[39m
+2026-11-28 19:18:53,096 - mineflayer - INFO - [90m    at Module.load (node:internal/modules/cjs/loader:1481:32)[39m
+2026-11-28 19:18:53,096 - mineflayer - INFO - [90m    at Module._load (node:internal/modules/cjs/loader:1300:12)[39m
+2026-11-28 19:18:53,096 - mineflayer - INFO - [90m    at TracingChannel.traceSync (node:diagnostics_channel:328:14)[39m
+2026-11-28 19:18:53,096 - mineflayer - INFO - Emitted 'error' event on Server instance at:
+2026-11-28 19:18:53,097 - mineflayer - INFO - [90m    at emitErrorNT (node:net:1976:8)[39m
+2026-11-28 19:18:53,097 - mineflayer - INFO - [90m    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)[39m {
+2026-11-28 19:18:53,097 - mineflayer - INFO - code: [32m'EADDRINUSE'[39m,
+2026-11-28 19:18:53,097 - mineflayer - INFO - errno: [33m-4091[39m,
+2026-11-28 19:18:53,097 - mineflayer - INFO - syscall: [32m'listen'[39m,
+2026-11-28 19:18:53,097 - mineflayer - INFO - address: [32m'::'[39m,
+2026-11-28 19:18:53,097 - mineflayer - INFO - port: [33m3000[39m
+2026-11-28 19:18:53,097 - mineflayer - INFO - }
+2026-11-28 19:18:53,097 - mineflayer - INFO - 
+2026-11-28 19:18:53,097 - mineflayer - INFO - Node.js v24.13.0
+2026-11-28 19:20:40,272 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-28 19:20:41,421 - mineflayer - INFO - node:events:486
+2026-11-28 19:20:41,421 - mineflayer - INFO - throw er; // Unhandled 'error' event
+2026-11-28 19:20:41,421 - mineflayer - INFO - ^
+2026-11-28 19:20:41,421 - mineflayer - INFO - 
+2026-11-28 19:20:41,421 - mineflayer - INFO - Error: listen EADDRINUSE: address already in use :::3000
+2026-11-28 19:20:41,421 - mineflayer - INFO - [90m    at Server.setupListenHandle [as _listen2] (node:net:1940:16)[39m
+2026-11-28 19:20:41,422 - mineflayer - INFO - [90m    at listenInCluster (node:net:1997:12)[39m
+2026-11-28 19:20:41,422 - mineflayer - INFO - [90m    at Server.listen (node:net:2102:7)[39m
+2026-11-28 19:20:41,422 - mineflayer - INFO - at app.listen (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\[4mexpress[24m\lib\application.js:635:24)
+2026-11-28 19:20:41,422 - mineflayer - INFO - at Object.<anonymous> (c:\Projects\Voyager\voyager\env\mineflayer\index.js:423:5)
+2026-11-28 19:20:41,422 - mineflayer - INFO - [90m    at Module._compile (node:internal/modules/cjs/loader:1761:14)[39m
+2026-11-28 19:20:41,422 - mineflayer - INFO - [90m    at Object..js (node:internal/modules/cjs/loader:1893:10)[39m
+2026-11-28 19:20:41,422 - mineflayer - INFO - [90m    at Module.load (node:internal/modules/cjs/loader:1481:32)[39m
+2026-11-28 19:20:41,422 - mineflayer - INFO - [90m    at Module._load (node:internal/modules/cjs/loader:1300:12)[39m
+2026-11-28 19:20:41,422 - mineflayer - INFO - [90m    at TracingChannel.traceSync (node:diagnostics_channel:328:14)[39m
+2026-11-28 19:20:41,422 - mineflayer - INFO - Emitted 'error' event on Server instance at:
+2026-11-28 19:20:41,422 - mineflayer - INFO - [90m    at emitErrorNT (node:net:1976:8)[39m
+2026-11-28 19:20:41,423 - mineflayer - INFO - [90m    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)[39m {
+2026-11-28 19:20:41,423 - mineflayer - INFO - code: [32m'EADDRINUSE'[39m,
+2026-11-28 19:20:41,423 - mineflayer - INFO - errno: [33m-4091[39m,
+2026-11-28 19:20:41,423 - mineflayer - INFO - syscall: [32m'listen'[39m,
+2026-11-28 19:20:41,423 - mineflayer - INFO - address: [32m'::'[39m,
+2026-11-28 19:20:41,423 - mineflayer - INFO - port: [33m3000[39m
+2026-11-28 19:20:41,423 - mineflayer - INFO - }
+2026-11-28 19:20:41,423 - mineflayer - INFO - 
+2026-11-28 19:20:41,423 - mineflayer - INFO - Node.js v24.13.0
+2026-11-28 19:26:32,694 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-28 19:26:34,035 - mineflayer - INFO - node:events:486
+2026-11-28 19:26:34,035 - mineflayer - INFO - throw er; // Unhandled 'error' event
+2026-11-28 19:26:34,035 - mineflayer - INFO - ^
+2026-11-28 19:26:34,036 - mineflayer - INFO - 
+2026-11-28 19:26:34,036 - mineflayer - INFO - Error: listen EADDRINUSE: address already in use :::3000
+2026-11-28 19:26:34,036 - mineflayer - INFO - [90m    at Server.setupListenHandle [as _listen2] (node:net:1940:16)[39m
+2026-11-28 19:26:34,036 - mineflayer - INFO - [90m    at listenInCluster (node:net:1997:12)[39m
+2026-11-28 19:26:34,036 - mineflayer - INFO - [90m    at Server.listen (node:net:2102:7)[39m
+2026-11-28 19:26:34,036 - mineflayer - INFO - at app.listen (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\[4mexpress[24m\lib\application.js:635:24)
+2026-11-28 19:26:34,036 - mineflayer - INFO - at Object.<anonymous> (c:\Projects\Voyager\voyager\env\mineflayer\index.js:423:5)
+2026-11-28 19:26:34,036 - mineflayer - INFO - [90m    at Module._compile (node:internal/modules/cjs/loader:1761:14)[39m
+2026-11-28 19:26:34,036 - mineflayer - INFO - [90m    at Object..js (node:internal/modules/cjs/loader:1893:10)[39m
+2026-11-28 19:26:34,036 - mineflayer - INFO - [90m    at Module.load (node:internal/modules/cjs/loader:1481:32)[39m
+2026-11-28 19:26:34,036 - mineflayer - INFO - [90m    at Module._load (node:internal/modules/cjs/loader:1300:12)[39m
+2026-11-28 19:26:34,036 - mineflayer - INFO - [90m    at TracingChannel.traceSync (node:diagnostics_channel:328:14)[39m
+2026-11-28 19:26:34,037 - mineflayer - INFO - Emitted 'error' event on Server instance at:
+2026-11-28 19:26:34,037 - mineflayer - INFO - [90m    at emitErrorNT (node:net:1976:8)[39m
+2026-11-28 19:26:34,037 - mineflayer - INFO - [90m    at process.processTicksAndRejections (node:internal/process/task_queues:89:21)[39m {
+2026-11-28 19:26:34,037 - mineflayer - INFO - code: [32m'EADDRINUSE'[39m,
+2026-11-28 19:26:34,037 - mineflayer - INFO - errno: [33m-4091[39m,
+2026-11-28 19:26:34,037 - mineflayer - INFO - syscall: [32m'listen'[39m,
+2026-11-28 19:26:34,037 - mineflayer - INFO - address: [32m'::'[39m,
+2026-11-28 19:26:34,037 - mineflayer - INFO - port: [33m3000[39m
+2026-11-28 19:26:34,037 - mineflayer - INFO - }
+2026-11-28 19:26:34,037 - mineflayer - INFO - 
+2026-11-28 19:26:34,037 - mineflayer - INFO - Node.js v24.13.0
+2026-11-28 19:26:34,096 - mineflayer - INFO - Stopping subprocess.

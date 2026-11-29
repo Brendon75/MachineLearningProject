@@ -1,0 +1,3 @@
+async function collectSeagrassWithShears(bot) {
+    // The function collects seagrass using shears by first checking if seagrass is already in the inventory and if shears are available. It then searches for a nearby seagrass block or explores the environment until one is found. Once located, the bot swims towards the seagrass block without using a pathfinder. After reaching the target, it equips the shears and uses them to break and collect the seagrass. Finally, it verifies if the seagrass was successfully collected in the inventory.
+}

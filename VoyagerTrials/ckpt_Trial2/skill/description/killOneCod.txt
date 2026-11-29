@@ -1,0 +1,3 @@
+async function killOneCod(bot) {
+    // The function searches for the nearest cod within 32 blocks and explores the surroundings if none is found initially. Once a cod is located, it equips the best available pickaxe from iron, stone, or wooden pickaxe, or defaults to bare hands if none are found. After equipping, it attacks and kills the cod within a specified time limit. The function handles scenarios where no cod is found even after exploration by terminating early. It ensures the bot is prepared with a weapon before engaging the cod.
+}

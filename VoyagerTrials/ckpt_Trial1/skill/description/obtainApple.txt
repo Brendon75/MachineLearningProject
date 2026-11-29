@@ -1,0 +1,3 @@
+async function obtainApple(bot) {
+    // The function attempts to obtain an apple by first checking if one is already in the inventory. If not, it repeatedly searches for oak leaves blocks within a certain range, exploring the environment if none are found nearby. Upon locating oak leaves, it moves to and breaks up to 10 of these blocks, waiting briefly after each to collect any dropped items. This process continues until an apple is found or a maximum number of attempts is reached. Finally, it confirms whether an apple was successfully obtained or not.
+}

@@ -1,0 +1,3 @@
+async function mineOneSandBlock(bot) {
+    // The function attempts to obtain at least one sand block by first checking if the inventory already contains sand. If not, it searches for a nearby sand block within a 32-block radius. If no sand block is found nearby, it explores in a random direction for up to 60 seconds until a sand block is located. Once a sand block is found, it proceeds to mine one sand block. If no sand block is found after exploring, the function terminates without mining.
+}

@@ -1,0 +1,108 @@
+2026-11-26 08:57:01,371 - mineflayer - INFO - Stopping subprocess.
+2026-11-26 08:57:02,373 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-26 08:57:03,334 - mineflayer - INFO - Server started on port 3000
+2026-11-26 08:57:03,334 - mineflayer - INFO - Subprocess is ready.
+2026-11-26 08:57:03,355 - mineflayer - INFO - {
+2026-11-26 08:57:03,355 - mineflayer - INFO - port: [33m64690[39m,
+2026-11-26 08:57:03,356 - mineflayer - INFO - reset: [32m'soft'[39m,
+2026-11-26 08:57:03,356 - mineflayer - INFO - inventory: {},
+2026-11-26 08:57:03,362 - mineflayer - INFO - equipment: [],
+2026-11-26 08:57:03,362 - mineflayer - INFO - spread: [33mfalse[39m,
+2026-11-26 08:57:03,362 - mineflayer - INFO - waitTicks: [33m20[39m,
+2026-11-26 08:57:03,363 - mineflayer - INFO - position: [1mnull[22m
+2026-11-26 08:57:03,363 - mineflayer - INFO - }
+2026-11-26 08:57:04,764 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-26 08:57:07,407 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-26 08:57:35,564 - mineflayer - INFO - Stopping subprocess.
+2026-11-26 08:57:36,601 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-26 08:57:37,516 - mineflayer - INFO - Server started on port 3000
+2026-11-26 08:57:37,517 - mineflayer - INFO - Subprocess is ready.
+2026-11-26 08:57:37,537 - mineflayer - INFO - {
+2026-11-26 08:57:37,537 - mineflayer - INFO - port: [33m64690[39m,
+2026-11-26 08:57:37,537 - mineflayer - INFO - reset: [32m'soft'[39m,
+2026-11-26 08:57:37,537 - mineflayer - INFO - inventory: {},
+2026-11-26 08:57:37,537 - mineflayer - INFO - equipment: [],
+2026-11-26 08:57:37,537 - mineflayer - INFO - spread: [33mfalse[39m,
+2026-11-26 08:57:37,537 - mineflayer - INFO - waitTicks: [33m20[39m,
+2026-11-26 08:57:37,537 - mineflayer - INFO - position: [1mnull[22m
+2026-11-26 08:57:37,537 - mineflayer - INFO - }
+2026-11-26 08:57:38,965 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-26 08:57:41,733 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-26 08:57:51,652 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-26 08:58:14,331 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-26 08:59:26,938 - mineflayer - INFO - Stopping subprocess.
+2026-11-26 08:59:27,971 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-26 08:59:28,915 - mineflayer - INFO - Server started on port 3000
+2026-11-26 08:59:28,915 - mineflayer - INFO - Subprocess is ready.
+2026-11-26 08:59:28,935 - mineflayer - INFO - {
+2026-11-26 08:59:28,936 - mineflayer - INFO - port: [33m64690[39m,
+2026-11-26 08:59:28,936 - mineflayer - INFO - reset: [32m'soft'[39m,
+2026-11-26 08:59:28,936 - mineflayer - INFO - inventory: {},
+2026-11-26 08:59:28,936 - mineflayer - INFO - equipment: [],
+2026-11-26 08:59:28,936 - mineflayer - INFO - spread: [33mfalse[39m,
+2026-11-26 08:59:28,936 - mineflayer - INFO - waitTicks: [33m20[39m,
+2026-11-26 08:59:28,936 - mineflayer - INFO - position: [1mnull[22m
+2026-11-26 08:59:28,936 - mineflayer - INFO - }
+2026-11-26 08:59:30,440 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-26 08:59:33,086 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-26 08:59:47,091 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-26 08:59:51,420 - mineflayer - INFO - No path to iron_ore at (-418, 43, 40)! Skip it!
+2026-11-26 09:01:46,313 - mineflayer - INFO - Uncaught Error
+2026-11-26 09:01:46,314 - mineflayer - INFO - TypeError: Cannot read properties of undefined (reading 'x')
+2026-11-26 09:01:46,314 - mineflayer - INFO - at teleportBot (c:\Projects\Voyager\voyager\env\mineflayer\index.js:294:38)
+2026-11-26 09:01:46,314 - mineflayer - INFO - at onStuck (c:\Projects\Voyager\voyager\env\mineflayer\index.js:273:17)
+2026-11-26 09:01:46,314 - mineflayer - INFO - at EventEmitter.onTick (c:\Projects\Voyager\voyager\env\mineflayer\index.js:219:17)
+2026-11-26 09:01:46,314 - mineflayer - INFO - at EventEmitter.emit (node:events:520:35)
+2026-11-26 09:01:46,314 - mineflayer - INFO - at tickPhysics (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\mineflayer\lib\plugins\physics.js:86:11)
+2026-11-26 09:01:46,314 - mineflayer - INFO - at Timeout.doPhysics [as _onTimeout] (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\mineflayer\lib\plugins\physics.js:72:7)
+2026-11-26 09:01:46,314 - mineflayer - INFO - at listOnTimeout (node:internal/timers:605:17)
+2026-11-26 09:01:46,314 - mineflayer - INFO - at process.processTimers (node:internal/timers:541:7)
+2026-11-26 09:01:46,315 - mineflayer - INFO - Cannot read properties of undefined (reading 'x')
+2026-11-26 09:01:59,566 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-26 09:02:12,191 - mineflayer - INFO - Uncaught Error
+2026-11-26 09:02:12,191 - mineflayer - INFO - TypeError: Cannot read properties of undefined (reading 'x')
+2026-11-26 09:02:12,191 - mineflayer - INFO - at teleportBot (c:\Projects\Voyager\voyager\env\mineflayer\index.js:294:38)
+2026-11-26 09:02:12,191 - mineflayer - INFO - at onStuck (c:\Projects\Voyager\voyager\env\mineflayer\index.js:273:17)
+2026-11-26 09:02:12,191 - mineflayer - INFO - at EventEmitter.onTick (c:\Projects\Voyager\voyager\env\mineflayer\index.js:219:17)
+2026-11-26 09:02:12,191 - mineflayer - INFO - at EventEmitter.emit (node:events:520:35)
+2026-11-26 09:02:12,191 - mineflayer - INFO - at tickPhysics (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\mineflayer\lib\plugins\physics.js:86:11)
+2026-11-26 09:02:12,192 - mineflayer - INFO - at Timeout.doPhysics [as _onTimeout] (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\mineflayer\lib\plugins\physics.js:72:7)
+2026-11-26 09:02:12,192 - mineflayer - INFO - at listOnTimeout (node:internal/timers:605:17)
+2026-11-26 09:02:12,192 - mineflayer - INFO - at process.processTimers (node:internal/timers:541:7)
+2026-11-26 09:02:12,192 - mineflayer - INFO - Cannot read properties of undefined (reading 'x')
+2026-11-26 09:02:12,207 - mineflayer - INFO - Uncaught Error
+2026-11-26 09:02:12,207 - mineflayer - INFO - TypeError: Cannot read properties of undefined (reading 'x')
+2026-11-26 09:02:12,207 - mineflayer - INFO - at teleportBot (c:\Projects\Voyager\voyager\env\mineflayer\index.js:294:38)
+2026-11-26 09:02:12,207 - mineflayer - INFO - at onStuck (c:\Projects\Voyager\voyager\env\mineflayer\index.js:273:17)
+2026-11-26 09:02:12,207 - mineflayer - INFO - at EventEmitter.onTick (c:\Projects\Voyager\voyager\env\mineflayer\index.js:219:17)
+2026-11-26 09:02:12,207 - mineflayer - INFO - at EventEmitter.emit (node:events:520:35)
+2026-11-26 09:02:12,207 - mineflayer - INFO - at tickPhysics (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\mineflayer\lib\plugins\physics.js:86:11)
+2026-11-26 09:02:12,207 - mineflayer - INFO - at Timeout.doPhysics [as _onTimeout] (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\mineflayer\lib\plugins\physics.js:72:7)
+2026-11-26 09:02:12,207 - mineflayer - INFO - at listOnTimeout (node:internal/timers:605:17)
+2026-11-26 09:02:12,207 - mineflayer - INFO - at process.processTimers (node:internal/timers:541:7)
+2026-11-26 09:02:12,207 - mineflayer - INFO - Cannot read properties of undefined (reading 'x')
+2026-11-26 09:02:12,221 - mineflayer - INFO - Cannot read properties of undefined (reading 'x')
+2026-11-26 09:02:26,879 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-26 09:13:38,887 - mineflayer - INFO - Uncaught Error
+2026-11-26 09:13:38,888 - mineflayer - INFO - TypeError: Cannot read properties of undefined (reading 'x')
+2026-11-26 09:13:38,888 - mineflayer - INFO - at teleportBot (c:\Projects\Voyager\voyager\env\mineflayer\index.js:294:38)
+2026-11-26 09:13:38,888 - mineflayer - INFO - at onStuck (c:\Projects\Voyager\voyager\env\mineflayer\index.js:273:17)
+2026-11-26 09:13:38,888 - mineflayer - INFO - at EventEmitter.onTick (c:\Projects\Voyager\voyager\env\mineflayer\index.js:219:17)
+2026-11-26 09:13:38,888 - mineflayer - INFO - at EventEmitter.emit (node:events:520:35)
+2026-11-26 09:13:38,888 - mineflayer - INFO - at tickPhysics (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\mineflayer\lib\plugins\physics.js:86:11)
+2026-11-26 09:13:38,888 - mineflayer - INFO - at Timeout.doPhysics [as _onTimeout] (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\mineflayer\lib\plugins\physics.js:72:7)
+2026-11-26 09:13:38,888 - mineflayer - INFO - at listOnTimeout (node:internal/timers:605:17)
+2026-11-26 09:13:38,888 - mineflayer - INFO - at process.processTimers (node:internal/timers:541:7)
+2026-11-26 09:13:38,889 - mineflayer - INFO - Cannot read properties of undefined (reading 'x')
+2026-11-26 09:13:38,907 - mineflayer - INFO - Uncaught Error
+2026-11-26 09:13:38,907 - mineflayer - INFO - TypeError: Cannot read properties of undefined (reading 'x')
+2026-11-26 09:13:38,907 - mineflayer - INFO - at teleportBot (c:\Projects\Voyager\voyager\env\mineflayer\index.js:294:38)
+2026-11-26 09:13:38,907 - mineflayer - INFO - at onStuck (c:\Projects\Voyager\voyager\env\mineflayer\index.js:273:17)
+2026-11-26 09:13:38,908 - mineflayer - INFO - at EventEmitter.onTick (c:\Projects\Voyager\voyager\env\mineflayer\index.js:219:17)
+2026-11-26 09:13:38,908 - mineflayer - INFO - at EventEmitter.emit (node:events:520:35)
+2026-11-26 09:13:38,908 - mineflayer - INFO - at tickPhysics (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\mineflayer\lib\plugins\physics.js:86:11)
+2026-11-26 09:13:38,908 - mineflayer - INFO - at Timeout.doPhysics [as _onTimeout] (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\mineflayer\lib\plugins\physics.js:72:7)
+2026-11-26 09:13:38,908 - mineflayer - INFO - at listOnTimeout (node:internal/timers:605:17)
+2026-11-26 09:13:38,908 - mineflayer - INFO - at process.processTimers (node:internal/timers:541:7)
+2026-11-26 09:13:38,908 - mineflayer - INFO - Cannot read properties of undefined (reading 'x')
+2026-11-26 09:13:38,924 - mineflayer - INFO - Cannot read properties of undefined (reading 'x')

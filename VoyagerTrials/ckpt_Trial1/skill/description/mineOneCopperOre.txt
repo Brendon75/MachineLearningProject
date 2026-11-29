@@ -1,0 +1,3 @@
+async function mineOneCopperOre(bot) {
+    // The function attempts to mine one raw copper ore if the inventory does not already contain it. It first checks for raw copper in the inventory and returns if found. If not, it searches for a nearby copper ore block within a certain distance or explores in random directions until one is found. Then, it equips a stone pickaxe or better from the inventory to prepare for mining. After equipping the pickaxe, it mines one copper ore block. Finally, it verifies if raw copper was successfully obtained after mining.
+}

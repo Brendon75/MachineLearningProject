@@ -1,0 +1,3 @@
+async function smeltOneCactus(bot) {
+    // The function smelts one cactus into green dye by first checking if there is at least one cactus in the inventory. It then looks for a nearby furnace and places one next to the bot if none is found and if a furnace is available in the inventory. Next, it selects a fuel source from coal, oak planks, or sticks based on availability in the inventory. The function proceeds to smelt one cactus using the chosen fuel. Finally, it verifies if green dye has been produced in the inventory to confirm successful smelting.
+}

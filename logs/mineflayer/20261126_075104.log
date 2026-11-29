@@ -1,0 +1,44 @@
+2026-11-26 07:51:10,129 - mineflayer - INFO - Stopping subprocess.
+2026-11-26 07:51:11,138 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-26 07:51:27,226 - mineflayer - INFO - Server started on port 3000
+2026-11-26 07:51:27,227 - mineflayer - INFO - Subprocess is ready.
+2026-11-26 07:51:27,504 - mineflayer - INFO - {
+2026-11-26 07:51:27,504 - mineflayer - INFO - port: [33m64690[39m,
+2026-11-26 07:51:27,504 - mineflayer - INFO - reset: [32m'soft'[39m,
+2026-11-26 07:51:27,504 - mineflayer - INFO - inventory: {},
+2026-11-26 07:51:27,504 - mineflayer - INFO - equipment: [],
+2026-11-26 07:51:27,506 - mineflayer - INFO - spread: [33mfalse[39m,
+2026-11-26 07:51:27,506 - mineflayer - INFO - waitTicks: [33m20[39m,
+2026-11-26 07:51:27,506 - mineflayer - INFO - position: [1mnull[22m
+2026-11-26 07:51:27,506 - mineflayer - INFO - }
+2026-11-26 07:51:33,488 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-26 07:51:34,809 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-26 07:52:03,847 - mineflayer - INFO - Stopping subprocess.
+2026-11-26 07:52:04,890 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-26 07:52:06,019 - mineflayer - INFO - Server started on port 3000
+2026-11-26 07:52:06,019 - mineflayer - INFO - Subprocess is ready.
+2026-11-26 07:52:06,046 - mineflayer - INFO - {
+2026-11-26 07:52:06,046 - mineflayer - INFO - port: [33m64690[39m,
+2026-11-26 07:52:06,046 - mineflayer - INFO - reset: [32m'soft'[39m,
+2026-11-26 07:52:06,046 - mineflayer - INFO - inventory: {},
+2026-11-26 07:52:06,046 - mineflayer - INFO - equipment: [],
+2026-11-26 07:52:06,046 - mineflayer - INFO - spread: [33mfalse[39m,
+2026-11-26 07:52:06,046 - mineflayer - INFO - waitTicks: [33m20[39m,
+2026-11-26 07:52:06,046 - mineflayer - INFO - position: [1mnull[22m
+2026-11-26 07:52:06,046 - mineflayer - INFO - }
+2026-11-26 07:52:08,369 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-26 07:52:10,801 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-26 07:52:22,599 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-26 07:54:02,857 - mineflayer - INFO - Timeout: Took to long to decide path to goal!
+2026-11-26 07:54:02,859 - mineflayer - INFO - at error (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\mineflayer-pathfinder\lib\goto.js:2:15)
+2026-11-26 07:54:02,859 - mineflayer - INFO - at EventEmitter.noPathListener (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\mineflayer-pathfinder\lib\goto.js:28:17)
+2026-11-26 07:54:02,859 - mineflayer - INFO - at EventEmitter.emit (node:events:508:28)
+2026-11-26 07:54:02,859 - mineflayer - INFO - at EventEmitter.monitorMovement (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\mineflayer-pathfinder\index.js:446:11)
+2026-11-26 07:54:02,859 - mineflayer - INFO - at EventEmitter.emit (node:events:520:35)
+2026-11-26 07:54:02,859 - mineflayer - INFO - at tickPhysics (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\mineflayer\lib\plugins\physics.js:85:11)
+2026-11-26 07:54:02,859 - mineflayer - INFO - at Timeout.doPhysics [as _onTimeout] (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\mineflayer\lib\plugins\physics.js:72:7)
+2026-11-26 07:54:02,859 - mineflayer - INFO - at listOnTimeout (node:internal/timers:605:17)
+2026-11-26 07:54:02,859 - mineflayer - INFO - at process.processTimers (node:internal/timers:541:7)
+2026-11-26 07:54:02,859 - mineflayer - INFO - Took to long to decide path to goal!
+2026-11-26 07:54:14,003 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-26 07:54:34,153 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.

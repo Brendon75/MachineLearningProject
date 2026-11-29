@@ -1,0 +1,3 @@
+async function openChestAt_83_70_155(bot) {
+    // The function moves the bot to the chest located at coordinates (83, 70, 155). It then checks the contents inside the chest at that position. After interacting with the chest, the function completes the process of opening and closing the chest.
+}

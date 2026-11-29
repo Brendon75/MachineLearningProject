@@ -1,0 +1,3 @@
+async function smeltOneRawIron(bot) {
+    // The function attempts to smelt one raw iron into an iron ingot. It first checks if the bot already has an iron ingot or raw iron in the inventory. If a furnace is not present, it ensures there are enough cobblestones to craft one and places a crafting table if needed before crafting the furnace. The function then places the furnace near the bot if it is not already placed. It verifies the availability of coal as fuel before proceeding to smelt one raw iron using one coal. Finally, it confirms whether the smelting was successful by checking for the iron ingot in the inventory.
+}

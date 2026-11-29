@@ -1,0 +1,3 @@
+async function obtainThreeSpruceLogs(bot) {
+    // The function aims to obtain at least three spruce logs by first checking the current inventory count. If there are fewer than three, it searches for nearby spruce log blocks within a 32-block radius. If not enough logs are found nearby, it explores in random directions until the required number of logs are located or a timeout occurs. Once the necessary spruce logs are found, it proceeds to mine the required amount. The function handles cases where it cannot find enough logs even after exploring.
+}

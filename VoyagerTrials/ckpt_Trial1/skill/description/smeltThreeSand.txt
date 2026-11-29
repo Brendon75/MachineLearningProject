@@ -1,0 +1,3 @@
+async function smeltThreeSand(bot) {
+    // The function smelts 3 sand blocks into glass by first checking if there are at least 3 sand blocks in the inventory. It then looks for a nearby placed furnace and places one next to the bot if none is found and if a furnace item is available. The function selects a fuel source from the inventory, prioritizing oak planks over sticks, and aborts if no suitable fuel is found. It proceeds to smelt the 3 sand blocks using the chosen fuel. Finally, it verifies if the smelting was successful by checking for at least 3 glass blocks in the inventory.
+}

@@ -1,0 +1,3 @@
+async function mineOneCoal(bot) {
+    // The function attempts to mine one coal by first checking if the bot already has at least one coal in its inventory. It then verifies if the bot has any pickaxe available to mine coal ore. If a coal ore block is not found nearby, the bot explores the surroundings in random directions until it locates one. Once a coal ore block is found, the bot proceeds to mine a single coal ore block. Finally, it checks the inventory to confirm whether the mining was successful.
+}

@@ -1,0 +1,3 @@
+async function mineThreeIronOre(bot) {
+    // The function ensures the bot has at least 3 iron ore or raw iron by first checking the inventory. If not enough iron is present, it verifies the presence of a stone pickaxe or better, crafting one if necessary by gathering cobblestone and sticks, crafting planks from logs if needed, and placing a crafting table if required. It then searches for nearby iron ore blocks and explores underground if there are insufficient blocks found. After equipping the pickaxe, the bot mines the required number of iron ore blocks. Finally, it confirms whether the mining was successful by checking the inventory again.
+}

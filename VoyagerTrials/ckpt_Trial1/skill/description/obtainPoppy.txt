@@ -1,0 +1,3 @@
+async function obtainPoppy(bot) {
+    // The function attempts to obtain a poppy item by first checking if it is already in the inventory. If not found, it searches for a poppy block nearby and explores the environment in random directions to locate one if necessary. Once a poppy block is found, it mines the block and then tries to pick up the dropped poppy item by moving close to it. The function repeats this process up to five attempts if the poppy is not successfully obtained. It confirms the acquisition by checking the inventory after each attempt. If unsuccessful after multiple tries, it reports failure to obtain a poppy.
+}

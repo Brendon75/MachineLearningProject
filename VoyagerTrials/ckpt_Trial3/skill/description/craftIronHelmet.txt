@@ -1,0 +1,3 @@
+async function craftIronHelmet(bot) {
+    // The function attempts to craft an iron helmet if the player does not already have one. It first checks if there are at least 5 iron ingots in the inventory required for crafting. Then it searches for a nearby crafting table within a 4-block radius and places one if none is found. After ensuring the crafting table is available, it proceeds to craft the iron helmet. Finally, it verifies if the iron helmet was successfully crafted by checking the inventory.
+}

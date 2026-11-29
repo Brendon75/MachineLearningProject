@@ -1,0 +1,3 @@
+async function checkChestAt305_70_65(bot) {
+    // The function directs the bot to move to the coordinates (305, 70, 65) where a chest is located. It then checks the contents of the chest at that position. The process involves invoking a helper function to inspect the items inside the chest. The function essentially automates the task of verifying what items are stored in the chest at the specified coordinates.
+}

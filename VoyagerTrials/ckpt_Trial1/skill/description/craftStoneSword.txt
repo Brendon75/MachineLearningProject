@@ -1,0 +1,3 @@
+async function craftStoneSword(bot) {
+    // The function crafts a stone sword if the bot does not already have one. It first checks the inventory for cobblestone and sticks, mining cobblestone or crafting sticks from planks or logs if necessary. If a crafting table is not nearby, it places one next to the bot. Finally, it uses the crafting table to craft a stone sword. The function handles resource gathering and crafting steps to ensure the stone sword can be made.
+}

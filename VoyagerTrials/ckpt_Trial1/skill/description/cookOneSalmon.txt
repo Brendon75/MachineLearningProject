@@ -1,0 +1,3 @@
+async function cookOneSalmon(bot) {
+    // The function ensures there is at least one raw salmon in the inventory by fishing if necessary, searching for nearby water to fish in and equipping a fishing rod. It then checks for a furnace nearby and attempts to place one if none is found, exploring the surroundings to find a suitable spot. Next, it searches the inventory for suitable fuel items to use for smelting. After confirming the presence of fuel, it smelts one raw salmon into cooked salmon using the furnace. Finally, it verifies if the cooked salmon is present in the inventory to confirm successful cooking.
+}

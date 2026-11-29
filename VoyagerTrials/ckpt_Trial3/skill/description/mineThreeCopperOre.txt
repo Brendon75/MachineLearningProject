@@ -1,0 +1,3 @@
+async function mineThreeCopperOre(bot) {
+    // The function aims to mine at least 3 raw copper by first checking the current inventory for raw copper and suitable pickaxes. If there is not enough raw copper and a suitable pickaxe is available, it attempts to find copper ore blocks nearby. If no copper ore is found nearby, it explores the environment in random directions until copper ore is located. Once copper ore is found, it mines the required number of copper ore blocks one by one. The function updates the raw copper count after each mining action and stops once at least 3 raw copper are collected. Finally, it confirms whether the mining goal was successfully achieved.
+}

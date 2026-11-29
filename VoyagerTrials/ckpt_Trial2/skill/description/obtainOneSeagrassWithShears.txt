@@ -1,0 +1,3 @@
+async function obtainOneSeagrassWithShears(bot) {
+    // The function attempts to obtain one seagrass item using shears. It first checks if the bot already has seagrass or shears in its inventory, equipping the shears if available. Then it searches for a seagrass block nearby, and if none is found, it explores the surroundings until one is located. Once a seagrass block is found, the bot moves to the block and breaks it using the shears. After breaking the block, it waits briefly to pick up the dropped item. Finally, it verifies if the seagrass was successfully obtained.
+}

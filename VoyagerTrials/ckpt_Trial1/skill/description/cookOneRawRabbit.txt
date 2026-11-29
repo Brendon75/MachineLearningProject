@@ -1,0 +1,3 @@
+async function cookOneRawRabbit(bot) {
+    // The function attempts to cook one raw rabbit by first checking if raw rabbit meat is in the inventory, and if not, it explores and hunts rabbits until obtaining raw rabbit. It then checks for a nearby furnace and places or crafts one if necessary, including crafting a crafting table if needed. The function searches the inventory for suitable fuel items such as coal, charcoal, or wood. Using the furnace and fuel, it smelts one raw rabbit into cooked rabbit. Finally, it verifies if the cooked rabbit is successfully added to the inventory.
+}

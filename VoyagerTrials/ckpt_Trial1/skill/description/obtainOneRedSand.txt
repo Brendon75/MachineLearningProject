@@ -1,0 +1,3 @@
+async function obtainOneRedSand(bot) {
+    // The function attempts to obtain at least one red sand item by first checking the inventory. If not found, it tries to retrieve red sand from a list of known chest locations. If still unsuccessful, it searches for nearby red sand blocks and explores the area if none are found within range. Once a red sand block is located, it equips the best available shovel or a pickaxe, or uses the hand if no tools are available. It then mines one red sand block and verifies if the item was successfully added to the inventory.
+}

@@ -1,0 +1,3 @@
+async function mineFourIronOre(bot) {
+    // The function ensures the bot has at least 4 raw iron in its inventory by first checking the current amount. It then verifies if the bot possesses a suitable pickaxe (stone or better) required for mining iron ore. If the bot lacks enough raw iron and a proper pickaxe, it stops the process. Otherwise, it calculates how many more iron ore blocks need to be mined to reach the target of 4. The bot proceeds to mine the necessary amount of iron ore blocks. Finally, it confirms whether the mining was successful by checking the updated raw iron count.
+}

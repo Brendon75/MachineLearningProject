@@ -1,0 +1,3 @@
+async function mineOneLapisOre(bot) {
+    // The function attempts to mine one lapis ore to obtain lapis lazuli. It first checks if the inventory already contains at least one lapis lazuli and returns if so. If not, it searches for a nearby lapis ore block within a certain distance or explores in a random direction until it finds one. Once a lapis ore block is found, it checks for a stone pickaxe in the inventory and equips it. Then, it mines one lapis ore block and finally verifies if lapis lazuli was successfully obtained in the inventory.
+}

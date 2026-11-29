@@ -1,0 +1,3 @@
+async function craftShield(bot) {
+    // The function crafts a shield if one is not already in the inventory. It first ensures there is at least one iron ingot by either finding it, smelting raw iron obtained from a chest, or placing a furnace if needed. Then it checks for at least six wooden planks, crafting them from logs if necessary. The function places a crafting table nearby if one is not already present. Finally, it crafts the shield using the available materials and confirms whether the crafting was successful.
+}

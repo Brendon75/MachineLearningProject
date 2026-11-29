@@ -1,0 +1,3 @@
+async function mineThreeIronOre(bot) {
+    // The function aims to mine enough iron ore to have at least 3 raw iron in the inventory. It first checks the current amount of raw iron and returns if there are already 3 or more. Then it searches for nearby iron ore blocks and explores the environment if there are not enough blocks found. After locating sufficient iron ore, it equips a stone pickaxe or better to mine the required amount. Finally, it mines the iron ore blocks and verifies if the raw iron count has reached 3.
+}

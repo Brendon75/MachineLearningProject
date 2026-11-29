@@ -1,0 +1,3 @@
+async function placeChestNearBot(bot) {
+    // The function attempts to place a chest near the bot by first checking if a chest is already nearby and if the bot has a chest in its inventory. It then searches for a suitable position within a 3x3 or 5x5 area around the bot where the chest can be placed on a solid block with air above. If no suitable position is found, the bot moves in different directions to find a valid spot. Once a position is found, the chest is placed there. Finally, the function confirms whether the chest was successfully placed nearby.
+}

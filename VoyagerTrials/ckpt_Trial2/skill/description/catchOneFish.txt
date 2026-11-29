@@ -1,0 +1,3 @@
+async function catchOneFish(bot) {
+    // The function attempts to catch one fish by first checking if a fishing rod is available and equipping it. It then searches for a nearby water block within 4 blocks, exploring randomly if none is found. Once water is located, the bot moves to stand on a solid block adjacent to the water or near the water if no solid block is found. The bot then looks at the water block and initiates fishing. After fishing, it checks the inventory for any caught fish types and reports success or failure accordingly.
+}

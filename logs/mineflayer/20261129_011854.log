@@ -1,0 +1,210 @@
+2026-11-29 01:18:55,835 - mineflayer - INFO - Stopping subprocess.
+2026-11-29 01:18:56,839 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-29 01:18:57,945 - mineflayer - INFO - Server started on port 3000
+2026-11-29 01:18:57,946 - mineflayer - INFO - Subprocess is ready.
+2026-11-29 01:18:57,971 - mineflayer - INFO - {
+2026-11-29 01:18:57,972 - mineflayer - INFO - port: [33m49267[39m,
+2026-11-29 01:18:57,972 - mineflayer - INFO - reset: [32m'hard'[39m,
+2026-11-29 01:18:57,972 - mineflayer - INFO - inventory: {},
+2026-11-29 01:18:57,978 - mineflayer - INFO - equipment: [],
+2026-11-29 01:18:57,978 - mineflayer - INFO - spread: [33mfalse[39m,
+2026-11-29 01:18:57,978 - mineflayer - INFO - waitTicks: [33m20[39m,
+2026-11-29 01:18:57,978 - mineflayer - INFO - position: [1mnull[22m
+2026-11-29 01:18:57,978 - mineflayer - INFO - }
+2026-11-29 01:19:00,168 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 01:19:05,433 - mineflayer - INFO - Stopping subprocess.
+2026-11-29 01:19:06,467 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-29 01:19:07,567 - mineflayer - INFO - Server started on port 3000
+2026-11-29 01:19:07,568 - mineflayer - INFO - Subprocess is ready.
+2026-11-29 01:19:07,591 - mineflayer - INFO - {
+2026-11-29 01:19:07,591 - mineflayer - INFO - port: [33m49267[39m,
+2026-11-29 01:19:07,591 - mineflayer - INFO - reset: [32m'hard'[39m,
+2026-11-29 01:19:07,592 - mineflayer - INFO - inventory: {},
+2026-11-29 01:19:07,592 - mineflayer - INFO - equipment: [],
+2026-11-29 01:19:07,592 - mineflayer - INFO - spread: [33mfalse[39m,
+2026-11-29 01:19:07,592 - mineflayer - INFO - waitTicks: [33m20[39m,
+2026-11-29 01:19:07,592 - mineflayer - INFO - position: [1mnull[22m
+2026-11-29 01:19:07,592 - mineflayer - INFO - }
+2026-11-29 01:19:09,806 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 01:19:14,413 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 01:19:22,590 - mineflayer - INFO - Stopping subprocess.
+2026-11-29 01:19:23,640 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-29 01:19:24,681 - mineflayer - INFO - Server started on port 3000
+2026-11-29 01:19:24,681 - mineflayer - INFO - Subprocess is ready.
+2026-11-29 01:19:24,704 - mineflayer - INFO - {
+2026-11-29 01:19:24,704 - mineflayer - INFO - port: [33m49267[39m,
+2026-11-29 01:19:24,704 - mineflayer - INFO - reset: [32m'soft'[39m,
+2026-11-29 01:19:24,704 - mineflayer - INFO - inventory: {},
+2026-11-29 01:19:24,704 - mineflayer - INFO - equipment: [],
+2026-11-29 01:19:24,704 - mineflayer - INFO - spread: [33mfalse[39m,
+2026-11-29 01:19:24,704 - mineflayer - INFO - waitTicks: [33m20[39m,
+2026-11-29 01:19:24,704 - mineflayer - INFO - position: [1mnull[22m
+2026-11-29 01:19:24,704 - mineflayer - INFO - }
+2026-11-29 01:19:26,899 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 01:19:29,368 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 01:19:37,447 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 01:20:48,778 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 01:25:10,869 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 01:25:21,622 - mineflayer - INFO - Stopping subprocess.
+2026-11-29 01:25:22,687 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-29 01:25:23,931 - mineflayer - INFO - Server started on port 3000
+2026-11-29 01:25:23,931 - mineflayer - INFO - Subprocess is ready.
+2026-11-29 01:25:23,959 - mineflayer - INFO - {
+2026-11-29 01:25:23,959 - mineflayer - INFO - port: [33m49267[39m,
+2026-11-29 01:25:23,959 - mineflayer - INFO - reset: [32m'soft'[39m,
+2026-11-29 01:25:23,960 - mineflayer - INFO - inventory: {},
+2026-11-29 01:25:23,960 - mineflayer - INFO - equipment: [],
+2026-11-29 01:25:23,960 - mineflayer - INFO - spread: [33mfalse[39m,
+2026-11-29 01:25:23,960 - mineflayer - INFO - waitTicks: [33m20[39m,
+2026-11-29 01:25:23,960 - mineflayer - INFO - position: [1mnull[22m
+2026-11-29 01:25:23,960 - mineflayer - INFO - }
+2026-11-29 01:25:26,250 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 01:25:28,720 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 01:25:39,859 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 01:25:48,411 - mineflayer - INFO - Stopping subprocess.
+2026-11-29 01:25:49,441 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-29 01:25:50,737 - mineflayer - INFO - Server started on port 3000
+2026-11-29 01:25:50,738 - mineflayer - INFO - Subprocess is ready.
+2026-11-29 01:25:50,770 - mineflayer - INFO - {
+2026-11-29 01:25:50,770 - mineflayer - INFO - port: [33m49267[39m,
+2026-11-29 01:25:50,770 - mineflayer - INFO - reset: [32m'soft'[39m,
+2026-11-29 01:25:50,770 - mineflayer - INFO - inventory: {},
+2026-11-29 01:25:50,770 - mineflayer - INFO - equipment: [],
+2026-11-29 01:25:50,770 - mineflayer - INFO - spread: [33mfalse[39m,
+2026-11-29 01:25:50,770 - mineflayer - INFO - waitTicks: [33m20[39m,
+2026-11-29 01:25:50,770 - mineflayer - INFO - position: [1mnull[22m
+2026-11-29 01:25:50,770 - mineflayer - INFO - }
+2026-11-29 01:25:53,079 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 01:25:55,270 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 01:26:03,521 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 01:26:12,464 - mineflayer - INFO - Stopping subprocess.
+2026-11-29 01:26:13,516 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-29 01:26:15,497 - mineflayer - INFO - Server started on port 3000
+2026-11-29 01:26:15,497 - mineflayer - INFO - Subprocess is ready.
+2026-11-29 01:26:15,532 - mineflayer - INFO - {
+2026-11-29 01:26:15,532 - mineflayer - INFO - port: [33m49267[39m,
+2026-11-29 01:26:15,532 - mineflayer - INFO - reset: [32m'soft'[39m,
+2026-11-29 01:26:15,533 - mineflayer - INFO - inventory: {},
+2026-11-29 01:26:15,533 - mineflayer - INFO - equipment: [],
+2026-11-29 01:26:15,533 - mineflayer - INFO - spread: [33mfalse[39m,
+2026-11-29 01:26:15,533 - mineflayer - INFO - waitTicks: [33m20[39m,
+2026-11-29 01:26:15,533 - mineflayer - INFO - position: [1mnull[22m
+2026-11-29 01:26:15,533 - mineflayer - INFO - }
+2026-11-29 01:26:18,054 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 01:26:20,166 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 01:26:33,170 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 01:26:50,617 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 01:27:04,192 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 01:27:08,910 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 01:27:16,512 - mineflayer - INFO - Stopping subprocess.
+2026-11-29 01:27:17,566 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-29 01:27:19,330 - mineflayer - INFO - Server started on port 3000
+2026-11-29 01:27:19,330 - mineflayer - INFO - Subprocess is ready.
+2026-11-29 01:27:19,372 - mineflayer - INFO - {
+2026-11-29 01:27:19,373 - mineflayer - INFO - port: [33m49267[39m,
+2026-11-29 01:27:19,373 - mineflayer - INFO - reset: [32m'soft'[39m,
+2026-11-29 01:27:19,373 - mineflayer - INFO - inventory: {},
+2026-11-29 01:27:19,373 - mineflayer - INFO - equipment: [],
+2026-11-29 01:27:19,373 - mineflayer - INFO - spread: [33mfalse[39m,
+2026-11-29 01:27:19,373 - mineflayer - INFO - waitTicks: [33m20[39m,
+2026-11-29 01:27:19,373 - mineflayer - INFO - position: [1mnull[22m
+2026-11-29 01:27:19,373 - mineflayer - INFO - }
+2026-11-29 01:27:21,898 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 01:27:23,849 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 01:27:37,298 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 01:27:43,748 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 01:27:50,491 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 01:27:53,660 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 01:27:56,102 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 01:28:02,625 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 01:28:04,560 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 01:28:06,310 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 01:29:03,461 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 01:29:13,535 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 01:29:16,258 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 01:29:22,826 - mineflayer - INFO - Stopping subprocess.
+2026-11-29 01:29:23,848 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-29 01:29:24,936 - mineflayer - INFO - Server started on port 3000
+2026-11-29 01:29:24,936 - mineflayer - INFO - Subprocess is ready.
+2026-11-29 01:29:24,959 - mineflayer - INFO - {
+2026-11-29 01:29:24,959 - mineflayer - INFO - port: [33m49267[39m,
+2026-11-29 01:29:24,959 - mineflayer - INFO - reset: [32m'soft'[39m,
+2026-11-29 01:29:24,959 - mineflayer - INFO - inventory: {},
+2026-11-29 01:29:24,959 - mineflayer - INFO - equipment: [],
+2026-11-29 01:29:24,960 - mineflayer - INFO - spread: [33mfalse[39m,
+2026-11-29 01:29:24,960 - mineflayer - INFO - waitTicks: [33m20[39m,
+2026-11-29 01:29:24,960 - mineflayer - INFO - position: [1mnull[22m
+2026-11-29 01:29:24,960 - mineflayer - INFO - }
+2026-11-29 01:29:27,027 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 01:29:29,573 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 01:29:36,815 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 01:29:44,077 - mineflayer - INFO - Stopping subprocess.
+2026-11-29 01:29:45,117 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-29 01:29:46,199 - mineflayer - INFO - Server started on port 3000
+2026-11-29 01:29:46,200 - mineflayer - INFO - Subprocess is ready.
+2026-11-29 01:29:46,226 - mineflayer - INFO - {
+2026-11-29 01:29:46,227 - mineflayer - INFO - port: [33m49267[39m,
+2026-11-29 01:29:46,227 - mineflayer - INFO - reset: [32m'soft'[39m,
+2026-11-29 01:29:46,227 - mineflayer - INFO - inventory: {},
+2026-11-29 01:29:46,227 - mineflayer - INFO - equipment: [],
+2026-11-29 01:29:46,227 - mineflayer - INFO - spread: [33mfalse[39m,
+2026-11-29 01:29:46,227 - mineflayer - INFO - waitTicks: [33m20[39m,
+2026-11-29 01:29:46,227 - mineflayer - INFO - position: [1mnull[22m
+2026-11-29 01:29:46,227 - mineflayer - INFO - }
+2026-11-29 01:29:48,277 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 01:29:50,688 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 01:29:59,681 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 01:30:20,138 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 01:30:28,832 - mineflayer - INFO - Stopping subprocess.
+2026-11-29 01:30:29,872 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-29 01:30:30,971 - mineflayer - INFO - Server started on port 3000
+2026-11-29 01:30:30,971 - mineflayer - INFO - Subprocess is ready.
+2026-11-29 01:30:31,010 - mineflayer - INFO - {
+2026-11-29 01:30:31,010 - mineflayer - INFO - port: [33m49267[39m,
+2026-11-29 01:30:31,010 - mineflayer - INFO - reset: [32m'soft'[39m,
+2026-11-29 01:30:31,010 - mineflayer - INFO - inventory: {},
+2026-11-29 01:30:31,011 - mineflayer - INFO - equipment: [],
+2026-11-29 01:30:31,011 - mineflayer - INFO - spread: [33mfalse[39m,
+2026-11-29 01:30:31,011 - mineflayer - INFO - waitTicks: [33m20[39m,
+2026-11-29 01:30:31,011 - mineflayer - INFO - position: [1mnull[22m
+2026-11-29 01:30:31,011 - mineflayer - INFO - }
+2026-11-29 01:30:33,092 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 01:30:35,672 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 01:30:44,409 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 01:30:59,161 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 01:31:00,908 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 01:31:10,022 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 01:31:54,002 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 01:32:02,319 - mineflayer - INFO - Stopping subprocess.
+2026-11-29 01:32:03,373 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-29 01:32:04,506 - mineflayer - INFO - Server started on port 3000
+2026-11-29 01:32:04,506 - mineflayer - INFO - Subprocess is ready.
+2026-11-29 01:32:04,530 - mineflayer - INFO - {
+2026-11-29 01:32:04,530 - mineflayer - INFO - port: [33m49267[39m,
+2026-11-29 01:32:04,530 - mineflayer - INFO - reset: [32m'soft'[39m,
+2026-11-29 01:32:04,530 - mineflayer - INFO - inventory: {},
+2026-11-29 01:32:04,530 - mineflayer - INFO - equipment: [],
+2026-11-29 01:32:04,530 - mineflayer - INFO - spread: [33mfalse[39m,
+2026-11-29 01:32:04,530 - mineflayer - INFO - waitTicks: [33m20[39m,
+2026-11-29 01:32:04,530 - mineflayer - INFO - position: [1mnull[22m
+2026-11-29 01:32:04,530 - mineflayer - INFO - }
+2026-11-29 01:32:06,559 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 01:32:09,053 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 01:32:16,618 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 01:33:13,653 - mineflayer - INFO - Stopping subprocess.
+2026-11-29 01:33:14,687 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-29 01:33:15,958 - mineflayer - INFO - Server started on port 3000
+2026-11-29 01:33:15,959 - mineflayer - INFO - Subprocess is ready.
+2026-11-29 01:33:15,984 - mineflayer - INFO - {
+2026-11-29 01:33:15,985 - mineflayer - INFO - port: [33m49267[39m,
+2026-11-29 01:33:15,985 - mineflayer - INFO - reset: [32m'soft'[39m,
+2026-11-29 01:33:15,985 - mineflayer - INFO - inventory: {},
+2026-11-29 01:33:15,985 - mineflayer - INFO - equipment: [],
+2026-11-29 01:33:15,985 - mineflayer - INFO - spread: [33mfalse[39m,
+2026-11-29 01:33:15,985 - mineflayer - INFO - waitTicks: [33m20[39m,
+2026-11-29 01:33:15,985 - mineflayer - INFO - position: [1mnull[22m
+2026-11-29 01:33:15,985 - mineflayer - INFO - }
+2026-11-29 01:33:18,391 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 01:33:20,659 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 01:33:32,985 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 01:34:47,420 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.

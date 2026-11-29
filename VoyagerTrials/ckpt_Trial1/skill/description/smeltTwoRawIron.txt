@@ -1,0 +1,3 @@
+async function smeltTwoRawIron(bot) {
+    // The function ensures the bot has at least 2 raw iron in its inventory, attempting to retrieve them from a chest at its feet if necessary. It then checks for a nearby furnace within 4 blocks and places one adjacent to the bot if none is found, provided the bot has a furnace item. Next, it selects a suitable fuel from the inventory, prioritizing oak planks, then oak logs, and finally sticks. The function proceeds to smelt 2 raw iron using the chosen fuel in the furnace. Finally, it verifies if the smelting was successful by checking for at least 2 iron ingots in the inventory. If any step fails, the function terminates early with appropriate notifications.
+}

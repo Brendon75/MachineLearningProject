@@ -1,0 +1,3 @@
+async function smeltThreeRawIron(bot) {
+    // The function ensures the bot has at least 3 raw iron by mining iron ore if necessary, equipping a stone or better pickaxe to do so. It then checks for a nearby furnace, crafting and placing one if not found, including placing a crafting table if needed. Next, it verifies the inventory has enough fuel from a prioritized list to smelt 3 raw iron, considering different fuel consumption rates. After confirming all prerequisites, it smelts 3 raw iron into iron ingots using the furnace and fuel. Finally, it checks the inventory to confirm the successful smelting of 3 iron ingots.
+}

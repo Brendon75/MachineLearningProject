@@ -1,0 +1,328 @@
+2026-11-23 21:36:57,318 - mineflayer - INFO - Stopping subprocess.
+2026-11-23 21:36:58,327 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-23 21:36:59,612 - mineflayer - INFO - Server started on port 3000
+2026-11-23 21:36:59,613 - mineflayer - INFO - Subprocess is ready.
+2026-11-23 21:36:59,641 - mineflayer - INFO - {
+2026-11-23 21:36:59,641 - mineflayer - INFO - port: [33m52570[39m,
+2026-11-23 21:36:59,641 - mineflayer - INFO - reset: [32m'soft'[39m,
+2026-11-23 21:36:59,641 - mineflayer - INFO - inventory: {},
+2026-11-23 21:36:59,642 - mineflayer - INFO - equipment: [],
+2026-11-23 21:36:59,642 - mineflayer - INFO - spread: [33mfalse[39m,
+2026-11-23 21:36:59,642 - mineflayer - INFO - waitTicks: [33m20[39m,
+2026-11-23 21:36:59,642 - mineflayer - INFO - position: [1mnull[22m
+2026-11-23 21:36:59,642 - mineflayer - INFO - }
+2026-11-23 21:37:00,846 - mineflayer - INFO - PartialReadError: Read error for undefined : Missing characters in string, found size is 77 expected size was 1865
+2026-11-23 21:37:00,847 - mineflayer - INFO - at new ExtendableError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:63:13)
+2026-11-23 21:37:00,847 - mineflayer - INFO - at new PartialReadError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:70:5)
+2026-11-23 21:37:00,847 - mineflayer - INFO - at Object.shortString (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2473:15)
+2026-11-23 21:37:00,847 - mineflayer - INFO - at Object.readPString [as nbtTagName] (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:30:35)
+2026-11-23 21:37:00,847 - mineflayer - INFO - at Object.nbt (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:83:61)
+2026-11-23 21:37:00,847 - mineflayer - INFO - at Object.entityMetadataItem (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:279:34)
+2026-11-23 21:37:00,847 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:300:75)
+2026-11-23 21:37:00,848 - mineflayer - INFO - at Object.entityMetadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:302:9)
+2026-11-23 21:37:00,848 - mineflayer - INFO - at Object.packet_entity_metadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:1817:73)
+2026-11-23 21:37:00,848 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2436:70)
+2026-11-23 21:37:00,848 - mineflayer - INFO - PartialReadError: Read error for undefined : Missing characters in string, found size is 77 expected size was 1865
+2026-11-23 21:37:00,848 - mineflayer - INFO - at new ExtendableError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:63:13)
+2026-11-23 21:37:00,848 - mineflayer - INFO - at new PartialReadError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:70:5)
+2026-11-23 21:37:00,848 - mineflayer - INFO - at Object.shortString (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2473:15)
+2026-11-23 21:37:00,848 - mineflayer - INFO - at Object.readPString [as nbtTagName] (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:30:35)
+2026-11-23 21:37:00,848 - mineflayer - INFO - at Object.nbt (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:83:61)
+2026-11-23 21:37:00,848 - mineflayer - INFO - at Object.entityMetadataItem (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:279:34)
+2026-11-23 21:37:00,848 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:300:75)
+2026-11-23 21:37:00,848 - mineflayer - INFO - at Object.entityMetadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:302:9)
+2026-11-23 21:37:00,848 - mineflayer - INFO - at Object.packet_entity_metadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:1817:73)
+2026-11-23 21:37:00,849 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2436:70)
+2026-11-23 21:37:01,602 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-23 21:37:03,862 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-23 21:37:38,928 - mineflayer - INFO - Stopping subprocess.
+2026-11-23 21:37:39,965 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-23 21:37:41,326 - mineflayer - INFO - Server started on port 3000
+2026-11-23 21:37:41,326 - mineflayer - INFO - Subprocess is ready.
+2026-11-23 21:37:41,353 - mineflayer - INFO - {
+2026-11-23 21:37:41,353 - mineflayer - INFO - port: [33m52570[39m,
+2026-11-23 21:37:41,353 - mineflayer - INFO - reset: [32m'soft'[39m,
+2026-11-23 21:37:41,353 - mineflayer - INFO - inventory: {},
+2026-11-23 21:37:41,353 - mineflayer - INFO - equipment: [],
+2026-11-23 21:37:41,353 - mineflayer - INFO - spread: [33mfalse[39m,
+2026-11-23 21:37:41,353 - mineflayer - INFO - waitTicks: [33m20[39m,
+2026-11-23 21:37:41,353 - mineflayer - INFO - position: [1mnull[22m
+2026-11-23 21:37:41,353 - mineflayer - INFO - }
+2026-11-23 21:37:42,637 - mineflayer - INFO - PartialReadError: Read error for undefined : Missing characters in string, found size is 77 expected size was 1865
+2026-11-23 21:37:42,637 - mineflayer - INFO - at new ExtendableError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:63:13)
+2026-11-23 21:37:42,637 - mineflayer - INFO - at new PartialReadError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:70:5)
+2026-11-23 21:37:42,637 - mineflayer - INFO - at Object.shortString (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2473:15)
+2026-11-23 21:37:42,637 - mineflayer - INFO - at Object.readPString [as nbtTagName] (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:30:35)
+2026-11-23 21:37:42,637 - mineflayer - INFO - at Object.nbt (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:83:61)
+2026-11-23 21:37:42,638 - mineflayer - INFO - at Object.entityMetadataItem (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:279:34)
+2026-11-23 21:37:42,638 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:300:75)
+2026-11-23 21:37:42,638 - mineflayer - INFO - at Object.entityMetadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:302:9)
+2026-11-23 21:37:42,638 - mineflayer - INFO - at Object.packet_entity_metadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:1817:73)
+2026-11-23 21:37:42,638 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2436:70)
+2026-11-23 21:37:42,638 - mineflayer - INFO - PartialReadError: Read error for undefined : Missing characters in string, found size is 77 expected size was 1865
+2026-11-23 21:37:42,638 - mineflayer - INFO - at new ExtendableError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:63:13)
+2026-11-23 21:37:42,638 - mineflayer - INFO - at new PartialReadError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:70:5)
+2026-11-23 21:37:42,639 - mineflayer - INFO - at Object.shortString (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2473:15)
+2026-11-23 21:37:42,639 - mineflayer - INFO - at Object.readPString [as nbtTagName] (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:30:35)
+2026-11-23 21:37:42,639 - mineflayer - INFO - at Object.nbt (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:83:61)
+2026-11-23 21:37:42,639 - mineflayer - INFO - at Object.entityMetadataItem (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:279:34)
+2026-11-23 21:37:42,639 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:300:75)
+2026-11-23 21:37:42,639 - mineflayer - INFO - at Object.entityMetadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:302:9)
+2026-11-23 21:37:42,639 - mineflayer - INFO - at Object.packet_entity_metadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:1817:73)
+2026-11-23 21:37:42,639 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2436:70)
+2026-11-23 21:37:43,509 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-23 21:37:45,693 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-23 21:37:57,200 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-23 21:40:10,815 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-23 21:41:20,617 - mineflayer - INFO - PartialReadError: Read error for undefined : Missing characters in string, found size is 77 expected size was 1865
+2026-11-23 21:41:20,617 - mineflayer - INFO - at new ExtendableError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:63:13)
+2026-11-23 21:41:20,617 - mineflayer - INFO - at new PartialReadError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:70:5)
+2026-11-23 21:41:20,618 - mineflayer - INFO - at Object.shortString (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2473:15)
+2026-11-23 21:41:20,618 - mineflayer - INFO - at Object.readPString [as nbtTagName] (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:30:35)
+2026-11-23 21:41:20,618 - mineflayer - INFO - at Object.nbt (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:83:61)
+2026-11-23 21:41:20,618 - mineflayer - INFO - at Object.entityMetadataItem (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:279:34)
+2026-11-23 21:41:20,618 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:300:75)
+2026-11-23 21:41:20,618 - mineflayer - INFO - at Object.entityMetadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:302:9)
+2026-11-23 21:41:20,618 - mineflayer - INFO - at Object.packet_entity_metadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:1817:73)
+2026-11-23 21:41:20,618 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2436:70)
+2026-11-23 21:41:20,618 - mineflayer - INFO - PartialReadError: Read error for undefined : Missing characters in string, found size is 77 expected size was 1865
+2026-11-23 21:41:20,618 - mineflayer - INFO - at new ExtendableError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:63:13)
+2026-11-23 21:41:20,618 - mineflayer - INFO - at new PartialReadError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:70:5)
+2026-11-23 21:41:20,618 - mineflayer - INFO - at Object.shortString (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2473:15)
+2026-11-23 21:41:20,618 - mineflayer - INFO - at Object.readPString [as nbtTagName] (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:30:35)
+2026-11-23 21:41:20,618 - mineflayer - INFO - at Object.nbt (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:83:61)
+2026-11-23 21:41:20,620 - mineflayer - INFO - at Object.entityMetadataItem (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:279:34)
+2026-11-23 21:41:20,620 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:300:75)
+2026-11-23 21:41:20,620 - mineflayer - INFO - at Object.entityMetadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:302:9)
+2026-11-23 21:41:20,620 - mineflayer - INFO - at Object.packet_entity_metadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:1817:73)
+2026-11-23 21:41:20,620 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2436:70)
+2026-11-23 21:44:08,632 - mineflayer - INFO - Uncaught Error
+2026-11-23 21:44:08,634 - mineflayer - INFO - TypeError: Cannot read properties of undefined (reading 'x')
+2026-11-23 21:44:08,634 - mineflayer - INFO - at teleportBot (c:\Projects\Voyager\voyager\env\mineflayer\index.js:294:38)
+2026-11-23 21:44:08,634 - mineflayer - INFO - at onStuck (c:\Projects\Voyager\voyager\env\mineflayer\index.js:273:17)
+2026-11-23 21:44:08,634 - mineflayer - INFO - at EventEmitter.onTick (c:\Projects\Voyager\voyager\env\mineflayer\index.js:219:17)
+2026-11-23 21:44:08,635 - mineflayer - INFO - at EventEmitter.emit (node:events:520:35)
+2026-11-23 21:44:08,635 - mineflayer - INFO - at tickPhysics (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\mineflayer\lib\plugins\physics.js:86:11)
+2026-11-23 21:44:08,635 - mineflayer - INFO - at Timeout.doPhysics [as _onTimeout] (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\mineflayer\lib\plugins\physics.js:72:7)
+2026-11-23 21:44:08,635 - mineflayer - INFO - at listOnTimeout (node:internal/timers:605:17)
+2026-11-23 21:44:08,635 - mineflayer - INFO - at process.processTimers (node:internal/timers:541:7)
+2026-11-23 21:44:08,635 - mineflayer - INFO - Cannot read properties of undefined (reading 'x')
+2026-11-23 21:44:21,888 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-23 21:49:39,712 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-23 21:55:09,735 - mineflayer - INFO - Stopping subprocess.
+2026-11-23 21:55:10,777 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-23 21:55:24,280 - mineflayer - INFO - Server started on port 3000
+2026-11-23 21:55:24,280 - mineflayer - INFO - Subprocess is ready.
+2026-11-23 21:55:24,497 - mineflayer - INFO - {
+2026-11-23 21:55:24,497 - mineflayer - INFO - port: [33m52570[39m,
+2026-11-23 21:55:24,497 - mineflayer - INFO - reset: [32m'soft'[39m,
+2026-11-23 21:55:24,497 - mineflayer - INFO - inventory: {},
+2026-11-23 21:55:24,497 - mineflayer - INFO - equipment: [],
+2026-11-23 21:55:24,497 - mineflayer - INFO - spread: [33mfalse[39m,
+2026-11-23 21:55:24,497 - mineflayer - INFO - waitTicks: [33m20[39m,
+2026-11-23 21:55:24,497 - mineflayer - INFO - position: [1mnull[22m
+2026-11-23 21:55:24,497 - mineflayer - INFO - }
+2026-11-23 21:55:29,138 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-23 21:55:30,525 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-23 21:55:39,385 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-23 21:56:03,565 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-23 21:56:26,441 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-23 21:57:01,638 - mineflayer - INFO - Stopping subprocess.
+2026-11-23 21:57:02,678 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-23 21:57:03,937 - mineflayer - INFO - Server started on port 3000
+2026-11-23 21:57:03,938 - mineflayer - INFO - Subprocess is ready.
+2026-11-23 21:57:03,970 - mineflayer - INFO - {
+2026-11-23 21:57:03,970 - mineflayer - INFO - port: [33m52570[39m,
+2026-11-23 21:57:03,970 - mineflayer - INFO - reset: [32m'soft'[39m,
+2026-11-23 21:57:03,970 - mineflayer - INFO - inventory: {},
+2026-11-23 21:57:03,970 - mineflayer - INFO - equipment: [],
+2026-11-23 21:57:03,971 - mineflayer - INFO - spread: [33mfalse[39m,
+2026-11-23 21:57:03,971 - mineflayer - INFO - waitTicks: [33m20[39m,
+2026-11-23 21:57:03,971 - mineflayer - INFO - position: [1mnull[22m
+2026-11-23 21:57:03,971 - mineflayer - INFO - }
+2026-11-23 21:57:06,470 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-23 21:57:08,617 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-23 21:57:17,760 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-23 21:57:44,747 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-23 21:57:59,024 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-23 21:58:20,175 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-23 22:00:13,863 - mineflayer - INFO - Stopping subprocess.
+2026-11-23 22:00:14,896 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-23 22:00:16,205 - mineflayer - INFO - Server started on port 3000
+2026-11-23 22:00:16,205 - mineflayer - INFO - Subprocess is ready.
+2026-11-23 22:00:16,233 - mineflayer - INFO - {
+2026-11-23 22:00:16,233 - mineflayer - INFO - port: [33m52570[39m,
+2026-11-23 22:00:16,233 - mineflayer - INFO - reset: [32m'soft'[39m,
+2026-11-23 22:00:16,233 - mineflayer - INFO - inventory: {},
+2026-11-23 22:00:16,233 - mineflayer - INFO - equipment: [],
+2026-11-23 22:00:16,233 - mineflayer - INFO - spread: [33mfalse[39m,
+2026-11-23 22:00:16,233 - mineflayer - INFO - waitTicks: [33m20[39m,
+2026-11-23 22:00:16,233 - mineflayer - INFO - position: [1mnull[22m
+2026-11-23 22:00:16,233 - mineflayer - INFO - }
+2026-11-23 22:00:18,095 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-23 22:00:20,389 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-23 22:00:28,547 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-23 22:00:45,995 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-23 22:02:32,879 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-23 22:03:39,656 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-23 22:03:41,807 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-23 22:03:56,703 - mineflayer - INFO - Error: rabbit is not a valid input
+2026-11-23 22:03:56,705 - mineflayer - INFO - at smeltItem (eval at evaluateCode (c:\Projects\Voyager\voyager\env\mineflayer\index.js:256:19), <anonymous>:2053:19)
+2026-11-23 22:03:56,705 - mineflayer - INFO - at async eatOneCookedRabbit (eval at evaluateCode (c:\Projects\Voyager\voyager\env\mineflayer\index.js:256:19), <anonymous>:2522:3)
+2026-11-23 22:03:56,705 - mineflayer - INFO - at async eval (eval at evaluateCode (c:\Projects\Voyager\voyager\env\mineflayer\index.js:256:19), <anonymous>:2537:1)
+2026-11-23 22:03:56,705 - mineflayer - INFO - at async evaluateCode (c:\Projects\Voyager\voyager\env\mineflayer\index.js:256:13)
+2026-11-23 22:03:56,705 - mineflayer - INFO - at async c:\Projects\Voyager\voyager\env\mineflayer\index.js:239:15
+2026-11-23 22:03:56,712 - mineflayer - INFO - In your program code: throw new Error(`${itemName} is not a valid input`);
+2026-11-23 22:03:56,712 - mineflayer - INFO - rabbit is not a valid input
+2026-11-23 22:03:56,712 - mineflayer - INFO - at line 227:await smeltItem(bot, "rabbit", fuelName, 1); in your code
+2026-11-23 22:04:24,401 - mineflayer - INFO - Stopping subprocess.
+2026-11-23 22:04:25,447 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-23 22:04:26,684 - mineflayer - INFO - Server started on port 3000
+2026-11-23 22:04:26,684 - mineflayer - INFO - Subprocess is ready.
+2026-11-23 22:04:26,731 - mineflayer - INFO - {
+2026-11-23 22:04:26,731 - mineflayer - INFO - port: [33m52570[39m,
+2026-11-23 22:04:26,731 - mineflayer - INFO - reset: [32m'soft'[39m,
+2026-11-23 22:04:26,731 - mineflayer - INFO - inventory: {},
+2026-11-23 22:04:26,731 - mineflayer - INFO - equipment: [],
+2026-11-23 22:04:26,731 - mineflayer - INFO - spread: [33mfalse[39m,
+2026-11-23 22:04:26,732 - mineflayer - INFO - waitTicks: [33m20[39m,
+2026-11-23 22:04:26,732 - mineflayer - INFO - position: [1mnull[22m
+2026-11-23 22:04:26,732 - mineflayer - INFO - }
+2026-11-23 22:04:28,938 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-23 22:04:31,461 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-23 22:04:44,053 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-23 22:04:50,259 - mineflayer - INFO - No path to dead_bush at (343, 69, 478)! Skip it!
+2026-11-23 22:04:55,311 - mineflayer - INFO - No path to dead_bush at (342, 69, 478)! Skip it!
+2026-11-23 22:05:00,384 - mineflayer - INFO - No path to dead_bush at (344, 68, 480)! Skip it!
+2026-11-23 22:05:05,422 - mineflayer - INFO - No path to dead_bush at (347, 69, 482)! Skip it!
+2026-11-23 22:05:10,473 - mineflayer - INFO - No path to dead_bush at (348, 69, 482)! Skip it!
+2026-11-23 22:05:15,478 - mineflayer - INFO - No path to dead_bush at (348, 69, 481)! Skip it!
+2026-11-23 22:05:20,529 - mineflayer - INFO - No path to dead_bush at (350, 69, 481)! Skip it!
+2026-11-23 22:05:25,581 - mineflayer - INFO - No path to dead_bush at (348, 68, 480)! Skip it!
+2026-11-23 22:05:30,642 - mineflayer - INFO - No path to dead_bush at (347, 69, 478)! Skip it!
+2026-11-23 22:05:35,675 - mineflayer - INFO - No path to dead_bush at (347, 69, 484)! Skip it!
+2026-11-23 22:05:40,740 - mineflayer - INFO - No path to dead_bush at (346, 69, 485)! Skip it!
+2026-11-23 22:05:45,810 - mineflayer - INFO - No path to dead_bush at (347, 69, 486)! Skip it!
+2026-11-23 22:05:50,874 - mineflayer - INFO - No path to dead_bush at (346, 69, 488)! Skip it!
+2026-11-23 22:05:55,895 - mineflayer - INFO - No path to dead_bush at (346, 69, 491)! Skip it!
+2026-11-23 22:06:00,930 - mineflayer - INFO - No path to dead_bush at (347, 69, 492)! Skip it!
+2026-11-23 22:06:05,977 - mineflayer - INFO - No path to dead_bush at (347, 69, 495)! Skip it!
+2026-11-23 22:06:11,040 - mineflayer - INFO - No path to dead_bush at (348, 70, 499)! Skip it!
+2026-11-23 22:06:16,105 - mineflayer - INFO - No path to dead_bush at (347, 70, 500)! Skip it!
+2026-11-23 22:06:21,151 - mineflayer - INFO - No path to dead_bush at (346, 71, 503)! Skip it!
+2026-11-23 22:06:26,204 - mineflayer - INFO - No path to dead_bush at (343, 71, 502)! Skip it!
+2026-11-23 22:06:31,251 - mineflayer - INFO - No path to dead_bush at (342, 71, 502)! Skip it!
+2026-11-23 22:06:36,301 - mineflayer - INFO - No path to dead_bush at (340, 71, 504)! Skip it!
+2026-11-23 22:06:41,335 - mineflayer - INFO - No path to dead_bush at (338, 71, 503)! Skip it!
+2026-11-23 22:06:46,391 - mineflayer - INFO - No path to dead_bush at (338, 71, 502)! Skip it!
+2026-11-23 22:06:51,446 - mineflayer - INFO - No path to dead_bush at (340, 70, 499)! Skip it!
+2026-11-23 22:06:56,501 - mineflayer - INFO - No path to dead_bush at (335, 70, 497)! Skip it!
+2026-11-23 22:07:01,535 - mineflayer - INFO - No path to dead_bush at (332, 70, 498)! Skip it!
+2026-11-23 22:07:06,590 - mineflayer - INFO - No path to dead_bush at (330, 70, 493)! Skip it!
+2026-11-23 22:07:11,658 - mineflayer - INFO - No path to dead_bush at (329, 70, 492)! Skip it!
+2026-11-23 22:07:16,735 - mineflayer - INFO - No path to dead_bush at (331, 70, 491)! Skip it!
+2026-11-23 22:07:21,778 - mineflayer - INFO - No path to dead_bush at (331, 70, 490)! Skip it!
+2026-11-23 22:07:26,845 - mineflayer - INFO - No path to dead_bush at (330, 70, 490)! Skip it!
+2026-11-23 22:07:31,924 - mineflayer - INFO - No path to dead_bush at (329, 70, 490)! Skip it!
+2026-11-23 22:07:36,988 - mineflayer - INFO - No path to dead_bush at (329, 70, 489)! Skip it!
+2026-11-23 22:07:42,043 - mineflayer - INFO - No path to dead_bush at (327, 70, 492)! Skip it!
+2026-11-23 22:07:47,080 - mineflayer - INFO - No path to dead_bush at (326, 70, 496)! Skip it!
+2026-11-23 22:07:52,113 - mineflayer - INFO - No path to dead_bush at (325, 70, 497)! Skip it!
+2026-11-23 22:07:57,151 - mineflayer - INFO - No path to dead_bush at (322, 70, 499)! Skip it!
+2026-11-23 22:08:02,172 - mineflayer - INFO - No path to dead_bush at (321, 70, 492)! Skip it!
+2026-11-23 22:08:07,219 - mineflayer - INFO - No path to dead_bush at (320, 70, 492)! Skip it!
+2026-11-23 22:08:12,245 - mineflayer - INFO - No path to dead_bush at (321, 70, 489)! Skip it!
+2026-11-23 22:08:17,300 - mineflayer - INFO - No path to dead_bush at (318, 69, 486)! Skip it!
+2026-11-23 22:08:22,354 - mineflayer - INFO - No path to dead_bush at (315, 69, 485)! Skip it!
+2026-11-23 22:08:27,392 - mineflayer - INFO - No path to dead_bush at (316, 70, 490)! Skip it!
+2026-11-23 22:08:32,440 - mineflayer - INFO - No path to dead_bush at (315, 70, 490)! Skip it!
+2026-11-23 22:08:37,492 - mineflayer - INFO - No path to dead_bush at (321, 68, 481)! Skip it!
+2026-11-23 22:08:42,550 - mineflayer - INFO - No path to dead_bush at (322, 67, 479)! Skip it!
+2026-11-23 22:08:47,584 - mineflayer - INFO - No path to dead_bush at (325, 67, 478)! Skip it!
+2026-11-23 22:08:52,640 - mineflayer - INFO - No path to dead_bush at (327, 66, 476)! Skip it!
+2026-11-23 22:08:57,693 - mineflayer - INFO - No path to dead_bush at (324, 65, 476)! Skip it!
+2026-11-23 22:09:02,752 - mineflayer - INFO - No path to dead_bush at (324, 66, 474)! Skip it!
+2026-11-23 22:09:07,800 - mineflayer - INFO - No path to dead_bush at (324, 67, 470)! Skip it!
+2026-11-23 22:09:12,838 - mineflayer - INFO - No path to dead_bush at (322, 66, 468)! Skip it!
+2026-11-23 22:09:17,904 - mineflayer - INFO - No path to dead_bush at (320, 65, 467)! Skip it!
+2026-11-23 22:09:22,963 - mineflayer - INFO - No path to dead_bush at (320, 66, 471)! Skip it!
+2026-11-23 22:09:28,021 - mineflayer - INFO - No path to dead_bush at (318, 65, 471)! Skip it!
+2026-11-23 22:09:33,040 - mineflayer - INFO - No path to dead_bush at (319, 66, 474)! Skip it!
+2026-11-23 22:09:38,091 - mineflayer - INFO - No path to dead_bush at (329, 68, 470)! Skip it!
+2026-11-23 22:09:43,135 - mineflayer - INFO - No path to dead_bush at (330, 68, 471)! Skip it!
+2026-11-23 22:09:48,181 - mineflayer - INFO - No path to dead_bush at (332, 69, 468)! Skip it!
+2026-11-23 22:09:53,216 - mineflayer - INFO - No path to dead_bush at (330, 70, 464)! Skip it!
+2026-11-23 22:09:58,265 - mineflayer - INFO - No path to dead_bush at (328, 70, 461)! Skip it!
+2026-11-23 22:10:03,336 - mineflayer - INFO - No path to dead_bush at (330, 70, 460)! Skip it!
+2026-11-23 22:10:08,370 - mineflayer - INFO - No path to dead_bush at (333, 70, 460)! Skip it!
+2026-11-23 22:10:13,397 - mineflayer - INFO - No path to dead_bush at (333, 70, 461)! Skip it!
+2026-11-23 22:10:18,453 - mineflayer - INFO - No path to dead_bush at (335, 70, 460)! Skip it!
+2026-11-23 22:10:23,484 - mineflayer - INFO - No path to dead_bush at (336, 70, 459)! Skip it!
+2026-11-23 22:10:28,551 - mineflayer - INFO - No path to dead_bush at (336, 70, 458)! Skip it!
+2026-11-23 22:10:33,571 - mineflayer - INFO - No path to dead_bush at (338, 70, 461)! Skip it!
+2026-11-23 22:10:38,606 - mineflayer - INFO - No path to dead_bush at (338, 69, 464)! Skip it!
+2026-11-23 22:10:43,613 - mineflayer - INFO - No path to dead_bush at (338, 69, 467)! Skip it!
+2026-11-23 22:10:48,640 - mineflayer - INFO - No path to dead_bush at (340, 69, 467)! Skip it!
+2026-11-23 22:10:53,728 - mineflayer - INFO - No path to dead_bush at (341, 69, 469)! Skip it!
+2026-11-23 22:10:58,783 - mineflayer - INFO - No path to dead_bush at (343, 69, 469)! Skip it!
+2026-11-23 22:11:03,833 - mineflayer - INFO - No path to dead_bush at (342, 69, 471)! Skip it!
+2026-11-23 22:11:08,901 - mineflayer - INFO - No path to dead_bush at (341, 69, 471)! Skip it!
+2026-11-23 22:11:13,931 - mineflayer - INFO - No path to dead_bush at (339, 68, 477)! Skip it!
+2026-11-23 22:11:18,969 - mineflayer - INFO - No path to dead_bush at (341, 68, 480)! Skip it!
+2026-11-23 22:11:24,017 - mineflayer - INFO - No path to dead_bush at (340, 69, 481)! Skip it!
+2026-11-23 22:11:29,076 - mineflayer - INFO - No path to dead_bush at (341, 69, 483)! Skip it!
+2026-11-23 22:11:34,126 - mineflayer - INFO - No path to dead_bush at (344, 69, 484)! Skip it!
+2026-11-23 22:11:39,181 - mineflayer - INFO - No path to dead_bush at (350, 69, 485)! Skip it!
+2026-11-23 22:11:44,230 - mineflayer - INFO - No path to dead_bush at (353, 69, 485)! Skip it!
+2026-11-23 22:11:49,287 - mineflayer - INFO - No path to dead_bush at (355, 70, 486)! Skip it!
+2026-11-23 22:11:54,338 - mineflayer - INFO - No path to dead_bush at (356, 70, 488)! Skip it!
+2026-11-23 22:11:59,352 - mineflayer - INFO - No path to dead_bush at (355, 70, 489)! Skip it!
+2026-11-23 22:12:04,418 - mineflayer - INFO - No path to dead_bush at (358, 70, 492)! Skip it!
+2026-11-23 22:12:09,473 - mineflayer - INFO - No path to dead_bush at (358, 70, 493)! Skip it!
+2026-11-23 22:12:14,534 - mineflayer - INFO - No path to dead_bush at (355, 70, 496)! Skip it!
+2026-11-23 22:12:19,570 - mineflayer - INFO - No path to dead_bush at (354, 70, 498)! Skip it!
+2026-11-23 22:12:24,642 - mineflayer - INFO - No path to dead_bush at (353, 70, 500)! Skip it!
+2026-11-23 22:12:29,684 - mineflayer - INFO - No path to dead_bush at (351, 71, 504)! Skip it!
+2026-11-23 22:12:34,735 - mineflayer - INFO - No path to dead_bush at (350, 71, 506)! Skip it!
+2026-11-23 22:12:39,797 - mineflayer - INFO - No path to dead_bush at (346, 71, 508)! Skip it!
+2026-11-23 22:12:44,814 - mineflayer - INFO - No path to dead_bush at (343, 71, 506)! Skip it!
+2026-11-23 22:12:49,863 - mineflayer - INFO - No path to dead_bush at (343, 69, 493)! Skip it!
+2026-11-23 22:12:54,884 - mineflayer - INFO - No path to dead_bush at (339, 70, 493)! Skip it!
+2026-11-23 22:12:59,986 - mineflayer - INFO - No path to dead_bush at (340, 70, 489)! Skip it!
+2026-11-23 22:13:05,047 - mineflayer - INFO - No path to dead_bush at (341, 70, 489)! Skip it!
+2026-11-23 22:13:10,068 - mineflayer - INFO - No path to dead_bush at (337, 70, 487)! Skip it!
+2026-11-23 22:13:15,117 - mineflayer - INFO - No path to dead_bush at (336, 70, 489)! Skip it!
+2026-11-23 22:13:20,142 - mineflayer - INFO - No path to dead_bush at (335, 70, 490)! Skip it!
+2026-11-23 22:13:25,195 - mineflayer - INFO - No path to dead_bush at (337, 70, 484)! Skip it!
+2026-11-23 22:13:30,237 - mineflayer - INFO - No path to dead_bush at (337, 69, 483)! Skip it!
+2026-11-23 22:13:35,302 - mineflayer - INFO - No path to dead_bush at (338, 69, 481)! Skip it!
+2026-11-23 22:13:40,332 - mineflayer - INFO - No path to dead_bush at (333, 69, 482)! Skip it!
+2026-11-23 22:13:45,397 - mineflayer - INFO - No path to dead_bush at (330, 69, 480)! Skip it!
+2026-11-23 22:13:50,433 - mineflayer - INFO - No path to dead_bush at (333, 68, 478)! Skip it!
+2026-11-23 22:13:55,494 - mineflayer - INFO - No path to dead_bush at (332, 67, 476)! Skip it!
+2026-11-23 22:14:00,543 - mineflayer - INFO - No path to dead_bush at (342, 68, 464)! Skip it!
+2026-11-23 22:14:05,589 - mineflayer - INFO - No path to dead_bush at (345, 69, 458)! Skip it!
+2026-11-23 22:14:10,623 - mineflayer - INFO - No path to dead_bush at (348, 69, 458)! Skip it!
+2026-11-23 22:14:15,696 - mineflayer - INFO - No path to dead_bush at (346, 69, 456)! Skip it!
+2026-11-23 22:14:20,745 - mineflayer - INFO - No path to dead_bush at (349, 69, 454)! Skip it!
+2026-11-23 22:14:25,787 - mineflayer - INFO - No path to dead_bush at (351, 69, 455)! Skip it!
+2026-11-23 22:14:30,819 - mineflayer - INFO - No path to dead_bush at (349, 69, 453)! Skip it!
+2026-11-23 22:14:35,845 - mineflayer - INFO - No path to dead_bush at (349, 69, 449)! Skip it!
+2026-11-23 22:14:40,926 - mineflayer - INFO - No path to dead_bush at (347, 69, 449)! Skip it!
+2026-11-23 22:14:45,974 - mineflayer - INFO - No path to dead_bush at (347, 69, 448)! Skip it!
+2026-11-23 22:14:51,009 - mineflayer - INFO - No path to dead_bush at (345, 70, 448)! Skip it!
+2026-11-23 22:14:56,037 - mineflayer - INFO - No path to dead_bush at (345, 69, 451)! Skip it!
+2026-11-23 22:15:01,101 - mineflayer - INFO - No path to dead_bush at (342, 70, 448)! Skip it!
+2026-11-23 22:15:06,128 - mineflayer - INFO - No path to dead_bush at (338, 70, 450)! Skip it!
+2026-11-23 22:15:11,200 - mineflayer - INFO - No path to dead_bush at (336, 70, 450)! Skip it!
+2026-11-23 22:15:16,222 - mineflayer - INFO - No path to dead_bush at (335, 70, 451)! Skip it!
+2026-11-23 22:15:21,240 - mineflayer - INFO - No path to dead_bush at (334, 70, 455)! Skip it!
+2026-11-23 22:15:26,263 - mineflayer - INFO - No path to dead_bush at (333, 70, 456)! Skip it!
+2026-11-23 22:15:31,300 - mineflayer - INFO - No path to dead_bush at (332, 70, 455)! Skip it!
+2026-11-23 22:15:36,319 - mineflayer - INFO - No path to dead_bush at (329, 70, 457)! Skip it!
+2026-11-23 22:15:41,368 - mineflayer - INFO - No path to dead_bush at (328, 70, 455)! Skip it!
+2026-11-23 22:15:46,431 - mineflayer - INFO - No path to dead_bush at (325, 67, 454)! Skip it!
+2026-11-23 22:15:51,479 - mineflayer - INFO - No path to dead_bush at (322, 66, 456)! Skip it!
+2026-11-23 22:15:56,539 - mineflayer - INFO - No path to dead_bush at (321, 66, 460)! Skip it!
+2026-11-23 22:16:01,593 - mineflayer - INFO - No path to dead_bush at (322, 66, 462)! Skip it!
+2026-11-23 22:16:06,648 - mineflayer - INFO - No path to dead_bush at (324, 67, 461)! Skip it!

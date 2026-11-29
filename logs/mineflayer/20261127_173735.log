@@ -1,0 +1,64 @@
+2026-11-27 17:37:37,079 - mineflayer - INFO - Stopping subprocess.
+2026-11-27 17:37:38,092 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-27 17:37:39,289 - mineflayer - INFO - Server started on port 3000
+2026-11-27 17:37:39,289 - mineflayer - INFO - Subprocess is ready.
+2026-11-27 17:37:39,315 - mineflayer - INFO - {
+2026-11-27 17:37:39,316 - mineflayer - INFO - port: [33m60582[39m,
+2026-11-27 17:37:39,316 - mineflayer - INFO - reset: [32m'hard'[39m,
+2026-11-27 17:37:39,316 - mineflayer - INFO - inventory: {},
+2026-11-27 17:37:39,318 - mineflayer - INFO - equipment: [],
+2026-11-27 17:37:39,318 - mineflayer - INFO - spread: [33mfalse[39m,
+2026-11-27 17:37:39,318 - mineflayer - INFO - waitTicks: [33m20[39m,
+2026-11-27 17:37:39,318 - mineflayer - INFO - position: [1mnull[22m
+2026-11-27 17:37:39,318 - mineflayer - INFO - }
+2026-11-27 17:37:39,499 - mineflayer - INFO - AggregateError [ECONNREFUSED]:
+2026-11-27 17:37:39,499 - mineflayer - INFO - [90m    at internalConnectMultiple (node:net:1134:18)[39m
+2026-11-27 17:37:39,500 - mineflayer - INFO - [90m    at afterConnectMultiple (node:net:1715:7)[39m {
+2026-11-27 17:37:39,500 - mineflayer - INFO - code: [32m'ECONNREFUSED'[39m,
+2026-11-27 17:37:39,500 - mineflayer - INFO - [errors]: [
+2026-11-27 17:37:39,500 - mineflayer - INFO - Error: connect ECONNREFUSED ::1:60582
+2026-11-27 17:37:39,500 - mineflayer - INFO - [90m    at createConnectionError (node:net:1678:14)[39m
+2026-11-27 17:37:39,500 - mineflayer - INFO - [90m    at afterConnectMultiple (node:net:1708:16)[39m {
+2026-11-27 17:37:39,500 - mineflayer - INFO - errno: [33m-4078[39m,
+2026-11-27 17:37:39,500 - mineflayer - INFO - code: [32m'ECONNREFUSED'[39m,
+2026-11-27 17:37:39,500 - mineflayer - INFO - syscall: [32m'connect'[39m,
+2026-11-27 17:37:39,500 - mineflayer - INFO - address: [32m'::1'[39m,
+2026-11-27 17:37:39,500 - mineflayer - INFO - port: [33m60582[39m
+2026-11-27 17:37:39,500 - mineflayer - INFO - },
+2026-11-27 17:37:39,500 - mineflayer - INFO - Error: connect ECONNREFUSED 127.0.0.1:60582
+2026-11-27 17:37:39,500 - mineflayer - INFO - [90m    at createConnectionError (node:net:1678:14)[39m
+2026-11-27 17:37:39,500 - mineflayer - INFO - [90m    at afterConnectMultiple (node:net:1708:16)[39m {
+2026-11-27 17:37:39,500 - mineflayer - INFO - errno: [33m-4078[39m,
+2026-11-27 17:37:39,500 - mineflayer - INFO - code: [32m'ECONNREFUSED'[39m,
+2026-11-27 17:37:39,500 - mineflayer - INFO - syscall: [32m'connect'[39m,
+2026-11-27 17:37:39,500 - mineflayer - INFO - address: [32m'127.0.0.1'[39m,
+2026-11-27 17:37:39,500 - mineflayer - INFO - port: [33m60582[39m
+2026-11-27 17:37:39,500 - mineflayer - INFO - }
+2026-11-27 17:37:39,500 - mineflayer - INFO - ]
+2026-11-27 17:37:39,501 - mineflayer - INFO - }
+2026-11-27 17:37:39,501 - mineflayer - INFO - AggregateError [ECONNREFUSED]:
+2026-11-27 17:37:39,501 - mineflayer - INFO - [90m    at internalConnectMultiple (node:net:1134:18)[39m
+2026-11-27 17:37:39,501 - mineflayer - INFO - [90m    at afterConnectMultiple (node:net:1715:7)[39m {
+2026-11-27 17:37:39,501 - mineflayer - INFO - code: [32m'ECONNREFUSED'[39m,
+2026-11-27 17:37:39,501 - mineflayer - INFO - [errors]: [
+2026-11-27 17:37:39,501 - mineflayer - INFO - Error: connect ECONNREFUSED ::1:60582
+2026-11-27 17:37:39,501 - mineflayer - INFO - [90m    at createConnectionError (node:net:1678:14)[39m
+2026-11-27 17:37:39,501 - mineflayer - INFO - [90m    at afterConnectMultiple (node:net:1708:16)[39m {
+2026-11-27 17:37:39,501 - mineflayer - INFO - errno: [33m-4078[39m,
+2026-11-27 17:37:39,501 - mineflayer - INFO - code: [32m'ECONNREFUSED'[39m,
+2026-11-27 17:37:39,501 - mineflayer - INFO - syscall: [32m'connect'[39m,
+2026-11-27 17:37:39,501 - mineflayer - INFO - address: [32m'::1'[39m,
+2026-11-27 17:37:39,501 - mineflayer - INFO - port: [33m60582[39m
+2026-11-27 17:37:39,501 - mineflayer - INFO - },
+2026-11-27 17:37:39,501 - mineflayer - INFO - Error: connect ECONNREFUSED 127.0.0.1:60582
+2026-11-27 17:37:39,501 - mineflayer - INFO - [90m    at createConnectionError (node:net:1678:14)[39m
+2026-11-27 17:37:39,501 - mineflayer - INFO - [90m    at afterConnectMultiple (node:net:1708:16)[39m {
+2026-11-27 17:37:39,501 - mineflayer - INFO - errno: [33m-4078[39m,
+2026-11-27 17:37:39,501 - mineflayer - INFO - code: [32m'ECONNREFUSED'[39m,
+2026-11-27 17:37:39,501 - mineflayer - INFO - syscall: [32m'connect'[39m,
+2026-11-27 17:37:39,502 - mineflayer - INFO - address: [32m'127.0.0.1'[39m,
+2026-11-27 17:37:39,502 - mineflayer - INFO - port: [33m60582[39m
+2026-11-27 17:37:39,502 - mineflayer - INFO - }
+2026-11-27 17:37:39,502 - mineflayer - INFO - ]
+2026-11-27 17:37:39,502 - mineflayer - INFO - }
+2026-11-27 17:37:39,504 - mineflayer - INFO - Stopping subprocess.

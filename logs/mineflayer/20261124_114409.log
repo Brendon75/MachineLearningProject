@@ -1,0 +1,273 @@
+2026-11-24 11:44:11,299 - mineflayer - INFO - Stopping subprocess.
+2026-11-24 11:44:12,307 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-24 11:44:13,632 - mineflayer - INFO - Server started on port 3000
+2026-11-24 11:44:13,632 - mineflayer - INFO - Subprocess is ready.
+2026-11-24 11:44:13,689 - mineflayer - INFO - {
+2026-11-24 11:44:13,689 - mineflayer - INFO - port: [33m59679[39m,
+2026-11-24 11:44:13,690 - mineflayer - INFO - reset: [32m'soft'[39m,
+2026-11-24 11:44:13,690 - mineflayer - INFO - inventory: {},
+2026-11-24 11:44:13,690 - mineflayer - INFO - equipment: [],
+2026-11-24 11:44:13,690 - mineflayer - INFO - spread: [33mfalse[39m,
+2026-11-24 11:44:13,690 - mineflayer - INFO - waitTicks: [33m20[39m,
+2026-11-24 11:44:13,690 - mineflayer - INFO - position: [1mnull[22m
+2026-11-24 11:44:13,690 - mineflayer - INFO - }
+2026-11-24 11:44:16,236 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-24 11:44:18,859 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-24 11:46:10,316 - mineflayer - INFO - Stopping subprocess.
+2026-11-24 11:46:11,348 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-24 11:46:12,313 - mineflayer - INFO - Server started on port 3000
+2026-11-24 11:46:12,314 - mineflayer - INFO - Subprocess is ready.
+2026-11-24 11:46:12,335 - mineflayer - INFO - {
+2026-11-24 11:46:12,335 - mineflayer - INFO - port: [33m59679[39m,
+2026-11-24 11:46:12,335 - mineflayer - INFO - reset: [32m'soft'[39m,
+2026-11-24 11:46:12,335 - mineflayer - INFO - inventory: {},
+2026-11-24 11:46:12,335 - mineflayer - INFO - equipment: [],
+2026-11-24 11:46:12,335 - mineflayer - INFO - spread: [33mfalse[39m,
+2026-11-24 11:46:12,335 - mineflayer - INFO - waitTicks: [33m20[39m,
+2026-11-24 11:46:12,335 - mineflayer - INFO - position: [1mnull[22m
+2026-11-24 11:46:12,335 - mineflayer - INFO - }
+2026-11-24 11:46:14,626 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-24 11:46:17,332 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-24 11:46:31,982 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-24 11:46:49,226 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-24 11:47:16,016 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-24 11:47:34,227 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-24 11:48:02,344 - mineflayer - INFO - Stopping subprocess.
+2026-11-24 11:48:03,360 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-24 11:48:04,310 - mineflayer - INFO - Server started on port 3000
+2026-11-24 11:48:04,310 - mineflayer - INFO - Subprocess is ready.
+2026-11-24 11:48:04,331 - mineflayer - INFO - {
+2026-11-24 11:48:04,331 - mineflayer - INFO - port: [33m59679[39m,
+2026-11-24 11:48:04,331 - mineflayer - INFO - reset: [32m'soft'[39m,
+2026-11-24 11:48:04,331 - mineflayer - INFO - inventory: {},
+2026-11-24 11:48:04,331 - mineflayer - INFO - equipment: [],
+2026-11-24 11:48:04,331 - mineflayer - INFO - spread: [33mfalse[39m,
+2026-11-24 11:48:04,331 - mineflayer - INFO - waitTicks: [33m20[39m,
+2026-11-24 11:48:04,331 - mineflayer - INFO - position: [1mnull[22m
+2026-11-24 11:48:04,332 - mineflayer - INFO - }
+2026-11-24 11:48:07,026 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-24 11:48:09,604 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-24 11:48:21,147 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-24 11:48:37,835 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-24 11:48:38,894 - mineflayer - INFO - PartialReadError: Read error for undefined : Missing characters in string, found size is 76 expected size was 1864
+2026-11-24 11:48:38,894 - mineflayer - INFO - at new ExtendableError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:63:13)
+2026-11-24 11:48:38,894 - mineflayer - INFO - at new PartialReadError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:70:5)
+2026-11-24 11:48:38,894 - mineflayer - INFO - at Object.shortString (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2473:15)
+2026-11-24 11:48:38,894 - mineflayer - INFO - at Object.readPString [as nbtTagName] (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:30:35)
+2026-11-24 11:48:38,894 - mineflayer - INFO - at Object.nbt (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:83:61)
+2026-11-24 11:48:38,894 - mineflayer - INFO - at Object.entityMetadataItem (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:279:34)
+2026-11-24 11:48:38,894 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:300:75)
+2026-11-24 11:48:38,894 - mineflayer - INFO - at Object.entityMetadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:302:9)
+2026-11-24 11:48:38,894 - mineflayer - INFO - at Object.packet_entity_metadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:1817:73)
+2026-11-24 11:48:38,894 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2436:70)
+2026-11-24 11:48:38,894 - mineflayer - INFO - PartialReadError: Read error for undefined : Missing characters in string, found size is 76 expected size was 1864
+2026-11-24 11:48:38,894 - mineflayer - INFO - at new ExtendableError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:63:13)
+2026-11-24 11:48:38,894 - mineflayer - INFO - at new PartialReadError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:70:5)
+2026-11-24 11:48:38,894 - mineflayer - INFO - at Object.shortString (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2473:15)
+2026-11-24 11:48:38,895 - mineflayer - INFO - at Object.readPString [as nbtTagName] (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:30:35)
+2026-11-24 11:48:38,895 - mineflayer - INFO - at Object.nbt (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:83:61)
+2026-11-24 11:48:38,895 - mineflayer - INFO - at Object.entityMetadataItem (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:279:34)
+2026-11-24 11:48:38,895 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:300:75)
+2026-11-24 11:48:38,895 - mineflayer - INFO - at Object.entityMetadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:302:9)
+2026-11-24 11:48:38,895 - mineflayer - INFO - at Object.packet_entity_metadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:1817:73)
+2026-11-24 11:48:38,895 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2436:70)
+2026-11-24 11:49:10,867 - mineflayer - INFO - PartialReadError: Read error for undefined : Missing characters in string, found size is 77 expected size was 1865
+2026-11-24 11:49:10,867 - mineflayer - INFO - at new ExtendableError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:63:13)
+2026-11-24 11:49:10,867 - mineflayer - INFO - at new PartialReadError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:70:5)
+2026-11-24 11:49:10,868 - mineflayer - INFO - at Object.shortString (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2473:15)
+2026-11-24 11:49:10,868 - mineflayer - INFO - at Object.readPString [as nbtTagName] (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:30:35)
+2026-11-24 11:49:10,868 - mineflayer - INFO - at Object.nbt (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:83:61)
+2026-11-24 11:49:10,868 - mineflayer - INFO - at Object.entityMetadataItem (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:279:34)
+2026-11-24 11:49:10,868 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:300:75)
+2026-11-24 11:49:10,868 - mineflayer - INFO - at Object.entityMetadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:302:9)
+2026-11-24 11:49:10,868 - mineflayer - INFO - at Object.packet_entity_metadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:1817:73)
+2026-11-24 11:49:10,868 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2436:70)
+2026-11-24 11:49:27,946 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-24 11:49:28,992 - mineflayer - INFO - PartialReadError: Read error for undefined : Missing characters in string, found size is 76 expected size was 1864
+2026-11-24 11:49:28,992 - mineflayer - INFO - at new ExtendableError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:63:13)
+2026-11-24 11:49:28,992 - mineflayer - INFO - at new PartialReadError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:70:5)
+2026-11-24 11:49:28,992 - mineflayer - INFO - at Object.shortString (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2473:15)
+2026-11-24 11:49:28,992 - mineflayer - INFO - at Object.readPString [as nbtTagName] (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:30:35)
+2026-11-24 11:49:28,992 - mineflayer - INFO - at Object.nbt (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:83:61)
+2026-11-24 11:49:28,992 - mineflayer - INFO - at Object.entityMetadataItem (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:279:34)
+2026-11-24 11:49:28,992 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:300:75)
+2026-11-24 11:49:28,992 - mineflayer - INFO - at Object.entityMetadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:302:9)
+2026-11-24 11:49:28,992 - mineflayer - INFO - at Object.packet_entity_metadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:1817:73)
+2026-11-24 11:49:28,992 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2436:70)
+2026-11-24 11:49:28,992 - mineflayer - INFO - PartialReadError: Read error for undefined : Missing characters in string, found size is 76 expected size was 1864
+2026-11-24 11:49:28,993 - mineflayer - INFO - at new ExtendableError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:63:13)
+2026-11-24 11:49:28,993 - mineflayer - INFO - at new PartialReadError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:70:5)
+2026-11-24 11:49:28,993 - mineflayer - INFO - at Object.shortString (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2473:15)
+2026-11-24 11:49:28,993 - mineflayer - INFO - at Object.readPString [as nbtTagName] (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:30:35)
+2026-11-24 11:49:28,993 - mineflayer - INFO - at Object.nbt (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:83:61)
+2026-11-24 11:49:28,993 - mineflayer - INFO - at Object.entityMetadataItem (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:279:34)
+2026-11-24 11:49:28,993 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:300:75)
+2026-11-24 11:49:28,993 - mineflayer - INFO - at Object.entityMetadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:302:9)
+2026-11-24 11:49:28,993 - mineflayer - INFO - at Object.packet_entity_metadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:1817:73)
+2026-11-24 11:49:28,993 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2436:70)
+2026-11-24 11:50:32,666 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-24 11:50:33,701 - mineflayer - INFO - PartialReadError: Read error for undefined : Missing characters in string, found size is 76 expected size was 1864
+2026-11-24 11:50:33,701 - mineflayer - INFO - at new ExtendableError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:63:13)
+2026-11-24 11:50:33,701 - mineflayer - INFO - at new PartialReadError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:70:5)
+2026-11-24 11:50:33,701 - mineflayer - INFO - at Object.shortString (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2473:15)
+2026-11-24 11:50:33,701 - mineflayer - INFO - at Object.readPString [as nbtTagName] (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:30:35)
+2026-11-24 11:50:33,701 - mineflayer - INFO - at Object.nbt (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:83:61)
+2026-11-24 11:50:33,701 - mineflayer - INFO - at Object.entityMetadataItem (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:279:34)
+2026-11-24 11:50:33,701 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:300:75)
+2026-11-24 11:50:33,701 - mineflayer - INFO - at Object.entityMetadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:302:9)
+2026-11-24 11:50:33,701 - mineflayer - INFO - at Object.packet_entity_metadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:1817:73)
+2026-11-24 11:50:33,701 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2436:70)
+2026-11-24 11:50:33,701 - mineflayer - INFO - PartialReadError: Read error for undefined : Missing characters in string, found size is 76 expected size was 1864
+2026-11-24 11:50:33,701 - mineflayer - INFO - at new ExtendableError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:63:13)
+2026-11-24 11:50:33,701 - mineflayer - INFO - at new PartialReadError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:70:5)
+2026-11-24 11:50:33,701 - mineflayer - INFO - at Object.shortString (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2473:15)
+2026-11-24 11:50:33,701 - mineflayer - INFO - at Object.readPString [as nbtTagName] (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:30:35)
+2026-11-24 11:50:33,702 - mineflayer - INFO - at Object.nbt (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:83:61)
+2026-11-24 11:50:33,702 - mineflayer - INFO - at Object.entityMetadataItem (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:279:34)
+2026-11-24 11:50:33,702 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:300:75)
+2026-11-24 11:50:33,702 - mineflayer - INFO - at Object.entityMetadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:302:9)
+2026-11-24 11:50:33,702 - mineflayer - INFO - at Object.packet_entity_metadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:1817:73)
+2026-11-24 11:50:33,702 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2436:70)
+2026-11-24 11:51:34,600 - mineflayer - INFO - Stopping subprocess.
+2026-11-24 11:51:35,641 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-24 11:51:36,568 - mineflayer - INFO - Server started on port 3000
+2026-11-24 11:51:36,568 - mineflayer - INFO - Subprocess is ready.
+2026-11-24 11:51:36,589 - mineflayer - INFO - {
+2026-11-24 11:51:36,589 - mineflayer - INFO - port: [33m59679[39m,
+2026-11-24 11:51:36,589 - mineflayer - INFO - reset: [32m'soft'[39m,
+2026-11-24 11:51:36,589 - mineflayer - INFO - inventory: {},
+2026-11-24 11:51:36,589 - mineflayer - INFO - equipment: [],
+2026-11-24 11:51:36,589 - mineflayer - INFO - spread: [33mfalse[39m,
+2026-11-24 11:51:36,589 - mineflayer - INFO - waitTicks: [33m20[39m,
+2026-11-24 11:51:36,589 - mineflayer - INFO - position: [1mnull[22m
+2026-11-24 11:51:36,589 - mineflayer - INFO - }
+2026-11-24 11:51:37,983 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-24 11:51:40,416 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-24 11:51:49,167 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-24 11:52:24,963 - mineflayer - INFO - Stopping subprocess.
+2026-11-24 11:52:26,001 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-24 11:52:26,903 - mineflayer - INFO - Server started on port 3000
+2026-11-24 11:52:26,903 - mineflayer - INFO - Subprocess is ready.
+2026-11-24 11:52:26,946 - mineflayer - INFO - {
+2026-11-24 11:52:26,946 - mineflayer - INFO - port: [33m59679[39m,
+2026-11-24 11:52:26,946 - mineflayer - INFO - reset: [32m'soft'[39m,
+2026-11-24 11:52:26,946 - mineflayer - INFO - inventory: {},
+2026-11-24 11:52:26,946 - mineflayer - INFO - equipment: [],
+2026-11-24 11:52:26,946 - mineflayer - INFO - spread: [33mfalse[39m,
+2026-11-24 11:52:26,946 - mineflayer - INFO - waitTicks: [33m20[39m,
+2026-11-24 11:52:26,946 - mineflayer - INFO - position: [1mnull[22m
+2026-11-24 11:52:26,946 - mineflayer - INFO - }
+2026-11-24 11:52:28,357 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-24 11:52:30,758 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-24 11:52:41,047 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-24 11:54:00,365 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-24 11:55:37,004 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-24 11:55:38,041 - mineflayer - INFO - PartialReadError: Read error for undefined : Missing characters in string, found size is 76 expected size was 1864
+2026-11-24 11:55:38,041 - mineflayer - INFO - at new ExtendableError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:63:13)
+2026-11-24 11:55:38,042 - mineflayer - INFO - at new PartialReadError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:70:5)
+2026-11-24 11:55:38,042 - mineflayer - INFO - at Object.shortString (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2473:15)
+2026-11-24 11:55:38,042 - mineflayer - INFO - at Object.readPString [as nbtTagName] (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:30:35)
+2026-11-24 11:55:38,042 - mineflayer - INFO - at Object.nbt (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:83:61)
+2026-11-24 11:55:38,042 - mineflayer - INFO - at Object.entityMetadataItem (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:279:34)
+2026-11-24 11:55:38,042 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:300:75)
+2026-11-24 11:55:38,042 - mineflayer - INFO - at Object.entityMetadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:302:9)
+2026-11-24 11:55:38,042 - mineflayer - INFO - at Object.packet_entity_metadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:1817:73)
+2026-11-24 11:55:38,042 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2436:70)
+2026-11-24 11:55:38,042 - mineflayer - INFO - PartialReadError: Read error for undefined : Missing characters in string, found size is 76 expected size was 1864
+2026-11-24 11:55:38,042 - mineflayer - INFO - at new ExtendableError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:63:13)
+2026-11-24 11:55:38,042 - mineflayer - INFO - at new PartialReadError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:70:5)
+2026-11-24 11:55:38,042 - mineflayer - INFO - at Object.shortString (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2473:15)
+2026-11-24 11:55:38,042 - mineflayer - INFO - at Object.readPString [as nbtTagName] (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:30:35)
+2026-11-24 11:55:38,042 - mineflayer - INFO - at Object.nbt (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:83:61)
+2026-11-24 11:55:38,042 - mineflayer - INFO - at Object.entityMetadataItem (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:279:34)
+2026-11-24 11:55:38,042 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:300:75)
+2026-11-24 11:55:38,042 - mineflayer - INFO - at Object.entityMetadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:302:9)
+2026-11-24 11:55:38,042 - mineflayer - INFO - at Object.packet_entity_metadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:1817:73)
+2026-11-24 11:55:38,042 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2436:70)
+2026-11-24 11:56:17,315 - mineflayer - INFO - PartialReadError: Read error for undefined : Missing characters in string, found size is 78 expected size was 1866
+2026-11-24 11:56:17,315 - mineflayer - INFO - at new ExtendableError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:63:13)
+2026-11-24 11:56:17,315 - mineflayer - INFO - at new PartialReadError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:70:5)
+2026-11-24 11:56:17,315 - mineflayer - INFO - at Object.shortString (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2473:15)
+2026-11-24 11:56:17,315 - mineflayer - INFO - at Object.readPString [as nbtTagName] (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:30:35)
+2026-11-24 11:56:17,315 - mineflayer - INFO - at Object.nbt (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:83:61)
+2026-11-24 11:56:17,315 - mineflayer - INFO - at Object.entityMetadataItem (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:279:34)
+2026-11-24 11:56:17,315 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:300:75)
+2026-11-24 11:56:17,315 - mineflayer - INFO - at Object.entityMetadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:302:9)
+2026-11-24 11:56:17,315 - mineflayer - INFO - at Object.packet_entity_metadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:1817:73)
+2026-11-24 11:56:17,315 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2436:70)
+2026-11-24 11:56:28,899 - mineflayer - INFO - Stopping subprocess.
+2026-11-24 11:56:29,945 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-24 11:56:30,880 - mineflayer - INFO - Server started on port 3000
+2026-11-24 11:56:30,880 - mineflayer - INFO - Subprocess is ready.
+2026-11-24 11:56:30,916 - mineflayer - INFO - {
+2026-11-24 11:56:30,916 - mineflayer - INFO - port: [33m59679[39m,
+2026-11-24 11:56:30,917 - mineflayer - INFO - reset: [32m'soft'[39m,
+2026-11-24 11:56:30,917 - mineflayer - INFO - inventory: {},
+2026-11-24 11:56:30,917 - mineflayer - INFO - equipment: [],
+2026-11-24 11:56:30,917 - mineflayer - INFO - spread: [33mfalse[39m,
+2026-11-24 11:56:30,917 - mineflayer - INFO - waitTicks: [33m20[39m,
+2026-11-24 11:56:30,917 - mineflayer - INFO - position: [1mnull[22m
+2026-11-24 11:56:30,917 - mineflayer - INFO - }
+2026-11-24 11:56:32,293 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-24 11:56:34,704 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-24 11:56:47,816 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-24 11:56:55,352 - mineflayer - INFO - Stopping subprocess.
+2026-11-24 11:56:56,389 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-24 11:56:57,285 - mineflayer - INFO - Server started on port 3000
+2026-11-24 11:56:57,285 - mineflayer - INFO - Subprocess is ready.
+2026-11-24 11:56:57,328 - mineflayer - INFO - {
+2026-11-24 11:56:57,328 - mineflayer - INFO - port: [33m59679[39m,
+2026-11-24 11:56:57,328 - mineflayer - INFO - reset: [32m'soft'[39m,
+2026-11-24 11:56:57,329 - mineflayer - INFO - inventory: {},
+2026-11-24 11:56:57,329 - mineflayer - INFO - equipment: [],
+2026-11-24 11:56:57,329 - mineflayer - INFO - spread: [33mfalse[39m,
+2026-11-24 11:56:57,329 - mineflayer - INFO - waitTicks: [33m20[39m,
+2026-11-24 11:56:57,329 - mineflayer - INFO - position: [1mnull[22m
+2026-11-24 11:56:57,329 - mineflayer - INFO - }
+2026-11-24 11:56:59,355 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-24 11:57:01,718 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-24 11:57:20,812 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-24 11:57:37,877 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-24 11:58:06,996 - mineflayer - INFO - Stopping subprocess.
+2026-11-24 11:58:08,036 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-24 11:58:08,966 - mineflayer - INFO - Server started on port 3000
+2026-11-24 11:58:08,966 - mineflayer - INFO - Subprocess is ready.
+2026-11-24 11:58:09,011 - mineflayer - INFO - {
+2026-11-24 11:58:09,013 - mineflayer - INFO - port: [33m59679[39m,
+2026-11-24 11:58:09,013 - mineflayer - INFO - reset: [32m'soft'[39m,
+2026-11-24 11:58:09,013 - mineflayer - INFO - inventory: {},
+2026-11-24 11:58:09,013 - mineflayer - INFO - equipment: [],
+2026-11-24 11:58:09,013 - mineflayer - INFO - spread: [33mfalse[39m,
+2026-11-24 11:58:09,013 - mineflayer - INFO - waitTicks: [33m20[39m,
+2026-11-24 11:58:09,013 - mineflayer - INFO - position: [1mnull[22m
+2026-11-24 11:58:09,013 - mineflayer - INFO - }
+2026-11-24 11:58:10,449 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-24 11:58:12,794 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-24 11:58:22,148 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-24 11:58:48,249 - mineflayer - INFO - Stopping subprocess.
+2026-11-24 11:58:49,291 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-24 11:58:50,215 - mineflayer - INFO - Server started on port 3000
+2026-11-24 11:58:50,215 - mineflayer - INFO - Subprocess is ready.
+2026-11-24 11:58:50,236 - mineflayer - INFO - {
+2026-11-24 11:58:50,237 - mineflayer - INFO - port: [33m59679[39m,
+2026-11-24 11:58:50,237 - mineflayer - INFO - reset: [32m'soft'[39m,
+2026-11-24 11:58:50,237 - mineflayer - INFO - inventory: {},
+2026-11-24 11:58:50,237 - mineflayer - INFO - equipment: [],
+2026-11-24 11:58:50,237 - mineflayer - INFO - spread: [33mfalse[39m,
+2026-11-24 11:58:50,237 - mineflayer - INFO - waitTicks: [33m20[39m,
+2026-11-24 11:58:50,237 - mineflayer - INFO - position: [1mnull[22m
+2026-11-24 11:58:50,237 - mineflayer - INFO - }
+2026-11-24 11:58:51,665 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-24 11:58:54,002 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-24 11:59:05,096 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-24 11:59:08,186 - mineflayer - INFO - Error: No furnace nearby
+2026-11-24 11:59:08,186 - mineflayer - INFO - at smeltItem (eval at evaluateCode (c:\Projects\Voyager\voyager\env\mineflayer\index.js:256:19), <anonymous>:3177:15)
+2026-11-24 11:59:08,186 - mineflayer - INFO - at smeltTwoRawIron (eval at evaluateCode (c:\Projects\Voyager\voyager\env\mineflayer\index.js:256:19), <anonymous>:3503:9)
+2026-11-24 11:59:08,186 - mineflayer - INFO - at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2026-11-24 11:59:08,186 - mineflayer - INFO - at async eval (eval at evaluateCode (c:\Projects\Voyager\voyager\env\mineflayer\index.js:256:19), <anonymous>:3514:1)
+2026-11-24 11:59:08,186 - mineflayer - INFO - at async evaluateCode (c:\Projects\Voyager\voyager\env\mineflayer\index.js:256:13)
+2026-11-24 11:59:08,186 - mineflayer - INFO - at async c:\Projects\Voyager\voyager\env\mineflayer\index.js:239:15
+2026-11-24 11:59:08,187 - mineflayer - INFO - In your program code: throw new Error("No furnace nearby");
+2026-11-24 11:59:08,187 - mineflayer - INFO - No furnace nearby
+2026-11-24 11:59:08,187 - mineflayer - INFO - at line 57:await smeltItem(bot, "raw_iron", fuelName, 2); in your code
+2026-11-24 11:59:22,188 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.

@@ -1,0 +1,3 @@
+async function craftFourTorches(bot) {
+    // The function crafts 4 torches by first checking if the inventory contains coal or charcoal, and if not, it searches for and mines coal ore. It then ensures there is at least one stick in the inventory, crafting sticks from planks if necessary. Next, it checks for a nearby crafting table and places one if none is found. After setting up the crafting environment, it crafts 4 torches using the appropriate recipe. Finally, it verifies if the torches were successfully crafted.
+}

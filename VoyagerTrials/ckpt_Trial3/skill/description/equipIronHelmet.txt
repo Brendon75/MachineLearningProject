@@ -1,0 +1,3 @@
+async function equipIronHelmet(bot) {
+    // The function equips an iron helmet on the bot if it is not already equipped. It first checks if the iron helmet is currently worn on the head slot. If not equipped, it searches the bot's inventory for an iron helmet item. If found, it attempts to equip the iron helmet on the head slot. After equipping, it verifies whether the iron helmet is successfully equipped. If the helmet is not found or equipping fails, the function exits without making changes.
+}

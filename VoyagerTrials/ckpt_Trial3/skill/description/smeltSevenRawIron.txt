@@ -1,0 +1,3 @@
+async function smeltSevenRawIron(bot) {
+    // The function ensures the bot has at least 7 iron ingots by first checking the inventory. If there are fewer than 7 iron ingots, it verifies the presence of at least 7 raw iron and 1 coal for fuel. It then searches for a nearby furnace and places one if none is found within range. After setting up the furnace, it smelts 7 raw iron using coal as fuel. Finally, it confirms whether the smelting was successful by checking the inventory again.
+}

@@ -1,0 +1,3 @@
+async function craftCraftingTable(bot) {
+    // The function checks if the player already has a crafting table in their inventory and returns if found. If not, it counts the total wooden planks available from various types in the inventory. If there are fewer than 4 planks, it checks for available logs and crafts enough planks from logs to reach at least 4 planks. If no logs are available, it stops and prompts to gather logs first. Once enough planks are available, it crafts a crafting table using the planks. Finally, it completes the crafting of one crafting table.
+}

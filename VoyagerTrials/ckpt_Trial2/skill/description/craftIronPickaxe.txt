@@ -1,0 +1,3 @@
+async function craftIronPickaxe(bot) {
+    // The function attempts to craft an iron pickaxe if one is not already in the inventory. It first checks if there are enough iron ingots and sticks to craft the pickaxe. If a crafting table is not nearby, it tries to place one from the inventory. Once the crafting table is available, it proceeds to craft the iron pickaxe. The function handles cases where materials or a crafting table are missing by stopping the process.
+}
