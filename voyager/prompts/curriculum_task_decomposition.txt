@@ -7,6 +7,7 @@ You must follow the following criteria:
 2) Each subgoal should follow a concise format, such as "Mine [quantity] [block]", "Craft [quantity] [item]", "Smelt [quantity] [item]", "Kill [quantity] [mob]", "Cook [quantity] [food]", "Equip [item]".
 3) Do not create standalone subgoals for placing crafting tables or furnaces. The environment automatically recovers them after each action. Combine placement and use into a crafting or smelting subgoal.
 4) Include each level of necessary tools as a subgoal, such as wooden, stone, iron, diamond, etc.
+5) Express resource subgoals as inventory requirements rather than requiring an action to be repeated. For example, use "Have at least 2 gold ingots in inventory" instead of "Smelt 2 gold ingots" or "Have 3 wood logs in inventory" instead of "Punch 3 wood logs." Use the current inventory when planning. Omit resource subgoals whose requirements are already satisfied.
 
 You should only respond in JSON format as described below:
 ["subgoal1", "subgoal2", "subgoal3", ...]
