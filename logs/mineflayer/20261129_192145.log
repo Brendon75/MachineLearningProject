@@ -1,0 +1,544 @@
+2026-11-29 19:21:47,301 - mineflayer - INFO - Stopping subprocess.
+2026-11-29 19:21:48,315 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-29 19:21:49,407 - mineflayer - INFO - Server started on port 3000
+2026-11-29 19:21:49,408 - mineflayer - INFO - Subprocess is ready.
+2026-11-29 19:21:49,432 - mineflayer - INFO - {
+2026-11-29 19:21:49,433 - mineflayer - INFO - port: [33m61451[39m,
+2026-11-29 19:21:49,433 - mineflayer - INFO - reset: [32m'hard'[39m,
+2026-11-29 19:21:49,433 - mineflayer - INFO - inventory: {},
+2026-11-29 19:21:49,439 - mineflayer - INFO - equipment: [],
+2026-11-29 19:21:49,439 - mineflayer - INFO - spread: [33mfalse[39m,
+2026-11-29 19:21:49,440 - mineflayer - INFO - waitTicks: [33m20[39m,
+2026-11-29 19:21:49,440 - mineflayer - INFO - position: [1mnull[22m
+2026-11-29 19:21:49,440 - mineflayer - INFO - }
+2026-11-29 19:21:51,594 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 19:21:57,920 - mineflayer - INFO - Stopping subprocess.
+2026-11-29 19:21:58,952 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-29 19:22:00,090 - mineflayer - INFO - Server started on port 3000
+2026-11-29 19:22:00,090 - mineflayer - INFO - Subprocess is ready.
+2026-11-29 19:22:00,135 - mineflayer - INFO - {
+2026-11-29 19:22:00,135 - mineflayer - INFO - port: [33m61451[39m,
+2026-11-29 19:22:00,135 - mineflayer - INFO - reset: [32m'hard'[39m,
+2026-11-29 19:22:00,135 - mineflayer - INFO - inventory: {},
+2026-11-29 19:22:00,135 - mineflayer - INFO - equipment: [],
+2026-11-29 19:22:00,135 - mineflayer - INFO - spread: [33mfalse[39m,
+2026-11-29 19:22:00,135 - mineflayer - INFO - waitTicks: [33m20[39m,
+2026-11-29 19:22:00,135 - mineflayer - INFO - position: [1mnull[22m
+2026-11-29 19:22:00,135 - mineflayer - INFO - }
+2026-11-29 19:22:01,956 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 19:22:06,617 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 19:22:14,968 - mineflayer - INFO - Stopping subprocess.
+2026-11-29 19:22:16,014 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-29 19:22:17,079 - mineflayer - INFO - Server started on port 3000
+2026-11-29 19:22:17,079 - mineflayer - INFO - Subprocess is ready.
+2026-11-29 19:22:17,124 - mineflayer - INFO - {
+2026-11-29 19:22:17,124 - mineflayer - INFO - port: [33m61451[39m,
+2026-11-29 19:22:17,124 - mineflayer - INFO - reset: [32m'soft'[39m,
+2026-11-29 19:22:17,124 - mineflayer - INFO - inventory: {},
+2026-11-29 19:22:17,124 - mineflayer - INFO - equipment: [],
+2026-11-29 19:22:17,124 - mineflayer - INFO - spread: [33mfalse[39m,
+2026-11-29 19:22:17,124 - mineflayer - INFO - waitTicks: [33m20[39m,
+2026-11-29 19:22:17,124 - mineflayer - INFO - position: [1mnull[22m
+2026-11-29 19:22:17,124 - mineflayer - INFO - }
+2026-11-29 19:22:18,920 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 19:22:21,479 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 19:22:32,105 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 19:23:28,852 - mineflayer - INFO - PartialReadError: Read error for undefined : Unexpected buffer end while reading VarInt
+2026-11-29 19:23:28,853 - mineflayer - INFO - at new ExtendableError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:63:13)
+2026-11-29 19:23:28,853 - mineflayer - INFO - at new PartialReadError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:70:5)
+2026-11-29 19:23:28,853 - mineflayer - INFO - at Object.readVarInt [as varint] (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\datatypes\varint.js:19:40)
+2026-11-29 19:23:28,853 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:299:61)
+2026-11-29 19:23:28,853 - mineflayer - INFO - at Object.entityMetadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:302:9)
+2026-11-29 19:23:28,853 - mineflayer - INFO - at Object.packet_entity_metadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:1817:73)
+2026-11-29 19:23:28,853 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2436:70)
+2026-11-29 19:23:28,853 - mineflayer - INFO - at packet (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2466:9)
+2026-11-29 19:23:28,853 - mineflayer - INFO - at CompiledProtodef.read (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:70:12)
+2026-11-29 19:23:28,853 - mineflayer - INFO - at e.message (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:111:49)
+2026-11-29 19:23:30,278 - mineflayer - INFO - PartialReadError: Read error for undefined : Unexpected buffer end while reading VarInt
+2026-11-29 19:23:30,278 - mineflayer - INFO - at new ExtendableError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:63:13)
+2026-11-29 19:23:30,278 - mineflayer - INFO - at new PartialReadError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:70:5)
+2026-11-29 19:23:30,278 - mineflayer - INFO - at Object.readVarInt [as varint] (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\datatypes\varint.js:19:40)
+2026-11-29 19:23:30,278 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:299:61)
+2026-11-29 19:23:30,278 - mineflayer - INFO - at Object.entityMetadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:302:9)
+2026-11-29 19:23:30,278 - mineflayer - INFO - at Object.packet_entity_metadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:1817:73)
+2026-11-29 19:23:30,278 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2436:70)
+2026-11-29 19:23:30,278 - mineflayer - INFO - at packet (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2466:9)
+2026-11-29 19:23:30,278 - mineflayer - INFO - at CompiledProtodef.read (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:70:12)
+2026-11-29 19:23:30,278 - mineflayer - INFO - at e.message (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:111:49)
+2026-11-29 19:23:49,271 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 19:24:05,540 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 19:24:11,922 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 19:24:20,560 - mineflayer - INFO - Stopping subprocess.
+2026-11-29 19:24:21,597 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-29 19:24:22,725 - mineflayer - INFO - Server started on port 3000
+2026-11-29 19:24:22,725 - mineflayer - INFO - Subprocess is ready.
+2026-11-29 19:24:22,767 - mineflayer - INFO - {
+2026-11-29 19:24:22,767 - mineflayer - INFO - port: [33m61451[39m,
+2026-11-29 19:24:22,768 - mineflayer - INFO - reset: [32m'soft'[39m,
+2026-11-29 19:24:22,768 - mineflayer - INFO - inventory: {},
+2026-11-29 19:24:22,768 - mineflayer - INFO - equipment: [],
+2026-11-29 19:24:22,768 - mineflayer - INFO - spread: [33mfalse[39m,
+2026-11-29 19:24:22,768 - mineflayer - INFO - waitTicks: [33m20[39m,
+2026-11-29 19:24:22,768 - mineflayer - INFO - position: [1mnull[22m
+2026-11-29 19:24:22,768 - mineflayer - INFO - }
+2026-11-29 19:24:24,311 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 19:24:24,386 - mineflayer - INFO - PartialReadError: Read error for undefined : Unexpected buffer end while reading VarInt
+2026-11-29 19:24:24,386 - mineflayer - INFO - at new ExtendableError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:63:13)
+2026-11-29 19:24:24,386 - mineflayer - INFO - at new PartialReadError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:70:5)
+2026-11-29 19:24:24,386 - mineflayer - INFO - at Object.readVarInt [as varint] (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\datatypes\varint.js:19:40)
+2026-11-29 19:24:24,386 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:299:61)
+2026-11-29 19:24:24,386 - mineflayer - INFO - at Object.entityMetadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:302:9)
+2026-11-29 19:24:24,386 - mineflayer - INFO - at Object.packet_entity_metadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:1817:73)
+2026-11-29 19:24:24,386 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2436:70)
+2026-11-29 19:24:24,387 - mineflayer - INFO - at packet (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2466:9)
+2026-11-29 19:24:24,387 - mineflayer - INFO - at CompiledProtodef.read (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:70:12)
+2026-11-29 19:24:24,387 - mineflayer - INFO - at e.message (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:111:49)
+2026-11-29 19:24:24,387 - mineflayer - INFO - PartialReadError: Read error for undefined : Unexpected buffer end while reading VarInt
+2026-11-29 19:24:24,387 - mineflayer - INFO - at new ExtendableError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:63:13)
+2026-11-29 19:24:24,387 - mineflayer - INFO - at new PartialReadError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:70:5)
+2026-11-29 19:24:24,387 - mineflayer - INFO - at Object.readVarInt [as varint] (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\datatypes\varint.js:19:40)
+2026-11-29 19:24:24,387 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:299:61)
+2026-11-29 19:24:24,387 - mineflayer - INFO - at Object.entityMetadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:302:9)
+2026-11-29 19:24:24,387 - mineflayer - INFO - at Object.packet_entity_metadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:1817:73)
+2026-11-29 19:24:24,387 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2436:70)
+2026-11-29 19:24:24,387 - mineflayer - INFO - at packet (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2466:9)
+2026-11-29 19:24:24,387 - mineflayer - INFO - at CompiledProtodef.read (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:70:12)
+2026-11-29 19:24:24,387 - mineflayer - INFO - at e.message (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:111:49)
+2026-11-29 19:24:26,792 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 19:24:35,129 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 19:24:48,444 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 19:24:54,742 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 19:25:02,422 - mineflayer - INFO - Stopping subprocess.
+2026-11-29 19:25:03,454 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-29 19:25:04,544 - mineflayer - INFO - Server started on port 3000
+2026-11-29 19:25:04,545 - mineflayer - INFO - Subprocess is ready.
+2026-11-29 19:25:04,571 - mineflayer - INFO - {
+2026-11-29 19:25:04,571 - mineflayer - INFO - port: [33m61451[39m,
+2026-11-29 19:25:04,571 - mineflayer - INFO - reset: [32m'soft'[39m,
+2026-11-29 19:25:04,571 - mineflayer - INFO - inventory: {},
+2026-11-29 19:25:04,571 - mineflayer - INFO - equipment: [],
+2026-11-29 19:25:04,571 - mineflayer - INFO - spread: [33mfalse[39m,
+2026-11-29 19:25:04,571 - mineflayer - INFO - waitTicks: [33m20[39m,
+2026-11-29 19:25:04,571 - mineflayer - INFO - position: [1mnull[22m
+2026-11-29 19:25:04,571 - mineflayer - INFO - }
+2026-11-29 19:25:06,198 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 19:25:06,298 - mineflayer - INFO - PartialReadError: Read error for undefined : Unexpected buffer end while reading VarInt
+2026-11-29 19:25:06,298 - mineflayer - INFO - at new ExtendableError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:63:13)
+2026-11-29 19:25:06,298 - mineflayer - INFO - at new PartialReadError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:70:5)
+2026-11-29 19:25:06,298 - mineflayer - INFO - at Object.readVarInt [as varint] (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\datatypes\varint.js:19:40)
+2026-11-29 19:25:06,299 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:299:61)
+2026-11-29 19:25:06,299 - mineflayer - INFO - at Object.entityMetadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:302:9)
+2026-11-29 19:25:06,299 - mineflayer - INFO - at Object.packet_entity_metadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:1817:73)
+2026-11-29 19:25:06,299 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2436:70)
+2026-11-29 19:25:06,299 - mineflayer - INFO - at packet (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2466:9)
+2026-11-29 19:25:06,299 - mineflayer - INFO - at CompiledProtodef.read (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:70:12)
+2026-11-29 19:25:06,299 - mineflayer - INFO - at e.message (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:111:49)
+2026-11-29 19:25:06,299 - mineflayer - INFO - PartialReadError: Read error for undefined : Unexpected buffer end while reading VarInt
+2026-11-29 19:25:06,299 - mineflayer - INFO - at new ExtendableError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:63:13)
+2026-11-29 19:25:06,299 - mineflayer - INFO - at new PartialReadError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:70:5)
+2026-11-29 19:25:06,299 - mineflayer - INFO - at Object.readVarInt [as varint] (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\datatypes\varint.js:19:40)
+2026-11-29 19:25:06,299 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:299:61)
+2026-11-29 19:25:06,299 - mineflayer - INFO - at Object.entityMetadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:302:9)
+2026-11-29 19:25:06,299 - mineflayer - INFO - at Object.packet_entity_metadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:1817:73)
+2026-11-29 19:25:06,299 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2436:70)
+2026-11-29 19:25:06,299 - mineflayer - INFO - at packet (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2466:9)
+2026-11-29 19:25:06,299 - mineflayer - INFO - at CompiledProtodef.read (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:70:12)
+2026-11-29 19:25:06,299 - mineflayer - INFO - at e.message (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:111:49)
+2026-11-29 19:25:08,569 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 19:25:16,917 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 19:25:23,787 - mineflayer - INFO - Stopping subprocess.
+2026-11-29 19:25:24,826 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-29 19:25:25,933 - mineflayer - INFO - Server started on port 3000
+2026-11-29 19:25:25,933 - mineflayer - INFO - Subprocess is ready.
+2026-11-29 19:25:25,959 - mineflayer - INFO - {
+2026-11-29 19:25:25,959 - mineflayer - INFO - port: [33m61451[39m,
+2026-11-29 19:25:25,959 - mineflayer - INFO - reset: [32m'soft'[39m,
+2026-11-29 19:25:25,959 - mineflayer - INFO - inventory: {},
+2026-11-29 19:25:25,959 - mineflayer - INFO - equipment: [],
+2026-11-29 19:25:25,960 - mineflayer - INFO - spread: [33mfalse[39m,
+2026-11-29 19:25:25,960 - mineflayer - INFO - waitTicks: [33m20[39m,
+2026-11-29 19:25:25,960 - mineflayer - INFO - position: [1mnull[22m
+2026-11-29 19:25:25,960 - mineflayer - INFO - }
+2026-11-29 19:25:27,450 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 19:25:27,523 - mineflayer - INFO - PartialReadError: Read error for undefined : Unexpected buffer end while reading VarInt
+2026-11-29 19:25:27,524 - mineflayer - INFO - at new ExtendableError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:63:13)
+2026-11-29 19:25:27,524 - mineflayer - INFO - at new PartialReadError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:70:5)
+2026-11-29 19:25:27,524 - mineflayer - INFO - at Object.readVarInt [as varint] (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\datatypes\varint.js:19:40)
+2026-11-29 19:25:27,524 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:299:61)
+2026-11-29 19:25:27,524 - mineflayer - INFO - at Object.entityMetadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:302:9)
+2026-11-29 19:25:27,524 - mineflayer - INFO - at Object.packet_entity_metadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:1817:73)
+2026-11-29 19:25:27,524 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2436:70)
+2026-11-29 19:25:27,524 - mineflayer - INFO - at packet (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2466:9)
+2026-11-29 19:25:27,524 - mineflayer - INFO - at CompiledProtodef.read (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:70:12)
+2026-11-29 19:25:27,524 - mineflayer - INFO - at e.message (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:111:49)
+2026-11-29 19:25:27,524 - mineflayer - INFO - PartialReadError: Read error for undefined : Unexpected buffer end while reading VarInt
+2026-11-29 19:25:27,524 - mineflayer - INFO - at new ExtendableError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:63:13)
+2026-11-29 19:25:27,524 - mineflayer - INFO - at new PartialReadError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:70:5)
+2026-11-29 19:25:27,524 - mineflayer - INFO - at Object.readVarInt [as varint] (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\datatypes\varint.js:19:40)
+2026-11-29 19:25:27,524 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:299:61)
+2026-11-29 19:25:27,524 - mineflayer - INFO - at Object.entityMetadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:302:9)
+2026-11-29 19:25:27,524 - mineflayer - INFO - at Object.packet_entity_metadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:1817:73)
+2026-11-29 19:25:27,524 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2436:70)
+2026-11-29 19:25:27,524 - mineflayer - INFO - at packet (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2466:9)
+2026-11-29 19:25:27,524 - mineflayer - INFO - at CompiledProtodef.read (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:70:12)
+2026-11-29 19:25:27,525 - mineflayer - INFO - at e.message (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:111:49)
+2026-11-29 19:25:30,003 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 19:25:39,346 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 19:25:46,839 - mineflayer - INFO - Stopping subprocess.
+2026-11-29 19:25:47,881 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-29 19:25:48,976 - mineflayer - INFO - Server started on port 3000
+2026-11-29 19:25:48,976 - mineflayer - INFO - Subprocess is ready.
+2026-11-29 19:25:48,998 - mineflayer - INFO - {
+2026-11-29 19:25:48,998 - mineflayer - INFO - port: [33m61451[39m,
+2026-11-29 19:25:48,999 - mineflayer - INFO - reset: [32m'soft'[39m,
+2026-11-29 19:25:48,999 - mineflayer - INFO - inventory: {},
+2026-11-29 19:25:48,999 - mineflayer - INFO - equipment: [],
+2026-11-29 19:25:48,999 - mineflayer - INFO - spread: [33mfalse[39m,
+2026-11-29 19:25:48,999 - mineflayer - INFO - waitTicks: [33m20[39m,
+2026-11-29 19:25:48,999 - mineflayer - INFO - position: [1mnull[22m
+2026-11-29 19:25:48,999 - mineflayer - INFO - }
+2026-11-29 19:25:50,520 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 19:25:50,609 - mineflayer - INFO - PartialReadError: Read error for undefined : Unexpected buffer end while reading VarInt
+2026-11-29 19:25:50,610 - mineflayer - INFO - at new ExtendableError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:63:13)
+2026-11-29 19:25:50,610 - mineflayer - INFO - at new PartialReadError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:70:5)
+2026-11-29 19:25:50,610 - mineflayer - INFO - at Object.readVarInt [as varint] (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\datatypes\varint.js:19:40)
+2026-11-29 19:25:50,610 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:299:61)
+2026-11-29 19:25:50,610 - mineflayer - INFO - at Object.entityMetadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:302:9)
+2026-11-29 19:25:50,610 - mineflayer - INFO - at Object.packet_entity_metadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:1817:73)
+2026-11-29 19:25:50,610 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2436:70)
+2026-11-29 19:25:50,610 - mineflayer - INFO - at packet (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2466:9)
+2026-11-29 19:25:50,610 - mineflayer - INFO - at CompiledProtodef.read (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:70:12)
+2026-11-29 19:25:50,610 - mineflayer - INFO - at e.message (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:111:49)
+2026-11-29 19:25:50,610 - mineflayer - INFO - PartialReadError: Read error for undefined : Unexpected buffer end while reading VarInt
+2026-11-29 19:25:50,610 - mineflayer - INFO - at new ExtendableError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:63:13)
+2026-11-29 19:25:50,610 - mineflayer - INFO - at new PartialReadError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:70:5)
+2026-11-29 19:25:50,610 - mineflayer - INFO - at Object.readVarInt [as varint] (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\datatypes\varint.js:19:40)
+2026-11-29 19:25:50,610 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:299:61)
+2026-11-29 19:25:50,611 - mineflayer - INFO - at Object.entityMetadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:302:9)
+2026-11-29 19:25:50,611 - mineflayer - INFO - at Object.packet_entity_metadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:1817:73)
+2026-11-29 19:25:50,611 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2436:70)
+2026-11-29 19:25:50,611 - mineflayer - INFO - at packet (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2466:9)
+2026-11-29 19:25:50,611 - mineflayer - INFO - at CompiledProtodef.read (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:70:12)
+2026-11-29 19:25:50,611 - mineflayer - INFO - at e.message (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:111:49)
+2026-11-29 19:25:52,804 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 19:25:59,861 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 19:26:07,990 - mineflayer - INFO - Stopping subprocess.
+2026-11-29 19:26:09,030 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-29 19:26:10,120 - mineflayer - INFO - Server started on port 3000
+2026-11-29 19:26:10,120 - mineflayer - INFO - Subprocess is ready.
+2026-11-29 19:26:10,147 - mineflayer - INFO - {
+2026-11-29 19:26:10,147 - mineflayer - INFO - port: [33m61451[39m,
+2026-11-29 19:26:10,147 - mineflayer - INFO - reset: [32m'soft'[39m,
+2026-11-29 19:26:10,147 - mineflayer - INFO - inventory: {},
+2026-11-29 19:26:10,147 - mineflayer - INFO - equipment: [],
+2026-11-29 19:26:10,147 - mineflayer - INFO - spread: [33mfalse[39m,
+2026-11-29 19:26:10,147 - mineflayer - INFO - waitTicks: [33m20[39m,
+2026-11-29 19:26:10,147 - mineflayer - INFO - position: [1mnull[22m
+2026-11-29 19:26:10,147 - mineflayer - INFO - }
+2026-11-29 19:26:11,618 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 19:26:11,692 - mineflayer - INFO - PartialReadError: Read error for undefined : Unexpected buffer end while reading VarInt
+2026-11-29 19:26:11,692 - mineflayer - INFO - at new ExtendableError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:63:13)
+2026-11-29 19:26:11,692 - mineflayer - INFO - at new PartialReadError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:70:5)
+2026-11-29 19:26:11,692 - mineflayer - INFO - at Object.readVarInt [as varint] (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\datatypes\varint.js:19:40)
+2026-11-29 19:26:11,693 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:299:61)
+2026-11-29 19:26:11,693 - mineflayer - INFO - at Object.entityMetadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:302:9)
+2026-11-29 19:26:11,693 - mineflayer - INFO - at Object.packet_entity_metadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:1817:73)
+2026-11-29 19:26:11,693 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2436:70)
+2026-11-29 19:26:11,693 - mineflayer - INFO - at packet (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2466:9)
+2026-11-29 19:26:11,693 - mineflayer - INFO - at CompiledProtodef.read (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:70:12)
+2026-11-29 19:26:11,693 - mineflayer - INFO - at e.message (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:111:49)
+2026-11-29 19:26:11,694 - mineflayer - INFO - PartialReadError: Read error for undefined : Unexpected buffer end while reading VarInt
+2026-11-29 19:26:11,694 - mineflayer - INFO - at new ExtendableError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:63:13)
+2026-11-29 19:26:11,694 - mineflayer - INFO - at new PartialReadError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:70:5)
+2026-11-29 19:26:11,694 - mineflayer - INFO - at Object.readVarInt [as varint] (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\datatypes\varint.js:19:40)
+2026-11-29 19:26:11,694 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:299:61)
+2026-11-29 19:26:11,694 - mineflayer - INFO - at Object.entityMetadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:302:9)
+2026-11-29 19:26:11,694 - mineflayer - INFO - at Object.packet_entity_metadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:1817:73)
+2026-11-29 19:26:11,694 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2436:70)
+2026-11-29 19:26:11,694 - mineflayer - INFO - at packet (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2466:9)
+2026-11-29 19:26:11,694 - mineflayer - INFO - at CompiledProtodef.read (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:70:12)
+2026-11-29 19:26:11,694 - mineflayer - INFO - at e.message (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:111:49)
+2026-11-29 19:26:14,080 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 19:26:23,981 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 19:26:31,240 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 19:26:33,513 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 19:26:39,039 - mineflayer - INFO - No path to stone at (-149, 58, 141)! Skip it!
+2026-11-29 19:26:40,792 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 19:26:47,472 - mineflayer - INFO - Stopping subprocess.
+2026-11-29 19:26:48,515 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-29 19:26:49,600 - mineflayer - INFO - Server started on port 3000
+2026-11-29 19:26:49,601 - mineflayer - INFO - Subprocess is ready.
+2026-11-29 19:26:49,624 - mineflayer - INFO - {
+2026-11-29 19:26:49,624 - mineflayer - INFO - port: [33m61451[39m,
+2026-11-29 19:26:49,624 - mineflayer - INFO - reset: [32m'soft'[39m,
+2026-11-29 19:26:49,624 - mineflayer - INFO - inventory: {},
+2026-11-29 19:26:49,624 - mineflayer - INFO - equipment: [],
+2026-11-29 19:26:49,624 - mineflayer - INFO - spread: [33mfalse[39m,
+2026-11-29 19:26:49,624 - mineflayer - INFO - waitTicks: [33m20[39m,
+2026-11-29 19:26:49,624 - mineflayer - INFO - position: [1mnull[22m
+2026-11-29 19:26:49,624 - mineflayer - INFO - }
+2026-11-29 19:26:51,117 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 19:26:51,203 - mineflayer - INFO - PartialReadError: Read error for undefined : Unexpected buffer end while reading VarInt
+2026-11-29 19:26:51,204 - mineflayer - INFO - at new ExtendableError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:63:13)
+2026-11-29 19:26:51,204 - mineflayer - INFO - at new PartialReadError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:70:5)
+2026-11-29 19:26:51,204 - mineflayer - INFO - at Object.readVarInt [as varint] (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\datatypes\varint.js:19:40)
+2026-11-29 19:26:51,204 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:299:61)
+2026-11-29 19:26:51,204 - mineflayer - INFO - at Object.entityMetadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:302:9)
+2026-11-29 19:26:51,204 - mineflayer - INFO - at Object.packet_entity_metadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:1817:73)
+2026-11-29 19:26:51,204 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2436:70)
+2026-11-29 19:26:51,204 - mineflayer - INFO - at packet (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2466:9)
+2026-11-29 19:26:51,204 - mineflayer - INFO - at CompiledProtodef.read (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:70:12)
+2026-11-29 19:26:51,204 - mineflayer - INFO - at e.message (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:111:49)
+2026-11-29 19:26:51,204 - mineflayer - INFO - PartialReadError: Read error for undefined : Unexpected buffer end while reading VarInt
+2026-11-29 19:26:51,204 - mineflayer - INFO - at new ExtendableError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:63:13)
+2026-11-29 19:26:51,204 - mineflayer - INFO - at new PartialReadError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:70:5)
+2026-11-29 19:26:51,205 - mineflayer - INFO - at Object.readVarInt [as varint] (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\datatypes\varint.js:19:40)
+2026-11-29 19:26:51,205 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:299:61)
+2026-11-29 19:26:51,205 - mineflayer - INFO - at Object.entityMetadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:302:9)
+2026-11-29 19:26:51,205 - mineflayer - INFO - at Object.packet_entity_metadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:1817:73)
+2026-11-29 19:26:51,205 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2436:70)
+2026-11-29 19:26:51,205 - mineflayer - INFO - at packet (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2466:9)
+2026-11-29 19:26:51,205 - mineflayer - INFO - at CompiledProtodef.read (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:70:12)
+2026-11-29 19:26:51,205 - mineflayer - INFO - at e.message (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:111:49)
+2026-11-29 19:26:53,643 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 19:27:01,724 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 19:27:12,829 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 19:27:20,437 - mineflayer - INFO - Stopping subprocess.
+2026-11-29 19:27:21,473 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-29 19:27:22,546 - mineflayer - INFO - Server started on port 3000
+2026-11-29 19:27:22,546 - mineflayer - INFO - Subprocess is ready.
+2026-11-29 19:27:22,592 - mineflayer - INFO - {
+2026-11-29 19:27:22,594 - mineflayer - INFO - port: [33m61451[39m,
+2026-11-29 19:27:22,594 - mineflayer - INFO - reset: [32m'soft'[39m,
+2026-11-29 19:27:22,594 - mineflayer - INFO - inventory: {},
+2026-11-29 19:27:22,594 - mineflayer - INFO - equipment: [],
+2026-11-29 19:27:22,594 - mineflayer - INFO - spread: [33mfalse[39m,
+2026-11-29 19:27:22,594 - mineflayer - INFO - waitTicks: [33m20[39m,
+2026-11-29 19:27:22,594 - mineflayer - INFO - position: [1mnull[22m
+2026-11-29 19:27:22,594 - mineflayer - INFO - }
+2026-11-29 19:27:24,113 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 19:27:24,214 - mineflayer - INFO - PartialReadError: Read error for undefined : Unexpected buffer end while reading VarInt
+2026-11-29 19:27:24,214 - mineflayer - INFO - at new ExtendableError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:63:13)
+2026-11-29 19:27:24,214 - mineflayer - INFO - at new PartialReadError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:70:5)
+2026-11-29 19:27:24,214 - mineflayer - INFO - at Object.readVarInt [as varint] (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\datatypes\varint.js:19:40)
+2026-11-29 19:27:24,214 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:299:61)
+2026-11-29 19:27:24,215 - mineflayer - INFO - at Object.entityMetadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:302:9)
+2026-11-29 19:27:24,215 - mineflayer - INFO - at Object.packet_entity_metadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:1817:73)
+2026-11-29 19:27:24,215 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2436:70)
+2026-11-29 19:27:24,215 - mineflayer - INFO - at packet (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2466:9)
+2026-11-29 19:27:24,215 - mineflayer - INFO - at CompiledProtodef.read (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:70:12)
+2026-11-29 19:27:24,215 - mineflayer - INFO - at e.message (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:111:49)
+2026-11-29 19:27:24,215 - mineflayer - INFO - PartialReadError: Read error for undefined : Unexpected buffer end while reading VarInt
+2026-11-29 19:27:24,215 - mineflayer - INFO - at new ExtendableError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:63:13)
+2026-11-29 19:27:24,215 - mineflayer - INFO - at new PartialReadError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:70:5)
+2026-11-29 19:27:24,215 - mineflayer - INFO - at Object.readVarInt [as varint] (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\datatypes\varint.js:19:40)
+2026-11-29 19:27:24,215 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:299:61)
+2026-11-29 19:27:24,215 - mineflayer - INFO - at Object.entityMetadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:302:9)
+2026-11-29 19:27:24,215 - mineflayer - INFO - at Object.packet_entity_metadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:1817:73)
+2026-11-29 19:27:24,215 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2436:70)
+2026-11-29 19:27:24,215 - mineflayer - INFO - at packet (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2466:9)
+2026-11-29 19:27:24,215 - mineflayer - INFO - at CompiledProtodef.read (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:70:12)
+2026-11-29 19:27:24,215 - mineflayer - INFO - at e.message (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:111:49)
+2026-11-29 19:27:26,641 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 19:27:34,427 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 19:27:56,174 - mineflayer - INFO - PartialReadError: Read error for undefined : Unexpected buffer end while reading VarInt
+2026-11-29 19:27:56,174 - mineflayer - INFO - at new ExtendableError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:63:13)
+2026-11-29 19:27:56,174 - mineflayer - INFO - at new PartialReadError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:70:5)
+2026-11-29 19:27:56,175 - mineflayer - INFO - at Object.readVarInt [as varint] (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\datatypes\varint.js:19:40)
+2026-11-29 19:27:56,175 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:299:61)
+2026-11-29 19:27:56,175 - mineflayer - INFO - at Object.entityMetadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:302:9)
+2026-11-29 19:27:56,175 - mineflayer - INFO - at Object.packet_entity_metadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:1817:73)
+2026-11-29 19:27:56,175 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2436:70)
+2026-11-29 19:27:56,175 - mineflayer - INFO - at packet (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2466:9)
+2026-11-29 19:27:56,175 - mineflayer - INFO - at CompiledProtodef.read (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:70:12)
+2026-11-29 19:27:56,175 - mineflayer - INFO - at e.message (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:111:49)
+2026-11-29 19:27:58,624 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 19:28:02,088 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 19:28:29,754 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 19:28:37,945 - mineflayer - INFO - Stopping subprocess.
+2026-11-29 19:28:38,983 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-29 19:28:40,087 - mineflayer - INFO - Server started on port 3000
+2026-11-29 19:28:40,088 - mineflayer - INFO - Subprocess is ready.
+2026-11-29 19:28:40,114 - mineflayer - INFO - {
+2026-11-29 19:28:40,114 - mineflayer - INFO - port: [33m61451[39m,
+2026-11-29 19:28:40,114 - mineflayer - INFO - reset: [32m'soft'[39m,
+2026-11-29 19:28:40,114 - mineflayer - INFO - inventory: {},
+2026-11-29 19:28:40,114 - mineflayer - INFO - equipment: [],
+2026-11-29 19:28:40,114 - mineflayer - INFO - spread: [33mfalse[39m,
+2026-11-29 19:28:40,114 - mineflayer - INFO - waitTicks: [33m20[39m,
+2026-11-29 19:28:40,114 - mineflayer - INFO - position: [1mnull[22m
+2026-11-29 19:28:40,114 - mineflayer - INFO - }
+2026-11-29 19:28:41,707 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 19:28:41,804 - mineflayer - INFO - PartialReadError: Read error for undefined : Unexpected buffer end while reading VarInt
+2026-11-29 19:28:41,805 - mineflayer - INFO - at new ExtendableError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:63:13)
+2026-11-29 19:28:41,805 - mineflayer - INFO - at new PartialReadError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:70:5)
+2026-11-29 19:28:41,805 - mineflayer - INFO - at Object.readVarInt [as varint] (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\datatypes\varint.js:19:40)
+2026-11-29 19:28:41,805 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:299:61)
+2026-11-29 19:28:41,805 - mineflayer - INFO - at Object.entityMetadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:302:9)
+2026-11-29 19:28:41,805 - mineflayer - INFO - at Object.packet_entity_metadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:1817:73)
+2026-11-29 19:28:41,805 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2436:70)
+2026-11-29 19:28:41,805 - mineflayer - INFO - at packet (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2466:9)
+2026-11-29 19:28:41,805 - mineflayer - INFO - at CompiledProtodef.read (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:70:12)
+2026-11-29 19:28:41,805 - mineflayer - INFO - at e.message (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:111:49)
+2026-11-29 19:28:44,200 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 19:28:53,251 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 19:28:54,960 - mineflayer - INFO - Error: No crafting table nearby
+2026-11-29 19:28:54,961 - mineflayer - INFO - at failedCraftFeedback (eval at evaluateCode (c:\Projects\Voyager\voyager\env\mineflayer\index.js:256:19), <anonymous>:4:15)
+2026-11-29 19:28:54,961 - mineflayer - INFO - at craftItem (eval at evaluateCode (c:\Projects\Voyager\voyager\env\mineflayer\index.js:256:19), <anonymous>:98:9)
+2026-11-29 19:28:54,961 - mineflayer - INFO - at craftFurnace (eval at evaluateCode (c:\Projects\Voyager\voyager\env\mineflayer\index.js:256:19), <anonymous>:781:9)
+2026-11-29 19:28:54,961 - mineflayer - INFO - at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2026-11-29 19:28:54,961 - mineflayer - INFO - at async eval (eval at evaluateCode (c:\Projects\Voyager\voyager\env\mineflayer\index.js:256:19), <anonymous>:784:1)
+2026-11-29 19:28:54,961 - mineflayer - INFO - at async evaluateCode (c:\Projects\Voyager\voyager\env\mineflayer\index.js:256:13)
+2026-11-29 19:28:54,961 - mineflayer - INFO - at async c:\Projects\Voyager\voyager\env\mineflayer\index.js:239:15
+2026-11-29 19:28:54,962 - mineflayer - INFO - In your program code: throw new Error(`No crafting table nearby`);
+2026-11-29 19:28:54,962 - mineflayer - INFO - No crafting table nearby
+2026-11-29 19:28:54,962 - mineflayer - INFO - at line 43:await craftItem(bot, "furnace", 1); in your code
+2026-11-29 19:29:04,750 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 19:29:12,171 - mineflayer - INFO - Stopping subprocess.
+2026-11-29 19:29:13,212 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-29 19:29:14,280 - mineflayer - INFO - Server started on port 3000
+2026-11-29 19:29:14,281 - mineflayer - INFO - Subprocess is ready.
+2026-11-29 19:29:14,327 - mineflayer - INFO - {
+2026-11-29 19:29:14,328 - mineflayer - INFO - port: [33m61451[39m,
+2026-11-29 19:29:14,328 - mineflayer - INFO - reset: [32m'soft'[39m,
+2026-11-29 19:29:14,328 - mineflayer - INFO - inventory: {},
+2026-11-29 19:29:14,328 - mineflayer - INFO - equipment: [],
+2026-11-29 19:29:14,328 - mineflayer - INFO - spread: [33mfalse[39m,
+2026-11-29 19:29:14,328 - mineflayer - INFO - waitTicks: [33m20[39m,
+2026-11-29 19:29:14,328 - mineflayer - INFO - position: [1mnull[22m
+2026-11-29 19:29:14,328 - mineflayer - INFO - }
+2026-11-29 19:29:15,943 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 19:29:18,262 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 19:29:21,158 - mineflayer - INFO - PartialReadError: Read error for undefined : Unexpected buffer end while reading VarInt
+2026-11-29 19:29:21,158 - mineflayer - INFO - at new ExtendableError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:63:13)
+2026-11-29 19:29:21,158 - mineflayer - INFO - at new PartialReadError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:70:5)
+2026-11-29 19:29:21,158 - mineflayer - INFO - at Object.readVarInt [as varint] (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\datatypes\varint.js:19:40)
+2026-11-29 19:29:21,158 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:299:61)
+2026-11-29 19:29:21,158 - mineflayer - INFO - at Object.entityMetadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:302:9)
+2026-11-29 19:29:21,158 - mineflayer - INFO - at Object.packet_entity_metadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:1817:73)
+2026-11-29 19:29:21,158 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2436:70)
+2026-11-29 19:29:21,158 - mineflayer - INFO - at packet (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2466:9)
+2026-11-29 19:29:21,158 - mineflayer - INFO - at CompiledProtodef.read (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:70:12)
+2026-11-29 19:29:21,158 - mineflayer - INFO - at e.message (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:111:49)
+2026-11-29 19:29:26,758 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 19:30:12,674 - mineflayer - INFO - Stopping subprocess.
+2026-11-29 19:30:13,712 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-29 19:30:14,783 - mineflayer - INFO - Server started on port 3000
+2026-11-29 19:30:14,783 - mineflayer - INFO - Subprocess is ready.
+2026-11-29 19:30:14,819 - mineflayer - INFO - {
+2026-11-29 19:30:14,819 - mineflayer - INFO - port: [33m61451[39m,
+2026-11-29 19:30:14,819 - mineflayer - INFO - reset: [32m'soft'[39m,
+2026-11-29 19:30:14,819 - mineflayer - INFO - inventory: {},
+2026-11-29 19:30:14,819 - mineflayer - INFO - equipment: [],
+2026-11-29 19:30:14,819 - mineflayer - INFO - spread: [33mfalse[39m,
+2026-11-29 19:30:14,819 - mineflayer - INFO - waitTicks: [33m20[39m,
+2026-11-29 19:30:14,819 - mineflayer - INFO - position: [1mnull[22m
+2026-11-29 19:30:14,819 - mineflayer - INFO - }
+2026-11-29 19:30:16,373 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 19:30:18,848 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 19:30:26,605 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 19:30:28,842 - mineflayer - INFO - Error: No crafting table nearby
+2026-11-29 19:30:28,842 - mineflayer - INFO - at failedCraftFeedback (eval at evaluateCode (c:\Projects\Voyager\voyager\env\mineflayer\index.js:256:19), <anonymous>:4:15)
+2026-11-29 19:30:28,842 - mineflayer - INFO - at craftItem (eval at evaluateCode (c:\Projects\Voyager\voyager\env\mineflayer\index.js:256:19), <anonymous>:98:9)
+2026-11-29 19:30:28,842 - mineflayer - INFO - at craftIronPickaxe (eval at evaluateCode (c:\Projects\Voyager\voyager\env\mineflayer\index.js:256:19), <anonymous>:778:9)
+2026-11-29 19:30:28,842 - mineflayer - INFO - at process.processTicksAndRejections (node:internal/process/task_queues:103:5)
+2026-11-29 19:30:28,842 - mineflayer - INFO - at async eval (eval at evaluateCode (c:\Projects\Voyager\voyager\env\mineflayer\index.js:256:19), <anonymous>:781:1)
+2026-11-29 19:30:28,842 - mineflayer - INFO - at async evaluateCode (c:\Projects\Voyager\voyager\env\mineflayer\index.js:256:13)
+2026-11-29 19:30:28,842 - mineflayer - INFO - at async c:\Projects\Voyager\voyager\env\mineflayer\index.js:239:15
+2026-11-29 19:30:28,842 - mineflayer - INFO - In your program code: throw new Error(`No crafting table nearby`);
+2026-11-29 19:30:28,842 - mineflayer - INFO - No crafting table nearby
+2026-11-29 19:30:28,842 - mineflayer - INFO - at line 40:await craftItem(bot, "iron_pickaxe", 1); in your code
+2026-11-29 19:30:40,441 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 19:30:49,223 - mineflayer - INFO - Stopping subprocess.
+2026-11-29 19:30:50,243 - mineflayer - INFO - Starting subprocess with commands: ['node', 'c:\\Projects\\Voyager\\voyager\\env\\mineflayer/index.js', '3000']
+2026-11-29 19:30:51,342 - mineflayer - INFO - Server started on port 3000
+2026-11-29 19:30:51,342 - mineflayer - INFO - Subprocess is ready.
+2026-11-29 19:30:51,365 - mineflayer - INFO - {
+2026-11-29 19:30:51,365 - mineflayer - INFO - port: [33m61451[39m,
+2026-11-29 19:30:51,366 - mineflayer - INFO - reset: [32m'soft'[39m,
+2026-11-29 19:30:51,366 - mineflayer - INFO - inventory: {},
+2026-11-29 19:30:51,366 - mineflayer - INFO - equipment: [],
+2026-11-29 19:30:51,366 - mineflayer - INFO - spread: [33mfalse[39m,
+2026-11-29 19:30:51,366 - mineflayer - INFO - waitTicks: [33m20[39m,
+2026-11-29 19:30:51,366 - mineflayer - INFO - position: [1mnull[22m
+2026-11-29 19:30:51,366 - mineflayer - INFO - }
+2026-11-29 19:30:52,893 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 19:30:55,347 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 19:31:05,524 - mineflayer - INFO - Mineflayer detected that you are using a deprecated event (physicTick)! Please use this event (physicsTick) instead.
+2026-11-29 19:32:22,601 - mineflayer - INFO - PartialReadError: Read error for undefined : Unexpected buffer end while reading VarInt
+2026-11-29 19:32:22,601 - mineflayer - INFO - at new ExtendableError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:63:13)
+2026-11-29 19:32:22,601 - mineflayer - INFO - at new PartialReadError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:70:5)
+2026-11-29 19:32:22,601 - mineflayer - INFO - at Object.readVarInt [as varint] (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\datatypes\varint.js:19:40)
+2026-11-29 19:32:22,601 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:299:61)
+2026-11-29 19:32:22,601 - mineflayer - INFO - at Object.entityMetadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:302:9)
+2026-11-29 19:32:22,601 - mineflayer - INFO - at Object.packet_entity_metadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:1817:73)
+2026-11-29 19:32:22,601 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2436:70)
+2026-11-29 19:32:22,601 - mineflayer - INFO - at packet (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2466:9)
+2026-11-29 19:32:22,601 - mineflayer - INFO - at CompiledProtodef.read (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:70:12)
+2026-11-29 19:32:22,601 - mineflayer - INFO - at e.message (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:111:49)
+2026-11-29 19:32:47,071 - mineflayer - INFO - PartialReadError: Read error for undefined : Unexpected buffer end while reading VarInt
+2026-11-29 19:32:47,071 - mineflayer - INFO - at new ExtendableError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:63:13)
+2026-11-29 19:32:47,071 - mineflayer - INFO - at new PartialReadError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:70:5)
+2026-11-29 19:32:47,071 - mineflayer - INFO - at Object.readVarInt [as varint] (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\datatypes\varint.js:19:40)
+2026-11-29 19:32:47,071 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:299:61)
+2026-11-29 19:32:47,071 - mineflayer - INFO - at Object.entityMetadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:302:9)
+2026-11-29 19:32:47,072 - mineflayer - INFO - at Object.packet_entity_metadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:1817:73)
+2026-11-29 19:32:47,072 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2436:70)
+2026-11-29 19:32:47,072 - mineflayer - INFO - at packet (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2466:9)
+2026-11-29 19:32:47,072 - mineflayer - INFO - at CompiledProtodef.read (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:70:12)
+2026-11-29 19:32:47,072 - mineflayer - INFO - at e.message (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:111:49)
+2026-11-29 19:33:05,923 - mineflayer - INFO - PartialReadError: Read error for undefined : Unexpected buffer end while reading VarInt
+2026-11-29 19:33:05,924 - mineflayer - INFO - at new ExtendableError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:63:13)
+2026-11-29 19:33:05,924 - mineflayer - INFO - at new PartialReadError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:70:5)
+2026-11-29 19:33:05,924 - mineflayer - INFO - at Object.readVarInt [as varint] (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\datatypes\varint.js:19:40)
+2026-11-29 19:33:05,924 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:299:61)
+2026-11-29 19:33:05,924 - mineflayer - INFO - at Object.entityMetadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:302:9)
+2026-11-29 19:33:05,924 - mineflayer - INFO - at Object.packet_entity_metadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:1817:73)
+2026-11-29 19:33:05,924 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2436:70)
+2026-11-29 19:33:05,924 - mineflayer - INFO - at packet (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2466:9)
+2026-11-29 19:33:05,924 - mineflayer - INFO - at CompiledProtodef.read (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:70:12)
+2026-11-29 19:33:05,924 - mineflayer - INFO - at e.message (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:111:49)
+2026-11-29 19:35:12,354 - mineflayer - INFO - PartialReadError: Read error for undefined : Unexpected buffer end while reading VarInt
+2026-11-29 19:35:12,354 - mineflayer - INFO - at new ExtendableError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:63:13)
+2026-11-29 19:35:12,354 - mineflayer - INFO - at new PartialReadError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:70:5)
+2026-11-29 19:35:12,354 - mineflayer - INFO - at Object.readVarInt [as varint] (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\datatypes\varint.js:19:40)
+2026-11-29 19:35:12,354 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:299:61)
+2026-11-29 19:35:12,354 - mineflayer - INFO - at Object.entityMetadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:302:9)
+2026-11-29 19:35:12,354 - mineflayer - INFO - at Object.packet_entity_metadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:1817:73)
+2026-11-29 19:35:12,354 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2436:70)
+2026-11-29 19:35:12,354 - mineflayer - INFO - at packet (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2466:9)
+2026-11-29 19:35:12,354 - mineflayer - INFO - at CompiledProtodef.read (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:70:12)
+2026-11-29 19:35:12,355 - mineflayer - INFO - at e.message (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:111:49)
+2026-11-29 19:35:50,524 - mineflayer - INFO - PartialReadError: Read error for undefined : Unexpected buffer end while reading VarInt
+2026-11-29 19:35:50,524 - mineflayer - INFO - at new ExtendableError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:63:13)
+2026-11-29 19:35:50,524 - mineflayer - INFO - at new PartialReadError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:70:5)
+2026-11-29 19:35:50,524 - mineflayer - INFO - at Object.readVarInt [as varint] (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\datatypes\varint.js:19:40)
+2026-11-29 19:35:50,524 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:299:61)
+2026-11-29 19:35:50,524 - mineflayer - INFO - at Object.entityMetadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:302:9)
+2026-11-29 19:35:50,524 - mineflayer - INFO - at Object.packet_entity_metadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:1817:73)
+2026-11-29 19:35:50,524 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2436:70)
+2026-11-29 19:35:50,524 - mineflayer - INFO - at packet (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2466:9)
+2026-11-29 19:35:50,524 - mineflayer - INFO - at CompiledProtodef.read (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:70:12)
+2026-11-29 19:35:50,524 - mineflayer - INFO - at e.message (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:111:49)
+2026-11-29 19:36:15,750 - mineflayer - INFO - PartialReadError: Read error for undefined : Unexpected buffer end while reading VarInt
+2026-11-29 19:36:15,750 - mineflayer - INFO - at new ExtendableError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:63:13)
+2026-11-29 19:36:15,750 - mineflayer - INFO - at new PartialReadError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:70:5)
+2026-11-29 19:36:15,750 - mineflayer - INFO - at Object.readVarInt [as varint] (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\datatypes\varint.js:19:40)
+2026-11-29 19:36:15,750 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:299:61)
+2026-11-29 19:36:15,750 - mineflayer - INFO - at Object.entityMetadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:302:9)
+2026-11-29 19:36:15,750 - mineflayer - INFO - at Object.packet_entity_metadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:1817:73)
+2026-11-29 19:36:15,750 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2436:70)
+2026-11-29 19:36:15,750 - mineflayer - INFO - at packet (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2466:9)
+2026-11-29 19:36:15,751 - mineflayer - INFO - at CompiledProtodef.read (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:70:12)
+2026-11-29 19:36:15,751 - mineflayer - INFO - at e.message (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:111:49)
+2026-11-29 19:37:34,774 - mineflayer - INFO - PartialReadError: Read error for undefined : Unexpected buffer end while reading VarInt
+2026-11-29 19:37:34,774 - mineflayer - INFO - at new ExtendableError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:63:13)
+2026-11-29 19:37:34,774 - mineflayer - INFO - at new PartialReadError (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\utils.js:70:5)
+2026-11-29 19:37:34,774 - mineflayer - INFO - at Object.readVarInt [as varint] (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\datatypes\varint.js:19:40)
+2026-11-29 19:37:34,774 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:299:61)
+2026-11-29 19:37:34,774 - mineflayer - INFO - at Object.entityMetadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:302:9)
+2026-11-29 19:37:34,775 - mineflayer - INFO - at Object.packet_entity_metadata (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:1817:73)
+2026-11-29 19:37:34,775 - mineflayer - INFO - at eval (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2436:70)
+2026-11-29 19:37:34,775 - mineflayer - INFO - at packet (eval at compile (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:262:12), <anonymous>:2466:9)
+2026-11-29 19:37:34,775 - mineflayer - INFO - at CompiledProtodef.read (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:70:12)
+2026-11-29 19:37:34,775 - mineflayer - INFO - at e.message (c:\Projects\Voyager\voyager\env\mineflayer\node_modules\protodef\src\compiler.js:111:49)
