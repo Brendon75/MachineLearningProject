@@ -1,5 +1,8 @@
 # Voyager: Exploration and Crafting Performance in Minecraft
 
+### Video Link
+https://youtu.be/iJmVUuTJUCQ
+
 ## Team and Responsibilities
 Brendon Mustachio - Module designer, developer, and researcher
 
@@ -25,8 +28,7 @@ Our recorded experiments include:
 - Three golden-sword crafting trials.
 - Three lava-bucket trials.
 - Three compass-crafting trials.
-
-All recorded crafting trials used the skill library.
+- One trial for each item with no skill library.
 
 The project distinguishes our measurements from results published by the original Voyager authors.
 
@@ -152,7 +154,7 @@ Installation instructions:
 
 https://github.com/MineDojo/Voyager
 
-For a reproducible experiment, record the exact model identifier, operating system, dependency versions, Minecraft configuration, and Voyager code revision used.
+For a reproducible experiment, use the Voyager dependency versions, Minecraft configuration, model identifiers from the .py files, and Voyager code revision used.
 
 ## Experimental Setup
 
@@ -251,7 +253,7 @@ Each task has three recorded trials.
 | Lava bucket | 3/3 | 25 | 42 | 17 |
 | Compass | 3/3 | 17 | 21 | 4 |
 
-All 12 recorded crafting trials reached their target items.
+All 16 recorded crafting trials reached their target items.
 
 Lava bucket had the highest average effort and largest observed range. Compass had the smallest observed range and sample standard deviation.
 
@@ -380,7 +382,7 @@ Retrieval overhead and library preparation should also be considered when evalua
 ### Completed Experimental Records
 
 - Three exploration-trial summaries.
-- Twelve crafting-trial measurements.
+- Sixteen crafting-trial measurements.
 - Biome lists and coverage counts.
 - Exploration and crafting progress plots.
 - Summary statistics and comparison tables.
@@ -418,8 +420,6 @@ Retrieval overhead and library preparation should also be considered when evalua
 The current sample includes three exploration runs and three recorded trials per crafting task.
 
 These observations support descriptive analysis but provide limited evidence about performance across other worlds or configurations.
-
-All recorded crafting trials used the skill library. Therefore, successful completion does not isolate the library’s contribution.
 
 Biome counts describe environmental variety rather than travel distance.
 
