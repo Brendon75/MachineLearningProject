@@ -28,8 +28,7 @@ Our recorded experiments include:
 - Three golden-sword crafting trials.
 - Three lava-bucket trials.
 - Three compass-crafting trials.
-
-All recorded crafting trials used the skill library.
+- One trial for each item with no skill library.
 
 The project distinguishes our measurements from results published by the original Voyager authors.
 
