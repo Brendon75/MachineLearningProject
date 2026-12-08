@@ -233,16 +233,16 @@ The trials encountered different environment combinations. These observations al
 
 ### Crafting Performance
 
-All values below are prompting iterations to first reported success with the skill library enabled.
+All values below are prompting iterations to first reported success with the skill library enabled and disabled.
 
-| Task | Trial 1 | Trial 2 | Trial 3 | Mean ± Sample SD |
-| --- | ---: | ---: | ---: | ---: |
-| Diamond pickaxe | 13 | 18 | 13 | **14.7 ± 2.9** |
-| Golden sword | 20 | 18 | 30 | **22.7 ± 6.4** |
-| Lava bucket | 25 | 28 | 42 | **31.7 ± 9.1** |
-| Compass | 18 | 17 | 21 | **18.7 ± 2.1** |
+| Task | Trial 1 | Trial 2 | Trial 3 | Mean ± Sample SD | No Library |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| Diamond pickaxe | 13 | 18 | 13 | **14.7 ± 2.9** | 17 |
+| Golden sword | 20 | 18 | 30 | **22.7 ± 6.4** | 21 |
+| Lava bucket | 25 | 28 | 42 | **31.7 ± 9.1** | 23 |
+| Compass | 18 | 17 | 21 | **18.7 ± 2.1** | 27 |
 
-Each task has three recorded trials.
+Each task has three recorded trials aside from no library, those having one.
 
 ### Completion and Observed Ranges
 
@@ -259,12 +259,12 @@ Lava bucket had the highest average effort and largest observed range. Compass h
 
 ### Published Reference Comparison
 
-| Task | Our Mean Iterations | Published Voyager Mean Iterations |
-| --- | ---: | ---: |
-| Diamond pickaxe | 14.7 | 19 |
-| Golden sword | 22.7 | 18 |
-| Lava bucket | 31.7 | 21 |
-| Compass | 18.7 | 18 |
+| Task | Our Mean Iterations (Library) | Published Voyager Mean Iterations (Library) | Our Iterations (No Library) | Published Voyager Mean Iterations (No Library) |
+| --- | ---: | ---: | ---: | ---: |
+| Diamond pickaxe | 14.7 | 19 | 17 | 36 |
+| Golden sword | 22.7 | 18 | 21 | 30 |
+| Lava bucket | 31.7 | 21 | 23 | 27 |
+| Compass | 18.7 | 18 | 27 | 26 |
 
 Published reference means come from Table 2 of the Voyager paper.
 
